@@ -1,113 +1,5 @@
 [
   {
-    "CanonicalKey": "https://huyenchip.com//2025/01/07/agents.html",
-    "SentDate": "2026-10-30 06:45:11"
-  },
-  {
-    "CanonicalKey": "https://amazon.science/news/aws-trainium-frontier-competition-co-design-models-and-kernels-on-purpose-built-ai-chips",
-    "SentDate": "2026-10-30 06:45:14"
-  },
-  {
-    "CanonicalKey": "https://huyenchip.com//2024/02/28/predictive-human-preference.html",
-    "SentDate": "2026-10-30 06:45:17"
-  },
-  {
-    "CanonicalKey": "https://aws.amazon.com/blogs/machine-learning/groundhog-day-for-ai-agents-prompt-caching-patterns-for-using-openai-models-on-amazon-bedrock",
-    "SentDate": "2026-10-30 06:45:20"
-  },
-  {
-    "CanonicalKey": "https://sqlbi.com/blog/marco/2026/10/27/dax-llm-benchmark-v2",
-    "SentDate": "2026-10-30 06:45:23"
-  },
-  {
-    "CanonicalKey": "https://bleedingcool.com/tv/yes-james-gunn-answers-your-the-suicide-squad-dcu-canon-questions",
-    "SentDate": "2026-10-30 06:45:44"
-  },
-  {
-    "CanonicalKey": "https://comingsoon.net/tv/news/2215300-polka-dot-man-tv-show-surprising-james-gunn-update-catch",
-    "SentDate": "2026-10-30 06:45:47"
-  },
-  {
-    "CanonicalKey": "https://comingsoon.net/tv/news/2215353-zachary-levi-parks-and-rec-star-cast-faith-based-comedy-tv-show-shazam-star-statement",
-    "SentDate": "2026-10-30 06:45:50"
-  },
-  {
-    "CanonicalKey": "https://bleedingcool.com/tv/dcu-is-about-telling-that-story-not-the-next-story-james-gunn",
-    "SentDate": "2026-10-30 06:45:52"
-  },
-  {
-    "CanonicalKey": "https://comingsoon.net/movies/news/2215422-why-dave-bautista-turned-down-peacemaker-dc-role-james-gunn",
-    "SentDate": "2026-10-30 06:45:55"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/19/jpmorgan-security-defense-investments.html",
-    "SentDate": "2026-10-30 06:46:03"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/12/beth-hammack-fed-inflation-policy.html",
-    "SentDate": "2026-10-30 06:46:07"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/08/chinas-real-estate-market-may-be-set-for-a-turnaround-sp-says.html",
-    "SentDate": "2026-10-30 06:46:09"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/15/harvards-endowment-jumps-27percent-with-spacex-as-top-holding.html",
-    "SentDate": "2026-10-30 06:46:12"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/14/morgan-stanley-ms-q3-2026-earnings.html",
-    "SentDate": "2026-10-30 06:46:14"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2016/04/spacex-dragon-returns-to-flight-bound.html",
-    "SentDate": "2026-10-30 06:46:21"
-  },
-  {
-    "CanonicalKey": "https://spacenews.com/summer-of-quantum-building-momentum-for-space-based-qkd",
-    "SentDate": "2026-10-30 06:46:24"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2016/06/space-station-trio-return-to-earth.html",
-    "SentDate": "2026-10-30 06:46:26"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2016/02/cygnus-cargo-craft-departs.html",
-    "SentDate": "2026-10-30 06:46:28"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2015/12/see-space-station-over-uk-and-ireland.html",
-    "SentDate": "2026-10-30 06:46:30"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/5-docker-containers-you-need-for-a-home-ai-lab",
-    "SentDate": "2026-10-30 06:46:38"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/7-advanced-python-design-patterns-for-data-scientists",
-    "SentDate": "2026-10-30 06:46:40"
-  },
-  {
-    "CanonicalKey": "https://crypto.news/xrp-ledger-flare-validator-list-anodos",
-    "SentDate": "2026-10-30 06:46:48"
-  },
-  {
-    "CanonicalKey": "https://coindesk.com/tech/2026/10/29/new-quantum-model-slashes-hardware-needed-to-break-bitcoin-keys-by-17-times",
-    "SentDate": "2026-10-30 06:46:51"
-  },
-  {
-    "CanonicalKey": "https://investinglive.com/cryptocurrency/tether-freezes-971m-usdt-amid-suspected-binance-hack-as-crypto-sells-off",
-    "SentDate": "2026-10-30 06:46:54"
-  },
-  {
-    "CanonicalKey": "https://crypto.news/cryptobilis-ledger-drainer-95m-stolen-funds",
-    "SentDate": "2026-10-30 06:46:56"
-  },
-  {
-    "CanonicalKey": "https://coindesk.com/markets/2026/10/29/solana-wallet-solflare-pledges-to-pay-missed-rewards-on-staked-usd160-million-after-validator-goes-offline",
-    "SentDate": "2026-10-30 06:46:58"
-  },
-  {
     "CanonicalKey": "https://firstshowing.net/2026/naomi-scott-kit-harington-in-sci-fi-romance-eternal-return-trailer",
     "SentDate": "2026-10-31 06:25:39"
   },
@@ -4442,5 +4334,165 @@
   {
     "CanonicalKey": "https://leaprate.com/regulation/hedge-fund-qube-reportedly-seeks-us-licence-to-make-options-markets",
     "SentDate": "2026-11-28 09:29:32"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/retail-store-mistakenly-reveals-new-apple-product-collab",
+    "SentDate": "2026-11-29 07:59:40"
+  },
+  {
+    "CanonicalKey": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai",
+    "SentDate": "2026-11-29 07:59:43"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/life/black-friday-deal-2026-shark-cryoglow-red-light-mask",
+    "SentDate": "2026-11-29 07:59:45"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/nov-28-meta-quest-3s-black-friday-deal",
+    "SentDate": "2026-11-29 07:59:48"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/black-friday-best-amazon-live-deals-2026",
+    "SentDate": "2026-11-29 07:59:51"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261126033220.htm",
+    "SentDate": "2026-11-29 07:59:59"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261126063315.htm",
+    "SentDate": "2026-11-29 08:00:03"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261126063333.htm",
+    "SentDate": "2026-11-29 08:00:07"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261125045259.htm",
+    "SentDate": "2026-11-29 08:00:10"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261125045307.htm",
+    "SentDate": "2026-11-29 08:00:13"
+  },
+  {
+    "CanonicalKey": "https://space.com/astronomy/stars/astronomers-watch-a-red-giant-star-greedily-devour-a-stellar-bao-bun-before-erupting-we-couldnt-quite-believe-our-luck",
+    "SentDate": "2026-11-29 08:00:23"
+  },
+  {
+    "CanonicalKey": "https://eso.org/public/news/eso2609",
+    "SentDate": "2026-11-29 08:00:28"
+  },
+  {
+    "CanonicalKey": "https://space.com/space-exploration/on-this-day-in-space-november-28-2026",
+    "SentDate": "2026-11-29 08:00:31"
+  },
+  {
+    "CanonicalKey": "https://space.com/space-exploration/on-this-day-in-space-november-26-2026",
+    "SentDate": "2026-11-29 08:00:34"
+  },
+  {
+    "CanonicalKey": "https://space.com/space-exploration/launches-spacecraft/rocket-lab-sending-japanese-satellite-to-orbit-on-thanksgiving-day-launch-watch-it-live",
+    "SentDate": "2026-11-29 08:00:36"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/trade/342399-us-proposes-additional-tariffs-of-up-to-18-on-thai-exports-putting-trade-agreement-negotiations-back-in-focus",
+    "SentDate": "2026-11-29 08:00:45"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/opinion/342594-asean3-finance-think-tank-network-aftn-stocktake-report",
+    "SentDate": "2026-11-29 08:00:50"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/news/342624-thailand-business-news-morning-briefing-14",
+    "SentDate": "2026-11-29 08:00:53"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/asean/brunei/341763-bruneis-stock-exchange-creating-a-market-beyond-a-marketplace",
+    "SentDate": "2026-11-29 08:00:57"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/investment/342657-thailand-boi-raises-investment-thresholds-and-expands-fastpass-for-2027",
+    "SentDate": "2026-11-29 08:01:00"
+  },
+  {
+    "CanonicalKey": "https://elpais.com/quadern/literatura/2026-11-28/dretes-esquerres-i-escriptores-que-debaten-sobre-tenir-fills-les-guerres-catalanes-de-la-natalitat.html",
+    "SentDate": "2026-11-29 08:01:09"
+  },
+  {
+    "CanonicalKey": "https://elpais.com/escaparate/ofertas-y-descuentos/probamos-crema-pdrn-medicube-oferta-pre-black-friday-2026.html",
+    "SentDate": "2026-11-29 08:01:13"
+  },
+  {
+    "CanonicalKey": "https://elpais.com/espana/madrid/2026-11-28/madrid-se-organiza-ante-la-desproteccion-patrimonial-de-la-casa-de-campo.html",
+    "SentDate": "2026-11-29 08:01:17"
+  },
+  {
+    "CanonicalKey": "https://elpais.com/opinion/2026-11-28/david-le-hace-un-rasguno-a-goliat.html",
+    "SentDate": "2026-11-29 08:01:20"
+  },
+  {
+    "CanonicalKey": "https://elpais.com/internacional/2026-11-28/los-rohinyas-esperan-que-el-tribunal-penal-internacional-haga-justicia.html",
+    "SentDate": "2026-11-29 08:01:24"
+  },
+  {
+    "CanonicalKey": "https://investing.com/news/commodities-news/exclusivefrench-sugar-groups-offer-droughthit-farmers-aid-to-secure-plantings-5053546",
+    "SentDate": "2026-11-29 08:01:33"
+  },
+  {
+    "CanonicalKey": "https://economictimes.indiatimes.com/markets/forex/rupee-rally-takes-a-hit-as-ai-trade-revival-dents-shares-currency-sees-weekly-dip/articleshow/136218142.cms",
+    "SentDate": "2026-11-29 08:01:39"
+  },
+  {
+    "CanonicalKey": "https://fintech.ca/2026/11/23/balance-monument-bank-tokenization-milestone-uk",
+    "SentDate": "2026-11-29 08:01:43"
+  },
+  {
+    "CanonicalKey": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms",
+    "SentDate": "2026-11-29 08:01:48"
+  },
+  {
+    "CanonicalKey": "https://fintech.ca/2026/11/24/montreal-startup-seed-capital-innovate-insurance-ai",
+    "SentDate": "2026-11-29 08:02:00"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102",
+    "SentDate": "2026-11-29 08:02:08"
+  },
+  {
+    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/all-rocky-and-creed-movies-ranked-by-tomatometer",
+    "SentDate": "2026-11-29 08:02:11"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/markets-festivals/indonesian-film-crews-amar-bank-cash-flow-gaps-jaff-market-1236960162",
+    "SentDate": "2026-11-29 08:02:13"
+  },
+  {
+    "CanonicalKey": "https://slashfilm.com/2321996/pierce-brosnan-daniel-craig-bond-girl-spy-movie-the-november-man",
+    "SentDate": "2026-11-29 08:02:16"
+  },
+  {
+    "CanonicalKey": "https://slashfilm.com/2329744/daniel-craig-james-bond-movies-2026-first-watch-thoughts",
+    "SentDate": "2026-11-29 08:02:19"
+  },
+  {
+    "CanonicalKey": "https://fastcompany.com/91648541/ai-may-not-be-a-bubble-but-the-way-were-financing-it-might-be",
+    "SentDate": "2026-11-29 08:02:29"
+  },
+  {
+    "CanonicalKey": "https://fastcompany.com/91647985/openai-published-its-ai-progress-meter-to-encourage-a-slowdown-it-wont-work",
+    "SentDate": "2026-11-29 08:02:33"
+  },
+  {
+    "CanonicalKey": "https://fastcompany.com/91643471/will-ai-take-your-job-3-principles",
+    "SentDate": "2026-11-29 08:02:37"
+  },
+  {
+    "CanonicalKey": "https://fastcompany.com/91647665/anthropic-who-puts-a-price-on-the-risk",
+    "SentDate": "2026-11-29 08:02:41"
+  },
+  {
+    "CanonicalKey": "https://wired.com/story/ai-solved-maths-most-famous-problem",
+    "SentDate": "2026-11-29 08:02:44"
   }
 ]
