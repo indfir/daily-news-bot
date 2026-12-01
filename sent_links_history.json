@@ -1,125 +1,5 @@
 [
   {
-    "CanonicalKey": "https://crypto.news/nasdaq-okxice-tokenized-stock-trading-objections",
-    "SentDate": "2026-11-01 05:58:16"
-  },
-  {
-    "CanonicalKey": "https://economictimes.indiatimes.com/markets/stocks/earnings/varun-beverages-q3-net-profit-rises-13-yoy-but-margins-fall/articleshow/135387006.cms",
-    "SentDate": "2026-11-01 05:58:20"
-  },
-  {
-    "CanonicalKey": "https://economictimes.indiatimes.com/markets/commodities/news/tech-rout-drives-gold-to-one-year-low-white-metals-sink-deep-into-oversold-zone/articleshow/135386768.cms",
-    "SentDate": "2026-11-01 05:58:25"
-  },
-  {
-    "CanonicalKey": "https://crypto.news/bitcoin-treasuries-strategy-strive-preferred-shares",
-    "SentDate": "2026-11-01 05:58:28"
-  },
-  {
-    "CanonicalKey": "https://crypto.news/bitcoin-etfs-643-million-outflows-october-30",
-    "SentDate": "2026-11-01 05:58:31"
-  },
-  {
-    "CanonicalKey": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack",
-    "SentDate": "2026-11-01 05:58:39"
-  },
-  {
-    "CanonicalKey": "https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents",
-    "SentDate": "2026-11-01 05:58:42"
-  },
-  {
-    "CanonicalKey": "https://github.blog/news-insights/company-news/github-availability-report-september-2026",
-    "SentDate": "2026-11-01 05:58:45"
-  },
-  {
-    "CanonicalKey": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code",
-    "SentDate": "2026-11-01 05:58:48"
-  },
-  {
-    "CanonicalKey": "https://nasdaq.com/articles/global-indexes/inside-the-index/abnb",
-    "SentDate": "2026-11-01 05:59:03"
-  },
-  {
-    "CanonicalKey": "https://seekingalpha.com/article/4960635-mainstreet-bancshares-inc-mnsb-q3-2026-earnings-call-transcript",
-    "SentDate": "2026-11-01 05:59:07"
-  },
-  {
-    "CanonicalKey": "https://nasdaq.com/economic-institute/the-print/costs-10-cents-to-trade-10000",
-    "SentDate": "2026-11-01 05:59:23"
-  },
-  {
-    "CanonicalKey": "https://seekingalpha.com/article/4960660-palfinger-ag-plfrf-q3-2026-earnings-call-transcript",
-    "SentDate": "2026-11-01 05:59:25"
-  },
-  {
-    "CanonicalKey": "https://seekingalpha.com/article/4960548-puig-brands-s-a-pugby-analyst-investor-day-transcript",
-    "SentDate": "2026-11-01 05:59:31"
-  },
-  {
-    "CanonicalKey": "https://cordcuttersnews.com/the-5-best-streaming-services-for-horror-movies",
-    "SentDate": "2026-11-01 05:59:41"
-  },
-  {
-    "CanonicalKey": "https://aws.amazon.com/blogs/machine-learning/fleet-wide-computer-vision-lifecycle-at-the-edge-with-sagemaker-sdk-v3",
-    "SentDate": "2026-11-01 05:59:50"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/accelerating-gemini-nano-models-on-pixel-with-frozen-multi-token-prediction",
-    "SentDate": "2026-11-01 05:59:54"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data",
-    "SentDate": "2026-11-01 06:00:00"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/beyond-one-on-one-authoring-simulating-and-testing-dynamic-human-ai-group-conversations",
-    "SentDate": "2026-11-01 06:00:03"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
-    "SentDate": "2026-11-01 06:00:06"
-  },
-  {
-    "CanonicalKey": "https://thespacereview.com/article/5286/1",
-    "SentDate": "2026-11-01 06:00:16"
-  },
-  {
-    "CanonicalKey": "https://thespacereview.com/article/5040/1",
-    "SentDate": "2026-11-01 06:00:19"
-  },
-  {
-    "CanonicalKey": "https://thespacereview.com/article/4675/1",
-    "SentDate": "2026-11-01 06:00:24"
-  },
-  {
-    "CanonicalKey": "https://thespacereview.com/article/4739/1",
-    "SentDate": "2026-11-01 06:00:28"
-  },
-  {
-    "CanonicalKey": "https://thespacereview.com/article/4957/1",
-    "SentDate": "2026-11-01 06:00:31"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/wirtschaft/technologie/usa-binance-hackerangriff-verluste-100.html",
-    "SentDate": "2026-11-01 06:00:46"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/inland/gesellschaft/jugendproteste-102.html",
-    "SentDate": "2026-11-01 06:00:50"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/wirtschaft/finanzen/ki-geldanlage-chatgpt-anlagetipps-risiken-100.html",
-    "SentDate": "2026-11-01 06:00:54"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/ausland/afrika/westsahara-un-mission-100.html",
-    "SentDate": "2026-11-01 06:00:57"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/kultur/horror-serien-hype-100.html",
-    "SentDate": "2026-11-01 06:01:01"
-  },
-  {
     "CanonicalKey": "https://cnbc.com/2026/10/20/imf-debt-yields-russia-china-takeaway-.html",
     "SentDate": "2026-11-02 06:17:25"
   },
@@ -4498,5 +4378,165 @@
   {
     "CanonicalKey": "https://cryptobreaking.com/solarious-announces-black-friday-solar",
     "SentDate": "2026-11-30 08:48:47"
+  },
+  {
+    "CanonicalKey": "https://nulltx.com/akashs-solana-migration-clears-november-2-vote-at-97-with-four-more-on-chain-decisions-ahead",
+    "SentDate": "2026-12-01 16:11:53"
+  },
+  {
+    "CanonicalKey": "https://globalcryptopress.com/2026/11/a-multisig-wallet-just-lost-645-million.html",
+    "SentDate": "2026-12-01 16:11:56"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/mymoney/20261201125449-74-790076/video-aaji-ungkap-4-sebab-sengketa-pengajuan-klaim-asuransi-solusinya",
+    "SentDate": "2026-12-01 16:11:59"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/lifestyle/20261201125505-33-790077/pendaftaran-whv-australia-dibuka-simak-aturan-baru-sistem-ballot",
+    "SentDate": "2026-12-01 16:12:02"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/news/20261201135209-4-790112/banyak-event-hotel-di-bali-jakarta-padat-selama-oktober-2026",
+    "SentDate": "2026-12-01 16:12:06"
+  },
+  {
+    "CanonicalKey": "https://financeasia.com/article/herbert-smith-freehills-kramer-adds-partner-to-asia-project-finance-practice/508773",
+    "SentDate": "2026-12-01 16:12:19"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/asean/singapore/342385-the-2027-singapore-cfo-agenda-finance-transformation-ai-integration-and-enhanced-financial-control",
+    "SentDate": "2026-12-01 16:12:23"
+  },
+  {
+    "CanonicalKey": "https://investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
+    "SentDate": "2026-12-01 16:12:26"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/opinion/342990-thailands-ai-boom-may-increase-inequality-and-economic-vulnerability",
+    "SentDate": "2026-12-01 16:12:29"
+  },
+  {
+    "CanonicalKey": "https://thailand-business-news.com/markets/343164-asian-markets-turn-mixed-as-stronger-dollar-and-us-yields-revive-concerns-over-technology-valuations",
+    "SentDate": "2026-12-01 16:12:32"
+  },
+  {
+    "CanonicalKey": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams",
+    "SentDate": "2026-12-01 16:12:39"
+  },
+  {
+    "CanonicalKey": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26",
+    "SentDate": "2026-12-01 16:12:46"
+  },
+  {
+    "CanonicalKey": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-part2",
+    "SentDate": "2026-12-01 16:12:53"
+  },
+  {
+    "CanonicalKey": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
+    "SentDate": "2026-12-01 16:12:56"
+  },
+  {
+    "CanonicalKey": "https://magazine.sebastianraschka.com/p/state-of-llms-2025",
+    "SentDate": "2026-12-01 16:12:59"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
+    "SentDate": "2026-12-01 16:13:08"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
+    "SentDate": "2026-12-01 16:13:12"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
+    "SentDate": "2026-12-01 16:13:15"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+    "SentDate": "2026-12-01 16:13:18"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
+    "SentDate": "2026-12-01 16:13:21"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/best-black-friday-apple-tv-deal-still-live-2026",
+    "SentDate": "2026-12-01 16:13:30"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/nov-30-motorola-razr-fold-free-cyber-monday-deal",
+    "SentDate": "2026-12-01 16:13:32"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/cyber-monday-best-airpods-live-deals-2026",
+    "SentDate": "2026-12-01 16:13:36"
+  },
+  {
+    "CanonicalKey": "https://readwrite.com/senate-passes-death-bets-act-to-ban-death-and-war-prediction-contracts-in-law",
+    "SentDate": "2026-12-01 16:13:39"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/ai-powered-cyberattacks-overwhelm-cybersecurity-firms",
+    "SentDate": "2026-12-01 16:13:41"
+  },
+  {
+    "CanonicalKey": "https://space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
+    "SentDate": "2026-12-01 16:13:50"
+  },
+  {
+    "CanonicalKey": "https://space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
+    "SentDate": "2026-12-01 16:13:53"
+  },
+  {
+    "CanonicalKey": "https://jpl.nasa.gov/news/archival-data-from-nasas-neowise-tracks-star-turning-into-black-hole",
+    "SentDate": "2026-12-01 16:13:57"
+  },
+  {
+    "CanonicalKey": "https://jpl.nasa.gov/news/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025",
+    "SentDate": "2026-12-01 16:14:00"
+  },
+  {
+    "CanonicalKey": "https://jpl.nasa.gov/news/one-of-nasas-key-cameras-orbiting-mars-takes-100000th-image",
+    "SentDate": "2026-12-01 16:14:04"
+  },
+  {
+    "CanonicalKey": "https://decider.com/2026/11/30/monday-night-football-tonight-channel-abc-mnf-fgame-free-live-stream",
+    "SentDate": "2026-12-01 16:14:14"
+  },
+  {
+    "CanonicalKey": "https://collider.com/christopher-nolan-memento-cut-from-netflix",
+    "SentDate": "2026-12-01 16:14:17"
+  },
+  {
+    "CanonicalKey": "https://aintitcool.com/thedeputytrailer2026-83663",
+    "SentDate": "2026-12-01 16:14:20"
+  },
+  {
+    "CanonicalKey": "https://aintitcool.com/othermommytrailer2026-83657",
+    "SentDate": "2026-12-01 16:14:23"
+  },
+  {
+    "CanonicalKey": "https://aintitcool.com/jameskniestinterview2026devilsmouth-83656",
+    "SentDate": "2026-12-01 16:14:27"
+  },
+  {
+    "CanonicalKey": "https://phys.org/news/2026-11-carbon-footprints-food-emissions-involve.html",
+    "SentDate": "2026-12-01 16:14:36"
+  },
+  {
+    "CanonicalKey": "https://phys.org/news/2026-11-chromosome-flip-asian-treefrogs-species.html",
+    "SentDate": "2026-12-01 16:14:40"
+  },
+  {
+    "CanonicalKey": "https://phys.org/news/2026-11-healthy-dogs-backfire-efforts-disease.html",
+    "SentDate": "2026-12-01 16:14:44"
+  },
+  {
+    "CanonicalKey": "https://phys.org/news/2026-11-ai-health-advice-accountability.html",
+    "SentDate": "2026-12-01 16:14:55"
+  },
+  {
+    "CanonicalKey": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
+    "SentDate": "2026-12-01 16:14:58"
   }
 ]
