@@ -1,165 +1,5 @@
 [
   {
-    "CanonicalKey": "https://cnbc.com/2026/10/20/imf-debt-yields-russia-china-takeaway-.html",
-    "SentDate": "2026-11-02 06:17:25"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/21/goldman-sachs-jpmorgan-morgan-stanley-ai-trading.html",
-    "SentDate": "2026-11-02 06:17:29"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/14/bank-of-america-bac-q3-2026-earnings.html",
-    "SentDate": "2026-11-02 06:17:33"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/17/dead-money-for-a-decade-hedge-fund-approach-that-may-trump-bonds.html",
-    "SentDate": "2026-11-02 06:17:37"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/10/12/the-bull-market-just-turned-four-after-climbing-a-wall-of-worry.html",
-    "SentDate": "2026-11-02 06:17:42"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/10/261030002931.htm",
-    "SentDate": "2026-11-02 06:17:50"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/10/261026225615.htm",
-    "SentDate": "2026-11-02 06:17:54"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/10/261028232719.htm",
-    "SentDate": "2026-11-02 06:17:57"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/10/261027063704.htm",
-    "SentDate": "2026-11-02 06:18:00"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/10/261026225606.htm",
-    "SentDate": "2026-11-02 06:18:03"
-  },
-  {
-    "CanonicalKey": "https://mashable.com/tech/best-early-black-friday-self-emptying-vacuum-deals-2026",
-    "SentDate": "2026-11-02 06:18:11"
-  },
-  {
-    "CanonicalKey": "https://mashable.com/tech/oct-30-legend-of-zelda-ocarina-of-time-preorder-last-chance-deal",
-    "SentDate": "2026-11-02 06:18:13"
-  },
-  {
-    "CanonicalKey": "https://mashable.com/life/creative-and-fun-halloween-costumes",
-    "SentDate": "2026-11-02 06:18:16"
-  },
-  {
-    "CanonicalKey": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
-    "SentDate": "2026-11-02 06:18:19"
-  },
-  {
-    "CanonicalKey": "https://mashable.com/tech/oct-31-early-black-friday-apple-airtags-deal",
-    "SentDate": "2026-11-02 06:18:21"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2016/05/how-to-see-transit-of-mercury-on-may-9.html",
-    "SentDate": "2026-11-02 06:18:31"
-  },
-  {
-    "CanonicalKey": "https://earthsky.org/space/did-comets-seed-life-on-earth-prebiotic-molecules-alma",
-    "SentDate": "2026-11-02 06:18:34"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2017/02/spacex-dragon-launches-from-apollo-pad.html",
-    "SentDate": "2026-11-02 06:18:36"
-  },
-  {
-    "CanonicalKey": "https://nasaspaceflight.com/2026/10/construction-timeline-comparisons",
-    "SentDate": "2026-11-02 06:18:40"
-  },
-  {
-    "CanonicalKey": "https://irishspaceblog.blogspot.com/2016/02/veteran-cosmonauts-complete-spacewalk.html",
-    "SentDate": "2026-11-02 06:18:43"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/neuralgcm-harnesses-ai-to-better-simulate-long-range-global-precipitation",
-    "SentDate": "2026-11-02 06:18:54"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression",
-    "SentDate": "2026-11-02 06:18:58"
-  },
-  {
-    "CanonicalKey": "https://research.google/blog/how-ai-trained-on-birds-is-surfacing-underwater-mysteries",
-    "SentDate": "2026-11-02 06:19:02"
-  },
-  {
-    "CanonicalKey": "https://aws.amazon.com/blogs/machine-learning/lend-and-borrow-resources-across-teams-with-aws-batchs-quota-management-for-sagemaker-training-jobs",
-    "SentDate": "2026-11-02 06:19:05"
-  },
-  {
-    "CanonicalKey": "https://aws.amazon.com/blogs/machine-learning/configure-the-chatgpt-desktop-app-with-amazon-bedrock-in-aws-govcloud-us",
-    "SentDate": "2026-11-02 06:19:08"
-  },
-  {
-    "CanonicalKey": "https://thelocal.com/20261031/spanish-inflation-stays-at-three-year-high-before-election",
-    "SentDate": "2026-11-02 06:19:28"
-  },
-  {
-    "CanonicalKey": "https://thelocal.com/20261029/europeans-and-canadians-set-to-get-more-opportunities-to-move-across-atlantic",
-    "SentDate": "2026-11-02 06:19:32"
-  },
-  {
-    "CanonicalKey": "https://thelocal.com/20261030/eu-to-slap-new-e2-fee-on-online-shopping-orders-from-outside-europe",
-    "SentDate": "2026-11-02 06:19:37"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/ausland/amerika/usa-midterms-colorado-100.html",
-    "SentDate": "2026-11-02 06:19:41"
-  },
-  {
-    "CanonicalKey": "https://tagesschau.de/ausland/afrika/kongo-ebola-tote-106.html",
-    "SentDate": "2026-11-02 06:19:44"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/hacks/tether-freezes-971-million-usdt-in-wallet-linked-to-suspected-binance-drain",
-    "SentDate": "2026-11-02 06:19:52"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/hacks/fbi-attributes-6-billion-plus-binance-hack-to-north-korea",
-    "SentDate": "2026-11-02 06:19:55"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/hacks/cz-says-binance-hack-leaves-2-billion-gap-points-to-spacex-shares",
-    "SentDate": "2026-11-02 06:19:59"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/defi/uniswap-volume-tops-5-97-billion-as-ethereum-trading-surges",
-    "SentDate": "2026-11-02 06:20:02"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/security/trezor-urges-cryptobilis-buyers-to-move-funds-after-implant-report",
-    "SentDate": "2026-11-02 06:20:05"
-  },
-  {
-    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/movies-certified-fresh-verified-hot",
-    "SentDate": "2026-11-02 06:20:13"
-  },
-  {
-    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/popular-tv-shows",
-    "SentDate": "2026-11-02 06:20:17"
-  },
-  {
-    "CanonicalKey": "https://editorial.rottentomatoes.com/article/weekend-box-office-street-fighter-week-1",
-    "SentDate": "2026-11-02 06:20:20"
-  },
-  {
-    "CanonicalKey": "https://editorial.rottentomatoes.com/article/slashers-and-monsters-and-gore-oh-my-which-horror-subgenre-is-the-best",
-    "SentDate": "2026-11-02 06:20:23"
-  },
-  {
-    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/how-to-watch-the-dcu-in-order",
-    "SentDate": "2026-11-02 06:20:25"
-  },
-  {
     "CanonicalKey": "https://financemagnates.com/thought-leadership/ctrader-showcases-ai-powered-trading-capabilities-at-the-trading-festival-mexico",
     "SentDate": "2026-11-03 08:56:37"
   },
@@ -4538,5 +4378,157 @@
   {
     "CanonicalKey": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
     "SentDate": "2026-12-01 16:14:58"
+  },
+  {
+    "CanonicalKey": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+    "SentDate": "2026-12-02 22:53:17"
+  },
+  {
+    "CanonicalKey": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+    "SentDate": "2026-12-02 22:53:19"
+  },
+  {
+    "CanonicalKey": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+    "SentDate": "2026-12-02 22:53:23"
+  },
+  {
+    "CanonicalKey": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+    "SentDate": "2026-12-02 22:53:25"
+  },
+  {
+    "CanonicalKey": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+    "SentDate": "2026-12-02 22:53:28"
+  },
+  {
+    "CanonicalKey": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+    "SentDate": "2026-12-02 22:53:36"
+  },
+  {
+    "CanonicalKey": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+    "SentDate": "2026-12-02 22:53:38"
+  },
+  {
+    "CanonicalKey": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
+    "SentDate": "2026-12-02 22:53:42"
+  },
+  {
+    "CanonicalKey": "https://technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+    "SentDate": "2026-12-02 22:53:44"
+  },
+  {
+    "CanonicalKey": "https://technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+    "SentDate": "2026-12-02 22:53:47"
+  },
+  {
+    "CanonicalKey": "https://wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
+    "SentDate": "2026-12-02 22:53:55"
+  },
+  {
+    "CanonicalKey": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name",
+    "SentDate": "2026-12-02 22:53:58"
+  },
+  {
+    "CanonicalKey": "https://futurism.com/artificial-intelligence/bankrupt-chatbot-startup-sell-child-data",
+    "SentDate": "2026-12-02 22:54:02"
+  },
+  {
+    "CanonicalKey": "https://futurism.com/future-society/academic-economists-ai-bubble-bursting-finance-journalism",
+    "SentDate": "2026-12-02 22:54:05"
+  },
+  {
+    "CanonicalKey": "https://futurism.com/artificial-intelligence/trump-nvidia-sex-joke",
+    "SentDate": "2026-12-02 22:54:07"
+  },
+  {
+    "CanonicalKey": "https://france24.com/en/video/20261202-warren-buffett-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96",
+    "SentDate": "2026-12-02 22:54:16"
+  },
+  {
+    "CanonicalKey": "https://france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
+    "SentDate": "2026-12-02 22:54:20"
+  },
+  {
+    "CanonicalKey": "https://france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
+    "SentDate": "2026-12-02 22:54:23"
+  },
+  {
+    "CanonicalKey": "https://theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+    "SentDate": "2026-12-02 22:54:26"
+  },
+  {
+    "CanonicalKey": "https://france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-from-rome-and-the-vatican-with-seema-gupta",
+    "SentDate": "2026-12-02 22:54:29"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/market/20261202154801-17-790546/ihsg-berakhir-di-zona-merah-melemah-076-ke-level-543458",
+    "SentDate": "2026-12-02 22:54:38"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/market/20261202174722-17-790604/bni-pertamina-kolaborasi-demi-transisi-ekonomi-berkelanjutan-di-cop31",
+    "SentDate": "2026-12-02 22:54:40"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/news/20261202161224-4-790551/kepala-daerah-perlu-kebut-belanja-daerah-untuk-dongkrak-ekonomi",
+    "SentDate": "2026-12-02 22:54:44"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/news/20261202180505-8-790607/simak-ini-kata-bank-indonesia-soal-arah-ekonomi-kebijakan-di-2027",
+    "SentDate": "2026-12-02 22:54:46"
+  },
+  {
+    "CanonicalKey": "https://cnbcindonesia.com/lifestyle/20261202162424-33-790560/15-petuah-warren-buffett-biar-jadi-kaya-bisnis-investasi-kehidupan",
+    "SentDate": "2026-12-02 22:54:49"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece",
+    "SentDate": "2026-12-02 22:54:59"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai",
+    "SentDate": "2026-12-02 22:55:05"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026",
+    "SentDate": "2026-12-02 22:55:11"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/must-see-teaser-trailer-for-star-wars-starfighter-with-ryan-gosling",
+    "SentDate": "2026-12-02 22:55:20"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/edinburgh-sapphic-film-the-education-of-jane-cumming-uk-trailer",
+    "SentDate": "2026-12-02 22:55:24"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/wild-trailer-for-games-we-play-survival-thriller-starring-margot-pitts",
+    "SentDate": "2026-12-02 22:55:27"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/another-creepy-trailer-for-artificial-ai-movie",
+    "SentDate": "2026-12-02 22:55:31"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/first-teaser-for-heist-thriller-the-take-feat-washington-pattinson",
+    "SentDate": "2026-12-02 22:55:34"
+  },
+  {
+    "CanonicalKey": "https://planetary.org/the-downlink/total-solar-eclipse-edition",
+    "SentDate": "2026-12-02 22:55:42"
+  },
+  {
+    "CanonicalKey": "https://planetary.org/articles/how-to-log-in-to-the-planetary-society-member-community",
+    "SentDate": "2026-12-02 22:55:45"
+  },
+  {
+    "CanonicalKey": "https://planetary.org/articles/meet-the-nancy-grace-roman-space-telescope",
+    "SentDate": "2026-12-02 22:55:48"
+  },
+  {
+    "CanonicalKey": "https://planetary.org/articles/best-of-2026-winners",
+    "SentDate": "2026-12-02 22:55:51"
+  },
+  {
+    "CanonicalKey": "https://theguardian.com/science/2026/nov/27/astronomer-decision-spacex-datacenters",
+    "SentDate": "2026-12-02 22:55:53"
   }
 ]

@@ -1,322 +1,306 @@
 [
   {
     "Topic": "Trading & Crypto",
-    "Title": "Akash’s Solana Migration Clears November 2 Vote at 97%, With Four More On-Chain Decisions Ahead",
-    "Link": "https://nulltx.com/akashs-solana-migration-clears-november-2-vote-at-97-with-four-more-on-chain-decisions-ahead",
-    "ImageUrl": "https://cdn.nulltx.com/uploads/1793623452512-jfz2hoqo0db.jpg",
+    "Title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+    "Link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+    "ImageUrl": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/bitcoin-down-crash-decrypt-style-1-gID_7.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-01 16:11:53"
+    "Date": "2026-12-02 22:53:17"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "A Multisig Wallet Just Lost $6.45 Million - and Not One Owner Signed a Thing",
-    "Link": "https://www.globalcryptopress.com/2026/11/a-multisig-wallet-just-lost-645-million.html",
+    "Title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+    "Link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+    "ImageUrl": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/05/Bitcoin-decrypt-style-19-gID_7.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:19"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+    "Link": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+    "ImageUrl": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2026/02/decrypt-style-anthropic-2-gID_7.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:23"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features",
+    "Link": "https://decrypt.co/384286/bitcoin-researchers-propose-quantum-resistant-signatures",
+    "ImageUrl": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/06/bitcoin-decrypt-style-pixel-gID_7.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:25"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
+    "Link": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+    "ImageUrl": "https://cdn.decrypt.co/resize/1024/height/512/wp-content/uploads/2025/07/Bitcoin-chart-decrypt-style-01-gID_7.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:28"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+    "Link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "ImageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:36"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "AWS is making Anthropic Claude available on-premises for the first time",
+    "Link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+    "ImageUrl": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:38"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "AI data startup Eon raises $250M at $7B valuation",
+    "Link": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "ImageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Eon-Founders.jpeg?resize=1200,803",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:42"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Greater Zurich: A frontier lab for physical AI",
+    "Link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png?resize=1200,600",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:44"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "AI has helped crack the No. 1 problem in math. What now?",
+    "Link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:47"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "Link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "ImageUrl": "https://media.wired.com/photos/6b0db87536ddeb589ef175ca/191:100/w_1280,c_limit/Science_Elonneuralink_v3.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:55"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Trump Furious That Nobody Is Calling AI by His Dingbat New Name for It",
+    "Link": "https://futurism.com/artificial-intelligence/trump-furious-nobody-calling-ai-new-name",
+    "ImageUrl": "https://futurism.com/wp-content/uploads/2026/11/trump-furious-nobody-calling-ai-new-name.jpg?quality=85&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:53:58"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Bankrupt Chatbot Startup Looking to Sell Troves of Child Data Tries and Fails to Conceal the Identity of Weirdly Named Bidder",
+    "Link": "https://futurism.com/artificial-intelligence/bankrupt-chatbot-startup-sell-child-data",
+    "ImageUrl": "https://futurism.com/wp-content/uploads/2026/11/bankrupt-chatbot-startup-child-data.jpg?quality=85&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:02"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Academics Say AI Bubble May Be Bursting at This Exact Moment",
+    "Link": "https://futurism.com/future-society/academic-economists-ai-bubble-bursting-finance-journalism",
+    "ImageUrl": "https://futurism.com/wp-content/uploads/2026/12/academics-ai-bubble-bursting.jpg?w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:05"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Trump Thinks CEOs Using Their Employees for Sex Is a Big Joke",
+    "Link": "https://futurism.com/artificial-intelligence/trump-nvidia-sex-joke",
+    "ImageUrl": "https://futurism.com/wp-content/uploads/2026/11/trump-ceo-sex-big-joke_055ee9.jpg?w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:07"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Warren Buffett, 'Oracle of Omaha' and billionaire philanthropist, dies at 96",
+    "Link": "https://www.france24.com/en/video/20261202-warren-buffett-oracle-of-omaha-and-billionaire-philanthropist-dies-at-96",
+    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-02 22:54:16"
+  },
+  {
+    "Topic": "General News",
+    "Title": "'Reckless campaign of aggression': NATO Foreign ministers hold talks amid Russian threats",
+    "Link": "https://www.france24.com/en/video/20261202-reckless-campaign-of-aggression-nato-foreign-ministers-hold-talks-amid-russian-threats",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/OtAG.JPG/960px-OtAG.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-02 22:54:20"
+  },
+  {
+    "Topic": "General News",
+    "Title": "FRANCE 24's 20th anniversary: Reporting on Ukraine's turning points with Gulliver Cragg",
+    "Link": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-on-ukraine-s-turning-points-with-gulliver-cragg",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-01 16:11:56"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Video: AAJI Ungkap 4 Sebab Sengketa Pengajuan Klaim Asuransi-Solusinya",
-    "Link": "https://www.cnbcindonesia.com/mymoney/20261201125449-74-790076/video-aaji-ungkap-4-sebab-sengketa-pengajuan-klaim-asuransi-solusinya",
-    "ImageUrl": "https://awsimages.detik.net.id/visual/2026/12/01/aaji-ungkap-4-sebab-sengketa-pengajuan-klaim-antara-nasabah-asuransi-1796104588613_169.png?w=650&q=90",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:11:59"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Pendaftaran WHV Australia Dibuka, Simak Aturan Baru Sistem Ballot",
-    "Link": "https://www.cnbcindonesia.com/lifestyle/20261201125505-33-790077/pendaftaran-whv-australia-dibuka-simak-aturan-baru-sistem-ballot",
-    "ImageUrl": "https://awsimages.detik.net.id/visual/2024/05/13/yachting-sailing-aus-sailgp_169.jpeg?w=650&q=90",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:02"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Banyak Event, Hotel di Bali-Jakarta Padat Selama Oktober 2026",
-    "Link": "https://www.cnbcindonesia.com/news/20261201135209-4-790112/banyak-event-hotel-di-bali-jakarta-padat-selama-oktober-2026",
-    "ImageUrl": "https://awsimages.detik.net.id/visual/2018/11/11/bd6932cb-9d4b-412d-80e0-2b125351b01d_169.jpeg?w=650&q=90",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:06"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Herbert Smith Freehills Kramer adds partner to Asia project finance practice",
-    "Link": "https://www.financeasia.com/article/herbert-smith-freehills-kramer-adds-partner-to-asia-project-finance-practice/508773",
-    "ImageUrl": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2f20261126062449_shutterstock_2690355681.jpg&amp;h=630&amp;w=1200&amp;q=100&amp;v=6f1ca3c47c&amp;c=1",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:19"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "The 2027 Singapore CFO Agenda: Finance Transformation, AI Integration, and Enhanced Financial Control",
-    "Link": "https://www.thailand-business-news.com/asean/singapore/342385-the-2027-singapore-cfo-agenda-finance-transformation-ai-integration-and-enhanced-financial-control",
-    "ImageUrl": "https://i0.wp.com/r2.thailand-business-news.com/wp-content/uploads/2026/11/The-2027-Singapore-CFO-Agenda-Finance-Transformation-AI-and-Financial.jpg?fit=900%2C506&amp;ssl=1",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:23"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Dollar wobbles near 20-month high before US labour data",
-    "Link": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Baker_Charleston.jpg/960px-Baker_Charleston.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:12:26"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Thailand’s AI boom may increase inequality and economic vulnerability",
-    "Link": "https://www.thailand-business-news.com/opinion/342990-thailands-ai-boom-may-increase-inequality-and-economic-vulnerability",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Space_opera_1_%E2%80%93_Midjourney_%E2%80%93_Jason_M._Allen_%E2%80%93_Colorado_State_Fair_Fine_Arts_Competition_entrant.jpg/960px-Space_opera_1_%E2%80%93_Midjourney_%E2%80%93_Jason_M._Allen_%E2%80%93_Colorado_State_Fair_Fine_Arts_Competition_entrant.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:12:29"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Asian markets turn mixed as stronger dollar and US yields revive concerns over technology valuations",
-    "Link": "https://www.thailand-business-news.com/markets/343164-asian-markets-turn-mixed-as-stronger-dollar-and-us-yields-revive-concerns-over-technology-valuations",
-    "ImageUrl": "https://i0.wp.com/r2.thailand-business-news.com/wp-content/uploads/2026/12/japan-stocks.jpg?fit=1290%2C860&amp;ssl=1",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:32"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-    "Link": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
-    "ImageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/HLTH-scaled.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:39"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "NVIDIA DGX Spark Developer Kit Turns a Desk Into a Supercomputing Lab",
-    "Link": "https://blogs.nvidia.com/blog/dgx-spark-hpc-developer-kit-sc26/",
-    "ImageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nv-blog-1280x680-1.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:46"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "LLM Research Papers: The 2025 List (July to December)",
-    "Link": "https://magazine.sebastianraschka.com/p/llm-research-papers-2025-part2",
-    "ImageUrl": "https://substackcdn.com/image/fetch/$s_!9GTH!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0fa9edc-7d0a-4480-9f84-0aa524542654_1688x1502.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:53"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Building an AI Text Detector From Scratch",
-    "Link": "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch",
-    "ImageUrl": "https://substackcdn.com/image/fetch/$s_!Om23!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F875b5076-19a9-4ffe-91d4-cafa156f650a_5343x5696.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:56"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "The State Of LLMs 2025: Progress, Problems, and Predictions",
-    "Link": "https://magazine.sebastianraschka.com/p/state-of-llms-2025",
-    "ImageUrl": "https://substackcdn.com/image/fetch/$s_!RdO6!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfad3fc4-b195-4e7e-a6a7-7701b59ed57b_1394x918.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:12:59"
+    "Date": "2026-12-02 22:54:23"
   },
   {
     "Topic": "General News",
-    "Title": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
-    "Link": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
-    "ImageUrl": "https://images.tagesschau.de/image/97b270d2-b011-417c-8bfb-4d48c518ba7f/AAABoiwfLk4/AAABnSSvrFg/16x9-big/migranten-la-restina-100.jpg?width=1280",
+    "Title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+    "Link": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+    "ImageUrl": "https://i.guim.co.uk/img/media/56d6f37db86b4dbf3d9a9e484b3a718b930fe49c/422_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fc1efb2e93085392fae0e81785c594b4",
     "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:08"
+    "Date": "2026-12-02 22:54:26"
   },
   {
     "Topic": "General News",
-    "Title": "Marktbericht: DAX kann Plus nicht halten",
-    "Link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-inflation-102.html",
-    "ImageUrl": "https://images.tagesschau.de/image/e145c37b-87b2-48ab-b778-e196f4c6e293/AAABocSDuHQ/AAABnSSvrFg/16x9-big/boerse-556.jpg?width=1280",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:12"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Israelische Siedler greifen Journalisten im Westjordanland an",
-    "Link": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
-    "ImageUrl": "https://images.tagesschau.de/image/4ebe62a3-09b9-4a76-983e-0d8feebc4352/AAABoiw7osE/AAABnSSvrFg/16x9-big/journalisten-ramallah-100.jpg?width=1280",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:15"
-  },
-  {
-    "Topic": "General News",
-    "Title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
-    "Link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
-    "ImageUrl": "https://images.tagesschau.de/image/85c8f342-7526-454d-a0d6-cc2fcc3c93b9/AAABoi0Xg8w/AAABnSSvrFg/16x9-big/sarkozy-256.jpg?width=1280",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:18"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
-    "Link": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
-    "ImageUrl": "https://images.tagesschau.de/image/bd0fec86-5d61-468a-8c90-edcf775936b1/AAABoixpkJ4/AAABnSSvrFg/16x9-big/demo-frankreich-traenengas-100.jpg?width=1280",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:21"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Apple TVs Black Friday deal is ending soon: Get 6 months of streaming for over 50% off",
-    "Link": "https://mashable.com/tech/best-black-friday-apple-tv-deal-still-live-2026",
-    "ImageUrl": "https://helios-i.mashable.com/imagery/articles/01Lreve6wXZGIEa8fWRCsjg/hero-image.fill.size_1200x675.v1796034389.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:30"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "The Motorola Razr Fold is free on Cyber Monday — how to claim this last-minute deal",
-    "Link": "https://mashable.com/tech/nov-30-motorola-razr-fold-free-cyber-monday-deal",
-    "ImageUrl": "https://helios-i.mashable.com/imagery/articles/02iI9veMkC84NZunQcknczt/hero-image.fill.size_1200x675.v1796026879.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:32"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Cyber Monday AirPods deals are live: Save $150 on AirPods Max 2 and grab AirPods Pro 3 on sale",
-    "Link": "https://mashable.com/tech/cyber-monday-best-airpods-live-deals-2026",
-    "ImageUrl": "https://helios-i.mashable.com/imagery/articles/06KiKLpm04hoB02tyKd8GMb/hero-image.fill.size_1200x675.v1796023820.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:36"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Senate passes DEATH BETS Act to ban death and war prediction contracts in law",
-    "Link": "https://readwrite.com/senate-passes-death-bets-act-to-ban-death-and-war-prediction-contracts-in-law/",
-    "ImageUrl": "https://readwrite.com/wp-content/uploads/2026/11/united-states-capitol.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:39"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "AI is taking jobs, but creating them in the cybersecurity field",
-    "Link": "https://mashable.com/tech/ai-powered-cyberattacks-overwhelm-cybersecurity-firms",
-    "ImageUrl": "https://helios-i.mashable.com/imagery/articles/03GoMHJduR4id34x9TrEJ1N/hero-image.fill.size_1200x675.v1796076908.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:41"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": " Our best smart telescope for versatility is great for beginners, now at its lowest price since 2024 on Cyber Monday ",
-    "Link": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday",
-    "ImageUrl": "https://cdn.mos.cms.futurecdn.net/2JxhTGkapHFaxB8sKeRrVJ-2133-80.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:50"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": " Dropping missiles from orbit? 2 European companies sign agreement to study the idea ",
-    "Link": "https://www.space.com/technology/dropping-missiles-from-orbit-2-european-companies-sign-agreement-to-study-the-idea",
-    "ImageUrl": "https://cdn.mos.cms.futurecdn.net/ihTDar3HRcfjgiC5bDXJbU-1567-80.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:53"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Archival Data From NASA’s NEOWISE Tracks Star Turning Into Black Hole",
-    "Link": "https://www.jpl.nasa.gov/news/archival-data-from-nasas-neowise-tracks-star-turning-into-black-hole",
-    "ImageUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/M31_BlackHole_Wide_MAIN.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:13:57"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA Analysis Shows La Niña Limited Sea Level Rise in 2025",
-    "Link": "https://www.jpl.nasa.gov/news/nasa-analysis-shows-la-nina-limited-sea-level-rise-in-2025",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Site_du_JPL_en_Californie.jpg/960px-Site_du_JPL_en_Californie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:14:00"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "One of NASA’s Key Cameras Orbiting Mars Takes 100,000th Image",
-    "Link": "https://www.jpl.nasa.gov/news/one-of-nasas-key-cameras-orbiting-mars-takes-100000th-image",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/NASA_seal.svg/960px-NASA_seal.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:14:04"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Is tonight’s ‘Monday Night Football’ game on ABC? ‘MNF’ channel, streaming options",
-    "Link": "https://decider.com/2026/11/30/monday-night-football-tonight-channel-abc-mnf-fgame-free-live-stream/",
-    "ImageUrl": "https://decider.com/wp-content/uploads/2022/08/nfl-2022.jpg?quality=75&#038;strip=all&#038;w=1200",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:14:14"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Christopher Nolan’s 116-Minute Crime Thriller Is the Perfect Watch Before It’s Cut From Netflix",
-    "Link": "https://collider.com/christopher-nolan-memento-cut-from-netflix/",
-    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/mcdmeme_ec022.jpg?w=1600&amp;h=900&amp;fit=crop",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:14:17"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Check Out This Trailer for THE DEPUTY!!",
-    "Link": "https://www.aintitcool.com/thedeputytrailer2026-83663/?utm_source=full-feed&utm_medium=feed&utm_term=coolnews",
-    "ImageUrl": "https://media.aintitcool.com/media/_versions/articleimages2026/barbarells/mail-2_huge.jpeg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:14:20"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Check Out This Trailer for OTHER MOMMY",
-    "Link": "https://www.aintitcool.com/othermommytrailer2026-83657/?utm_source=full-feed&utm_medium=feed&utm_term=coolnews",
-    "ImageUrl": "https://media.aintitcool.com/static/social/facebook-wide-dannie.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:14:23"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Barbarella Chats with THE DEVIL'S MOUTH'S Director of Photography James Kniest",
-    "Link": "https://www.aintitcool.com/jameskniestinterview2026devilsmouth-83656/?utm_source=full-feed&utm_medium=feed&utm_term=coolnews",
-    "ImageUrl": "https://media.aintitcool.com/media/_versions/articleimages2026/barbarells/tdm_4_huge.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-01 16:14:27"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Carbon footprints go beyond food labels—cutting emissions needs to involve entire supply chains",
-    "Link": "https://phys.org/news/2026-11-carbon-footprints-food-emissions-involve.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/World_Water_Footprint.png/960px-World_Water_Footprint.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:14:36"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Chromosome flip may have helped split Asian treefrogs into two species",
-    "Link": "https://phys.org/news/2026-11-chromosome-flip-asian-treefrogs-species.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Tulip_with_mosaicism.jpg/960px-Tulip_with_mosaicism.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:14:40"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Breeding only healthy dogs can backfire—how efforts to prevent disease in dachshunds can hurt in the long run",
-    "Link": "https://phys.org/news/2026-11-healthy-dogs-backfire-efforts-disease.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Labradoodle-Brown-Male-SideFace.jpg/960px-Labradoodle-Brown-Male-SideFace.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:14:44"
-  },
-  {
-    "Topic": "Science",
-    "Title": "AI health advice needs accountability, researchers say",
-    "Link": "https://phys.org/news/2026-11-ai-health-advice-accountability.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Seal_of_Utah.svg/960px-Seal_of_Utah.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-01 16:14:55"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Many recent earthquakes are more coincidence than cause for concern, scientists say",
-    "Link": "https://phys.org/news/2026-12-earthquakes-coincidence-scientists.html",
+    "Title": "FRANCE 24's 20th anniversary: Reporting from Rome and the Vatican with Seema Gupta",
+    "Link": "https://www.france24.com/en/video/20261202-france-24-s-20th-anniversary-reporting-from-rome-and-the-vatican-with-seema-gupta",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-01 16:14:58"
+    "Date": "2026-12-02 22:54:29"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "IHSG Berakhir di Zona Merah, Melemah 0,76% ke Level 5.434,58",
+    "Link": "https://www.cnbcindonesia.com/market/20261202154801-17-790546/ihsg-berakhir-di-zona-merah-melemah-076-ke-level-543458",
+    "ImageUrl": "https://awsimages.detik.net.id/visual/2026/10/19/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-senin-19102026-1792382404160_169.jpeg?w=650&q=90",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:38"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "BNI-Pertamina Kolaborasi demi Transisi Ekonomi Berkelanjutan di COP31",
+    "Link": "https://www.cnbcindonesia.com/market/20261202174722-17-790604/bni-pertamina-kolaborasi-demi-transisi-ekonomi-berkelanjutan-di-cop31",
+    "ImageUrl": "https://awsimages.detik.net.id/visual/2025/12/13/dok-bni-1765614947830_169.jpeg?w=650&q=90",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:40"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Kepala Daerah Perlu Kebut Belanja Daerah untuk Dongkrak Ekonomi",
+    "Link": "https://www.cnbcindonesia.com/news/20261202161224-4-790551/kepala-daerah-perlu-kebut-belanja-daerah-untuk-dongkrak-ekonomi",
+    "ImageUrl": "https://awsimages.detik.net.id/visual/2026/12/01/dirjen-bina-keuangan-daerah-kementerian-dalam-negeri-agus-fatoni-1796129716656_169.jpeg?w=650&q=90",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:44"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Simak! Ini Kata Bank Indonesia Soal Arah Ekonomi dan Kebijakan di 2027",
+    "Link": "https://www.cnbcindonesia.com/news/20261202180505-8-790607/simak-ini-kata-bank-indonesia-soal-arah-ekonomi-kebijakan-di-2027",
+    "ImageUrl": "https://awsimages.detik.net.id/visual/2026/12/02/pertemuan-tahunan-bank-indonesia-2026-1796210127653_169.png?w=650&q=90",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:46"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "15 Petuah Warren Buffett Biar Jadi Kaya, Bisnis-Investasi dan Kehidupan",
+    "Link": "https://www.cnbcindonesia.com/lifestyle/20261202162424-33-790560/15-petuah-warren-buffett-biar-jadi-kaya-bisnis-investasi-kehidupan",
+    "ImageUrl": "https://awsimages.detik.net.id/visual/2019/11/06/fb25544f-02b0-492f-9bb4-f12b29fe8bab_169.jpeg?w=650&q=90",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:49"
+  },
+  {
+    "Topic": "Science",
+    "Title": "The Great Atom Debate has been raging since ancient Greece",
+    "Link": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322648681.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:54:59"
+  },
+  {
+    "Topic": "Science",
+    "Title": "GPU chips could be vital for quantum computing as well as AI",
+    "Link": "https://www.newscientist.com/article/2601901-gpu-chips-could-be-vital-for-quantum-computing-as-well-as-ai/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322764046.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:05"
+  },
+  {
+    "Topic": "Science",
+    "Title": "The best new popular science books of December 2026",
+    "Link": "https://www.newscientist.com/article/2601770-the-best-new-popular-science-books-of-december-2026/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI322658326.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:11"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Must See Teaser Trailer for 'Star Wars: Starfighter' with Ryan Gosling",
+    "Link": "https://www.firstshowing.net/2026/must-see-teaser-trailer-for-star-wars-starfighter-with-ryan-gosling/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/swstarfighterpostermainbigimgtw.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:20"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Edinburgh Sapphic Film 'The Education of Jane Cumming' UK Trailer",
+    "Link": "https://www.firstshowing.net/2026/edinburgh-sapphic-film-the-education-of-jane-cumming-uk-trailer/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/educationjanecummingpostbigtw.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:24"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Wild Trailer for 'Games We Play' Survival Thriller Starring Margot Pitts",
+    "Link": "https://www.firstshowing.net/2026/wild-trailer-for-games-we-play-survival-thriller-starring-margot-pitts/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/gamesweplaypostermainredbigtw.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:27"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Another Creepy Trailer for 'Artificial' AI Movie: 'What Could Go Wrong?'",
+    "Link": "https://www.firstshowing.net/2026/another-creepy-trailer-for-artificial-ai-movie/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/artificialteaseryuramainimgbigtw.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:31"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "First Teaser for Heist Thriller 'The Take' Feat. Washington & Pattinson",
+    "Link": "https://www.firstshowing.net/2026/first-teaser-for-heist-thriller-the-take-feat-washington-pattinson/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/thetakefilmtrailermainimgbigtw1.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:34"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Total solar eclipse edition",
+    "Link": "https://www.planetary.org/the-downlink/total-solar-eclipse-edition",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/email/newsletter/_1200x630_crop_center-center_82_none/total-solar-eclipse-2026.jpeg?mtime=1786640031",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:42"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "How to log in to The Planetary Society Member Community",
+    "Link": "https://www.planetary.org/articles/how-to-log-in-to-the-planetary-society-member-community",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/member-community-screenshot.png?mtime=1753481409",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:45"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "An insider's look at the Nancy Grace Roman Space Telescope",
+    "Link": "https://www.planetary.org/articles/meet-the-nancy-grace-roman-space-telescope",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/nancy-grace-roman-space-telescope.jpg?mtime=1758027361",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:48"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "The Planetary Society's Best of 2026 Winners",
+    "Link": "https://www.planetary.org/articles/best-of-2026-winners",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/aurora-from-iss-orbit-1968.jpg?mtime=1782143643",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:51"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Astronomers ‘disheartened’ by decision allowing SpaceX to deploy satellites for space datacenters",
+    "Link": "https://www.theguardian.com/science/2026/nov/27/astronomer-decision-spacex-datacenters",
+    "ImageUrl": "https://i.guim.co.uk/img/media/f0d0b6f47d9ff15cc0ade8edb0b6cb05cf8c2e1d/407_0_3033_2429/master/3033.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e3d924eebfc0026ac33c7afe1f830627",
+    "ImageSource": "og:image",
+    "Date": "2026-12-02 22:55:53"
   }
 ]
