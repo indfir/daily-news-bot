@@ -1,322 +1,322 @@
 [
   {
-    "Topic": "Science",
-    "Title": "Stretching diamonds unlocks a hidden quantum power",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261202080928.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/stretching-and-squeezing-diamond-ultra-precise-quantum-sensors.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:29:22"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/chacma-baboon-adult-male-close.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:29:25"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Scientists discover how to destroy nearly indestructible “forever chemicals”",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261207182504.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/palladium-coated-membrane-breaks-down-pfas.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:29:28"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Scientists discover a hidden way to control blood sugar without insulin",
-    "Link": "https://www.sciencedaily.com/releases/2026/11/261130075007.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/hyperglycemia-red-blood-cells-glucose-sugar.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:29:32"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/osteoporosis-stages-hip-bone-strength.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:29:35"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Advancing Private AI Compute with secure, server-side memory",
-    "Link": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/RTX5060TI_8G%E2%A7%B816G%E9%A6%96%E5%8F%91%E8%AF%84%E6%B5%8B%EF%BC%9A%E5%B9%B3%E5%B9%B3%E6%97%A0%E5%A5%87_%28wJeKvOgd4sk%29-00.02.50.637.png/960px-RTX5060TI_8G%E2%A7%B816G%E9%A6%96%E5%8F%91%E8%AF%84%E6%B5%8B%EF%BC%9A%E5%B9%B3%E5%B9%B3%E6%97%A0%E5%A5%87_%28wJeKvOgd4sk%29-00.02.50.637.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "Topic": "General News",
+    "Title": "What to know about the Trump indictment on the eve of his court appearance",
+    "Link": "https://www.cnn.com/collections/intl-trump-040223/",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Erika_Kirk%2C_2025_%283x4_cropped%29.jpg/960px-Erika_Kirk%2C_2025_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "ImageSource": "wikipedia",
-    "Date": "2026-12-09 11:29:45"
+    "Date": "2026-12-10 15:41:15"
   },
   {
-    "Topic": "Technology",
-    "Title": "Gemini 4 Argon: Built to solve your hardest problems",
-    "Link": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-argon__blog-header__2784x1566.width-1300.png",
+    "Topic": "General News",
+    "Title": "CEOs are tired of being held responsible for gun regulation",
+    "Link": "https://www.cnn.com/2023/04/03/investing/premarket-stocks-trading/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230330103817-01-nashville-school-shooting-weapons.jpg?c=16x9&q=w_800,c_fill",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:29:48"
+    "Date": "2026-12-10 15:41:19"
   },
   {
-    "Topic": "Technology",
-    "Title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
-    "Link": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+    "Topic": "General News",
+    "Title": "China Renaissance suspends trading, delays results after founder's disappearance ",
+    "Link": "https://www.cnn.com/2023/04/03/investing/china-renaissance-delays-results-missing-ceo-intl-hnk/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230403145804-fan-bao-file.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:41:23"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Micron Technology: China probes US chip maker for cybersecurity risks as tech tension escalates",
+    "Link": "https://www.cnn.com/2023/04/03/tech/china-micron-probe-us-chip-war-intl-hnk/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230403114022-micron-technology-building-file.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:41:26"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Shania Twain calls for equal pay and more diversity in country music",
+    "Link": "https://www.cnn.com/2023/04/03/entertainment/shania-twain-equal-diversity/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230403130933-02-shania-twain-cmt-040223-restricted.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:41:29"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Superposition vs. Clean Neurons Tested in a 40-Neuron Toy Model",
+    "Link": "https://towardsdatascience.com/superposition-vs-clean-neurons-tested-in-a-40-neuron-toy-model/",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Colored_neural_network.svg/960px-Colored_neural_network.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-10 15:41:37"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Kurzgesagt calls out generated rip-offs",
+    "Link": "https://flowingdata.com/2026/12/07/kurzgesagt-calls-out-generated-rip-offs/",
+    "ImageUrl": "https://flowingdata.com/wp-content/uploads/2026/12/Kurzgesagt-rip-off.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:41:42"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Nonmedical school vaccine exemptions and the risk of measles outbreaks: Here we go again",
+    "Link": "https://sciencebasedmedicine.org/nonmedical-school-vaccine-exemptions-and-the-risk-of-measles-outbreaks-here-we-go-again/?utm_source=rss&utm_medium=rss&utm_campaign=nonmedical-school-vaccine-exemptions-and-the-risk-of-measles-outbreaks-here-we-go-again",
+    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2026/11/VAXexemp.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:41:48"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Data journalist and illustrator Mona Chalabi named Public Artist in Residence for NYC",
+    "Link": "https://flowingdata.com/2026/12/03/chalabi-artist-nyc/",
+    "ImageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvZmxvd2luZ2RhdGEuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI1XC8wMVwvbG9nby1sb25lLXNxdWFyZTUxMng1MTIucG5nIiwidHh0IjoiRmxvd2luZ0RhdGEiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MTkzODg4OX0.UFOEC8c0X-rVB0Xyf5x_xY6LW6d48WxRSUk-Ms57z7wMQ",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:41:55"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Science Based Satire:  Spend All Your Money at Calley Means’ Online Store.",
+    "Link": "https://sciencebasedmedicine.org/science-based-satire-spend-all-your-money-at-calley-means-online-store/?utm_source=rss&utm_medium=rss&utm_campaign=science-based-satire-spend-all-your-money-at-calley-means-online-store",
+    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2026/11/image-13.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:42:01"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Nscale Scales Back Work at $45 Billion Anthropic-Linked Data Centre Project",
+    "Link": "https://analyticsindiamag.com/ai-news/nscale-scales-back-work-at-45-billion-anthropic-linked-data-centre-project",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg/960px-Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-10 15:42:11"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform",
+    "Link": "https://siliconangle.com/2026/12/01/dell-adds-nvidia-gpu-acceleration-and-agent-access-controls-to-its-ai-data-platform/",
+    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/05/Dell-AI-Data-Platform-Stack-View.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:42:14"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "AI may not work like the human brain after all, scientists discover",
+    "Link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/human-vs-ai-brain-thinking-understanding.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:42:17"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "OpenAI, Microsoft, NVIDIA Back Initiative to Make AI Agents Work Together",
+    "Link": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-09 11:29:52"
+    "Date": "2026-12-10 15:42:20"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Claude Looks to the Stars and Finds a New Dwarf Planet",
+    "Link": "https://analyticsindiamag.com/ai-news/anthropics-claude-discovers-new-dwarf-planet-in-public-telescope-data",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg/960px-C.E._Shannon._Tekniska_museet_43069_%282x3_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-10 15:42:23"
   },
   {
     "Topic": "Technology",
-    "Title": "Beyond tree cover: mapping the world’s forest types",
-    "Link": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-09 11:29:56"
+    "Title": "Nvidia Gives Jensen Huang Massive, Largely Meaningless Pay Cut",
+    "Link": "https://gizmodo.com/nvidia-gives-jensen-huang-massive-largely-meaningless-pay-cut-2000851126",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/960px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-10 15:42:42"
   },
   {
     "Topic": "Technology",
-    "Title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
-    "Link": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership/",
-    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/3_SocialShare_gradient.max-1440x810.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:00"
+    "Title": "Google Unveils ‘Minis,’ Its Response to Muse, Dots, and Grok Bot",
+    "Link": "https://gizmodo.com/google-unveils-minis-its-response-to-muse-dots-and-grok-bot-2000850998",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Google_Nest_Logo_%282025%29.png/960px-Google_Nest_Logo_%282025%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-10 15:42:46"
   },
   {
-    "Topic": "Data / AI",
-    "Title": "Understanding DAX contracts when using AI",
-    "Link": "https://www.sqlbi.com/tv/understanding-dax-contracts-when-using-ai/",
-    "ImageUrl": "https://i.ytimg.com/vi/QzqSthdmXDw/maxresdefault.jpg",
+    "Topic": "Technology",
+    "Title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+    "Link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+    "ImageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:10"
+    "Date": "2026-12-10 15:42:49"
   },
   {
-    "Topic": "Data / AI",
-    "Title": "DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme",
-    "Link": "https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme/",
-    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2024/11/NVIDIA-GB200-Grace-Blackwell-Superchip-Image.jpg",
+    "Topic": "Technology",
+    "Title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+    "Link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+    "ImageUrl": "https://techcrunch.com/wp-content/uploads/2023/07/uh-ring-air-hand.jpg?resize=1200,924",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:13"
+    "Date": "2026-12-10 15:42:52"
   },
   {
-    "Topic": "Data / AI",
-    "Title": "Post-quantum encryption upgrades could fall to cloud AI agents",
-    "Link": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent/",
-    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Jeff-Wang-Clean.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:17"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "The hidden complexity of a daily average in DAX",
-    "Link": "https://www.sqlbi.com/articles/the-hidden-complexity-of-a-daily-average-in-dax/",
-    "ImageUrl": "https://www.sqlbi.com/wp-content/uploads/C0308-head.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:22"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Optimizing DAX with AI",
-    "Link": "https://www.sqlbi.com/articles/optimizing-dax-with-ai/",
-    "ImageUrl": "https://www.sqlbi.com/wp-content/uploads/C0311-06-query-duration-chart.svg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:26"
-  },
-  {
-    "Topic": "General News",
-    "Title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
-    "Link": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump",
-    "ImageUrl": "https://i.guim.co.uk/img/media/c029fee8efcdf2ab1bc22243752a85c054b7af39/0_0_4583_3668/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8c1f180f7409f91d80138372a8f5848c",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:35"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Far-right politician elected as German state premier for first time since 1945",
-    "Link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
-    "ImageUrl": "https://i.guim.co.uk/img/media/4560ad61ecb1a66ad572770c3cc3bf5fad1d0677/405_0_4048_3238/master/4048.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2d67f75b2d578bff6e9ffec5718558bb",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:38"
-  },
-  {
-    "Topic": "General News",
-    "Title": "'A test of the health and of the resilience of German democracy'",
-    "Link": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy",
+    "Topic": "Technology",
+    "Title": "House Passes Bill to Stop You From Having a Cheap Chinese Car Until 2042",
+    "Link": "https://gizmodo.com/house-passes-bill-to-stop-you-from-having-a-cheap-chinese-car-until-2042-2000851057",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-09 11:30:42"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Plateau attack victims say security forces didn't help",
-    "Link": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Nigeria_-_Plateau.svg/960px-Nigeria_-_Plateau.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-09 11:30:46"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
-    "Link": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pakistan_Afghanistan_locator.svg/960px-Pakistan_Afghanistan_locator.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-09 11:30:50"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA Selects Far-Infrared Telescope as First in New Mission Class",
-    "Link": "https://www.jpl.nasa.gov/news/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class",
-    "ImageUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/nasa-meatball-1.jpeg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:30:58"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Hot Jupiters: Astronomers Seek a Link Between Their Metallicities and Their Orbital Tilts",
-    "Link": "https://www.universetoday.com/articles/hot-jupiters-astronomers-seek-a-link-between-their-metallicities-and-their-orbital-tilts",
-    "ImageUrl": "https://www.universetoday.com/article_images/HotJupiterESA_20261207_194613.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:01"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA-ISRO Satellite Captures Pacific Northwest Through Clouds",
-    "Link": "https://www.jpl.nasa.gov/news/nasa-isro-satellite-captures-pacific-northwest-through-clouds",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Artist%27s_concept_of_NISAR_over_Earth.jpg/960px-Artist%27s_concept_of_NISAR_over_Earth.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-09 11:31:05"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA’s Perseverance Rover Reads Record of Ancient Mars Impacts",
-    "Link": "https://www.jpl.nasa.gov/news/nasas-perseverance-rover-reads-record-of-ancient-mars-impacts",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/960px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-09 11:31:09"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA Watches Earth’s Weight, Finds Center of Mass",
-    "Link": "https://www.jpl.nasa.gov/news/nasa-watches-earths-weight-finds-center-of-mass",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Load_factor_and_the_g-force_in_turn.svg/960px-Load_factor_and_the_g-force_in_turn.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-09 11:31:13"
+    "Date": "2026-12-10 15:42:56"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
-    "Link": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
-    "ImageUrl": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-64176,resizemode-75,msid-136526125/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally.jpg",
+    "Title": "Strategy Is Down $26 Billion on their Big Bitcoin Investment, But Founder Michael Saylor Isn't Blinking...",
+    "Link": "https://www.globalcryptopress.com/2026/12/strategy-is-down-26-billion-on-their.html",
+    "ImageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjYwseSIEpXa26FBOLzRX8m3pESJCFeyHTrEc6nD4WDBUxDQYi_dENst_HDvmZ0afx5L0jzuDCQPxPanWGveChrtKg0Q8ZDwbN6XYYBI-iopIP6CqWg77N6OnRa-kR6gci-_HFpf-nE1MPmv81xYnUf5Cb0ZzaXsHK4kEOllMA4o35glGHp1oVIs8LkBK1/w1200-h630-p-k-no-nu/2026-12-06-0400-strategy-paper-loss-header.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:21"
+    "Date": "2026-12-10 15:43:07"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Freedom24 Owner Sees Good Chance of Settling SEC Fraud Case",
-    "Link": "https://www.financemagnates.com/forex/regulation/freedom24-owner-sees-good-chance-of-settling-sec-fraud-case/",
-    "ImageUrl": "https://images.financemagnates.com/images/Freedom%20Holding%20securities%20owed%20to%20clients%20SEC%20complaint_id_fa8dc4a2-8599-46bd-aff5-a39969eb2ec3_size900.jpeg",
+    "Title": "Stablecoins and Payment Rails: What Major Fintech Moves Mean for Crypto Traders",
+    "Link": "https://www.tradersdna.com/stablecoins-and-payment-rails-what-major-fintech-moves-mean-for-crypto-traders/",
+    "ImageUrl": "https://www.tradersdna.com/wp-content/uploads/2026/12/stablecoins-payment-rails-crypto-traders.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:24"
+    "Date": "2026-12-10 15:43:11"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "easyMarkets Expands Trading Offering with New 24/7 Instruments and Additional Global Equities",
-    "Link": "https://www.financemagnates.com/thought-leadership/easymarkets-expands-trading-offering-with-new-247-instruments-and-additional-global-equities/",
-    "ImageUrl": "https://images.financemagnates.com/images/easyMarkets_id_19f4d393-548f-4d37-83dc-d938ecfc96be_size900.jpg",
+    "Title": "Washington Only Wants to Regulate the Crypto It Can Freeze",
+    "Link": "https://news.bitcoin.com/opinion-and-analysis/washington-only-wants-to-regulate-the-crypto-it-can-freeze/",
+    "ImageUrl": "https://static.news.bitcoin.com/Washington%20Only%20Wants%20To%20Regulates%20the%20Crypto%20It%20Can%20Freeze.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:28"
+    "Date": "2026-12-10 15:43:14"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Gamestop Exits Bitcoin Entirely With $328.7M in Cash Sales",
-    "Link": "https://news.bitcoin.com/crypto-news/gamestop-exits-bitcoin-entirely-with-328-7m-in-cash-sales/",
-    "ImageUrl": "https://static.news.bitcoin.com/Gamestop%20Exits%20Bitcoin%20Entirely%20With%20%24328.7M%20in%20Cash%20Sales.webp",
+    "Title": "Ethereum Foundation Enters ‘Cryptographic War Mode’ With 2027 Upgrade Target",
+    "Link": "https://news.bitcoin.com/technology/ethereum-foundation-enters-cryptographic-war-mode-with-2027-upgrade-target/",
+    "ImageUrl": "https://static.news.bitcoin.com/Ethereum%20Foundation%20Enters%20%E2%80%98Cryptographic%20War%20Mode%E2%80%99%20With%202027%20Upgrade%20Target.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:30"
+    "Date": "2026-12-10 15:43:18"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Stocks to buy in 2027: Nomura bullish on these 10 sectors, lists top picks",
-    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-nomura-bullish-on-these-10-sectors-lists-top-picks/slideshow/136554362.cms",
-    "ImageUrl": "https://img.etimg.com/thumb/msid-136554362,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+    "Title": "World Liberty Sold $20 Million of Ether to Pay Debts - Their WLFI Token Still Hit a New Low...",
+    "Link": "https://www.globalcryptopress.com/2026/12/world-liberty-sold-20-million-of-ether.html",
+    "ImageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifyLLkyN2KUhHsdcTy970LOKR4HxuDth85oQCRmCMjc97RScj5kOuDIBIjIdDoWIaMfjNk2u-yqQ1Snx05xOC78me9yzyqFgeOeFGW0ua9jvl6KrnmyRslCUVAUhXtyfvwoVNQ2ovoHfNxuthCEOXodkKSR19BDKiyuFjj4FQlqP5EmV0lMB9ieaZs3dM6/w1200-h630-p-k-no-nu/2026-12-01-0400-wlfi-new-low-header.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:34"
+    "Date": "2026-12-10 15:43:21"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "FAA examining 11 rules to streamline commercial space activity",
+    "Link": "https://www.astronomy.com/space-exploration/faa-examining-11-rules-to-streamline-commercial-space-activity/",
+    "ImageUrl": "https://www.astronomy.com/wp-content/uploads/2026/12/Flight_14_Website_Desktop_5_4f66593f23.webp?resize=1200,630",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:43:33"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Mars rover sets new driving record on surface of another world",
+    "Link": "https://www.cbsnews.com/news/perseverance-mars-rover-driving-record-another-world/",
+    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/13/f023a5c0-293b-4aaf-a94f-1065597aa9fd/thumbnail/1200x630/62980e499622a002abe1c7f79e65a8e3/nasa-perseverance-rover.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:43:35"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Meteorite found in the Sahara Desert turns out to be piece of Mars",
+    "Link": "https://www.cbsnews.com/news/mars-meteorite-found-sahara-desert/",
+    "ImageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/30/44eee8a2-eeea-4fef-a026-a47a6c8e5dcf/thumbnail/1200x630/ee1ff852010614a3efe61595adf93889/1-closeup-of-teghaza-001-mars-meteorite.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:43:38"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "SpaceX launches first-of-its-kind Starship test flight",
+    "Link": "https://www.cbsnews.com/news/spacex-launches-starship-flight-rocket/",
+    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/13/6065a29f-4a28-4c0c-bace-8fceea23af79/thumbnail/1200x630g2/cd18e18ca58d87270407234313e367c2/gettyimages-2304487605.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-10 15:43:41"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "ED138: What a New Dwarf Planet Portends",
+    "Link": "https://www.centauri-dreams.org/2026/10/28/ed138-what-a-new-dwarf-planet-portends/",
+    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/2026_ED138_Vera_C._Rubin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-10 15:43:45"
   },
   {
     "Topic": "Economy",
-    "Title": "Harga Kedelai Dijaga, Ini 4 Kesepakatan Pemerintah dan Importir Wakil Menteri Pertanian (Wamentan) Alim Setiawan Slamet dalam Rapat Koordinasi Pasokan dan Stabilisasi Harga Kedelai di Kantor Pusat Kementerian Pertanian (Kementan), Jakarta. (Dok Kementan)",
-    "Link": "https://www.liputan6.com/bisnis/read/8350826/harga-kedelai-dijaga-ini-4-kesepakatan-pemerintah-dan-importir",
-    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/Fc576DjtIUUO-9ZSK7TerAkGpbA=/30x0:1575x870/1200x675/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9415246/original/027232300_1796732597-8391.jpg",
+    "Title": "Kalshi daily volume of ‘perps’ trading begins to top its prediction markets",
+    "Link": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108310000-1779301088587-gettyimages-2273141461-AFP_A9DR764.jpeg?v=1779301207&amp;w=1920&amp;h=1080",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:44"
+    "Date": "2026-12-10 15:43:56"
   },
   {
     "Topic": "Economy",
-    "Title": "Subsidi Upah Rp 600 Ribu Segera Cair, Menkeu Sudah Tanda Tangan Menteri Keuangan (Menkeu) Suahasil Nazara d Istana, Jakarta, Selasa (22/9/2026). (Liputan6.com/Lisza)",
-    "Link": "https://www.liputan6.com/bisnis/read/8350789/subsidi-upah-rp-600-ribu-segera-cair-menkeu-sudah-tanda-tangan",
-    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/Eqvoz8aDg3dQmpDaASUqLZYeYXY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9354743/original/043043400_1790061615-WhatsApp_Image_2026-09-22_at_14.16.43.jpeg",
+    "Title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+    "Link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108557772-1795464253141-gettyimages-2306068172-NVIDIA_HQ.jpeg?v=1795464293&amp;w=1920&amp;h=1080",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:48"
+    "Date": "2026-12-10 15:44:02"
   },
   {
     "Topic": "Economy",
-    "Title": "Airlangga Siapkan Skema Gaji hingga Rp 10 Juta Bebas Pajak Menteri Koordinator Bidang Perekonomian Airlangga Hartarto di Istana Negara, Jakarta.(Dok Kemenko Perekonomian)",
-    "Link": "https://www.liputan6.com/bisnis/read/8350929/airlangga-siapkan-skema-gaji-hingga-rp-10-juta-bebas-pajak",
-    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/niWRYuokhcATa1as-WGDllbfpbk=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9363405/original/094446300_1790857719-publikasi_1790852625_6abe3e11d4523.jpeg",
+    "Title": "Pertamina Dukung Tata Kelola Sumur Minyak Rakyat yang Aman Sesuai Permen ESDM",
+    "Link": "https://ekonomi.republika.co.id/berita/tpthrr423/pertamina-dukung-tata-kelola-sumur-minyak-rakyat-yang-aman-sesuai-permen-esdm",
+    "ImageUrl": "https://static.republika.co.id/uploads/images/kanal_slide/_261210135147-989.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:51"
+    "Date": "2026-12-10 15:44:07"
   },
   {
     "Topic": "Economy",
-    "Title": "World Bank Prediksi Ekonomi Indonesia Tumbuh 5,3% pada 2026 Pertumbuhan Ekonomi 2020 Kembali Meleset dari Target",
-    "Link": "https://www.liputan6.com/bisnis/read/8350886/world-bank-prediksi-ekonomi-indonesia-tumbuh-53-pada-2026",
-    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/xlcqOGW2KDh8bHE4x7TdmQnORAw=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/3005833/original/005389400_1577346189-20191226-Proyeksi-Pertumbuhan-Ekonomi-Indonesia-2020-ANGGA-4.jpg",
+    "Title": "EU Merger Rules Shift Power Toward Big Buyers",
+    "Link": "https://gfmag.com/capital-raising-corporate-finance/eu-merger-rules-shift-power-toward-big-buyers/",
+    "ImageUrl": "https://s44650.pcdn.co/wp-content/uploads/2026/12/shutterstock_2673522367-scaled.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:54"
+    "Date": "2026-12-10 15:44:10"
   },
   {
     "Topic": "Economy",
-    "Title": "Prediksi IHSG dan Rekomendasi Saham Analis 9 Desember 2026 Indeks Harga Saham Gabungan Akhir Tahun 2022 Ditutup Lesu",
-    "Link": "https://www.liputan6.com/bisnis/read/8350982/prediksi-ihsg-dan-rekomendasi-saham-analis-9-desember-2026",
-    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/f9OzW8LTHBTA-U3FTWYNvcYcfyI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4277617/original/021298300_1672400413-Penutupan_Perdagangan_Bursa_Efek_Indonesia_2022-Angga-6.jpg",
+    "Title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "Link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108284347-1774643253823-Screenshot_2026-03-27_at_41954_PM.png?v=1787952611&amp;w=1920&amp;h=1080",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:31:57"
+    "Date": "2026-12-10 15:44:14"
   },
   {
     "Topic": "Movies",
-    "Title": "Jesse Eisenberg woke from ‘terrible nightmares’ to 6 ‘The Debut’ Golden Globe nods: ‘It’s unnerving’",
-    "Link": "https://decider.com/2026/12/08/jesse-eisenberg-golden-globes-nominations-reaction-the-debut/",
-    "ImageUrl": "https://decider.com/wp-content/uploads/2026/12/jesse-eisenberg-golden-globes-the-debut.jpg?quality=75&#038;strip=all&#038;w=1200",
+    "Title": "The top 10 shows on Netflix that are most popular right now",
+    "Link": "https://decider.com/article/top-10-shows-netflix-most-popular-right-now/",
+    "ImageUrl": "https://decider.com/wp-content/uploads/2026/12/HUNTING_201_Unit_02213RC.jpg?quality=75&#038;strip=all&#038;w=1200",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:32:05"
+    "Date": "2026-12-10 15:44:25"
   },
   {
     "Topic": "Movies",
-    "Title": "Star Wars’ Next Big Crossover Has a Release Date Window, Teaser Video Gives First Look",
-    "Link": "https://www.comingsoon.net/games/news/2240821-star-wars-next-big-crossover-release-window-twist",
-    "ImageUrl": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/9_2e6458.jpg?resize=1200,630",
+    "Title": "Carrie Ann Inaba Reveals Private Chat With Val Chmerkovskiy After 'DWTS' Drama",
+    "Link": "https://www.tmz.com/2026/12/09/carrie-ann-inaba-explains-val-chmerkovskiy-dwts-feud/",
+    "ImageUrl": "https://imagez.tmz.com/image/54/16by9/2026/12/09/54bc6cac6eba40798a0abdd6929a20b5_xl.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:32:08"
+    "Date": "2026-12-10 15:44:29"
   },
   {
     "Topic": "Movies",
-    "Title": "2027 Golden Globes Nominations: Beef/Netflix, The Odyssey/A24 &#038; More",
-    "Link": "https://bleedingcool.com/tv/2027-golden-globes-nominations-beef-netflix-the-odyssey-a24-more/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/12/GG-84-NGHost-16x9-1-2000x1125.jpg",
+    "Title": "The top 10 movies on Netflix that are most popular right now",
+    "Link": "https://decider.com/2026/12/08/the-top-10-movies-on-netflix-that-are-most-popular-right-now/",
+    "ImageUrl": "https://decider.com/wp-content/uploads/2026/07/the-super-mario-galaxy-movie-streaming-peacock-release-time.jpg?quality=75&#038;strip=all&#038;w=1200",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:32:13"
+    "Date": "2026-12-10 15:44:32"
   },
   {
     "Topic": "Movies",
-    "Title": "Marvel Studios Head Feige on AI: \"We Haven't Figured It Out Yet\"",
-    "Link": "https://bleedingcool.com/tv/marvel-studios-head-feige-on-ai-we-havent-figured-it-out-yet/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-07-Dec-2026-10-24-AM-2502-2000x1125.jpg",
+    "Title": "Travis Scott Shoots Music Video With Actress Who Voiced Lucia in 'GTA VI'",
+    "Link": "https://www.tmz.com/2026/12/09/travis-scott-and-manni-l-perez-shoot-music-video/",
+    "ImageUrl": "https://imagez.tmz.com/image/5e/16by9/2026/12/09/5ef6379fc4184c6eb987706c1fecaaab_xl.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:32:16"
+    "Date": "2026-12-10 15:44:35"
   },
   {
     "Topic": "Movies",
-    "Title": "Godzilla x Kong: Supernova &#8211; Teaser Trailer Set To Debut Tomorrow",
-    "Link": "https://bleedingcool.com/movies/godzilla-x-kong-supernova-teaser-trailer-set-to-debut-tomorrow/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2025/05/godzilla-kong-supernova-logo-2000x1125.jpg",
+    "Title": "Justin Bieber's Holiday Party Draws Police After Neighbors Complain About Noise",
+    "Link": "https://www.tmz.com/2026/12/09/justin-bieber-holiday-party-has-cops-called-over-noise-complaints/",
+    "ImageUrl": "https://imagez.tmz.com/image/3d/16by9/2026/12/09/3d7f0c075778453c830bd81c2b82dbbc_xl.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-09 11:32:20"
+    "Date": "2026-12-10 15:44:38"
   }
 ]
