@@ -1,322 +1,322 @@
 [
   {
-    "Topic": "Trading & Crypto",
-    "Title": "ANTS is available for trading!",
-    "Link": "https://blog.kraken.com/product/asset-listings/ants-is-available-for-trading",
-    "ImageUrl": "https://assets-cms.kraken.com/images/51n36hrp/facade/e465491aa56ab575defca6b7dbd649eb1f3c6eb7-512x512.png?w=2880&amp;fit=min",
+    "Topic": "Data / AI",
+    "Title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+    "Link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22466-featured-image-1-1121x630.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:00"
+    "Date": "2026-12-19 06:17:22"
   },
   {
-    "Topic": "Trading & Crypto",
-    "Title": "Unwrap $50,000 in cash with the Kraken Prop holiday sweepstakes",
-    "Link": "https://blog.kraken.com/product/promotions/50k-kraken-prop-holiday-sweepstakes",
-    "ImageUrl": "https://assets-cms.kraken.com/images/51n36hrp/facade/b6a55326fc6652451aafd31fda29908b09e26787-3070x1400.png?w=2880&amp;fit=min",
+    "Topic": "Data / AI",
+    "Title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+    "Link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21580-featured-image-1121x630.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:04"
+    "Date": "2026-12-19 06:17:26"
   },
   {
-    "Topic": "Trading & Crypto",
-    "Title": "Gold rises, futures climb over 2% amid weaker dollar and tech-powered equity rally",
-    "Link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
+    "Topic": "Data / AI",
+    "Title": "Letting an AI agent earn a college degree",
+    "Link": "https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/",
+    "ImageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvZmxvd2luZ2RhdGEuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI1XC8wMVwvbG9nby1sb25lLXNxdWFyZTUxMng1MTIucG5nIiwidHh0IjoiRmxvd2luZ0RhdGEiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MTkzODg4OX0.UFOEC8c0X-rVB0Xyf5x_xY6LW6d48WxRSUk-Ms57z7wMQ",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:30"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+    "Link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22392-featured-image-1121x630.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:32"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
+    "Link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22421-featured-image-1121x630.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:35"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
+    "Link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+    "ImageUrl": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/191:100/w_1280,c_limit/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:42"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "Link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:45"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Google.org supports pediatric literacy in Georgia.",
+    "Link": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
+    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-1440x810.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:48"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Balance lead volume and lead quality in your Google Ads campaigns.",
+    "Link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
+    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-social-share.max-1440x810.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:51"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "How to use evals to make GitHub Copilot more effective",
+    "Link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "ImageUrl": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:17:53"
+  },
+  {
+    "Topic": "General News",
+    "Title": "\n            Police search HQ of Spain's far-right Vox party amid fraud inquiry\n        ",
+    "Link": "\n            https://www.thelocal.com/20261217/police-search-hq-of-spains-far-right-vox-party-amid-fraud-inquiry\n        ",
+    "ImageUrl": "https://assets.thelocal.com/cdn-cgi/rs:fill:1200:675/quality:75/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/watermarks-logo-AFP__20240609__34W66VH__v1__MidRes__EuropeanParliamentElections.jpg@webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:03"
+  },
+  {
+    "Topic": "General News",
+    "Title": "80 funcionarios de Castilla y León piden parar el “terraplanismo administrativo” en la Consejería de Agricultura de Vox",
+    "Link": "https://elpais.com/espana/2026-12-18/80-funcionarios-de-castilla-y-leon-piden-parar-el-terraplanismo-administrativo-en-la-consejeria-de-agricultura-de-vox.html",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Torrelodones._Centro_de_Salud_y_Canto_del_Pico.jpg/960px-Torrelodones._Centro_de_Salud_y_Canto_del_Pico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-19 06:18:06"
+  },
+  {
+    "Topic": "General News",
+    "Title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox ",
+    "Link": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+    "ImageUrl": "https://imagenes.elpais.com/resizer/v2/EKTMDJ2JOBHTPHEWPC4DC3QISU.JPG?auth=8102a07493fd434cc8ef6834f018142cd9b5ec5ed9ed03d61eb217c240656466&amp;width=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:09"
+  },
+  {
+    "Topic": "General News",
+    "Title": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
+    "Link": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html",
+    "ImageUrl": "https://imagenes.elpais.com/resizer/v2/QJYB7IOQIZKW5LXBQSLEFHUHOA.jpg?auth=5703eb9f58f652e956694f42ec6334e04ebe174be8bacf639d6ddeaf62fe6048&amp;width=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:12"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Los mejores musicales para regalar esta Navidad: de ‘Wicked’ a ‘El Rey León’, con entradas para todos los bolsillos",
+    "Link": "https://elpais.com/escaparate/estilo-de-vida/musicales-el-corte-ingles-navidad-2026.html",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-18 06:18:09"
+    "Date": "2026-12-19 06:18:16"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "SpaceX launches 2 Canadian Earth observation satellites",
+    "Link": "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/",
+    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/f5f38799-7c71-43f4-bf70-62f32588c784/thumbnail/1200x630/0e19321b6448ae00a94f61cdc6b6a7de/120426-spacex-f9-chorus-1.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:22"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Spacecraft enters Mercury's orbit after 8-year journey despite glitch",
+    "Link": "https://www.cbsnews.com/news/bepicolombo-enters-mercury-orbit-despite-glitch/",
+    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/24/6abaf5b5-dc2e-4e6d-a21b-0fc0ba0f662b/thumbnail/1200x630/a27062d67b0841cf01e2b3aaf5bf3386/bepicolombo-mercury-orbit-insertion-010-media-9a2dd926-query2x-fff47336.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:25"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land",
+    "Link": "https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Voyager_spacecraft_model.png/960px-Voyager_spacecraft_model.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-19 06:18:29"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "NASA outlines revised 2028 Artemis moon landing campaign",
+    "Link": "https://www.cbsnews.com/news/nasa-artemis-2028-moon-landing-program-adjustments/",
+    "ImageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/23/04378b7e-a933-485e-8b90-ba22cc2f26cf/thumbnail/1200x630/652989bebfad0a4accf187a571d0d1bb/102326-acceleration-panel.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:33"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "\"Time capsule\" asteroid samples shed light on formation of universe",
+    "Link": "https://www.cbsnews.com/news/nasa-samples-asteroid-bennu-life-building-blocks-earth/",
+    "ImageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2023/10/11/f031f823-82f6-44ba-9659-cf96b4d376b0/thumbnail/1200x630/2c692c9545d0148f01be7af4faab0c08/101123-bennu.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:36"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Take-Two stock jumps over 6% as Rockstar's long-awaited ‘GTA VI’ arrives after 13-year wait",
+    "Link": "https://www.foxbusiness.com/markets/take-two-stock-jumps-over-6-rockstars-long-awaited-gta-vi-arrives-after-13-year-wait",
+    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/grand-theft-auto-billboard-1.jpg?ve=1&amp;tl=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:46"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Anthropic IPO turns thousands of tech workers into overnight millionaires, reports say",
+    "Link": "https://www.foxbusiness.com/markets/anthropic-ipo-turns-thousands-tech-workers-overnight-millionaires-reports-say",
+    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/anthropic-sign-nasdaq-nyc.jpg?ve=1&amp;tl=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:49"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Anthropic makes stock market debut: Who stands to gain from the blockbuster IPO?",
+    "Link": "https://www.foxbusiness.com/markets/anthropic-makes-stock-market-debut-who-could-gain-from-blockbuster-ipo",
+    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/0/0/anthropic-ceo-dario-amodei.jpg?ve=1&amp;tl=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:55"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
+    "Link": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors",
+    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/warren-buffett.png?ve=1&amp;tl=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:18:59"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
+    "Link": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger",
+    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-truth-social-phone.jpg?ve=1&amp;tl=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:19:02"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Hugh Laurie Is Switching Genres With New Series In 2027",
+    "Link": "https://screenrant.com/hugh-laurie-the-wanted-man-gangster-crime-tv-show-new-genre/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hugh-laurie-as-felix-carmichael-in-apple-tv-s-the-wanted-man.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:19:10"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
+    "Link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/",
+    "ImageUrl": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/XEA2280_comp_ILM_v0006.1067_C-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:19:13"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Netflix & MGM+ Reportedly Teaming Up For From Sequel Series",
+    "Link": "https://screenrant.com/from-spinoff-series-netflix-mgm-report/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-14.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:19:17"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Paul Giamatti to Receive Chairman’s Award at Palm Springs International Film Festival (Exclusive)",
+    "Link": "https://www.hollywoodreporter.com/movies/movie-news/paul-giamatti-receive-chairmans-award-psiff-2027-1236779437/",
+    "ImageUrl": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2305292730-1.jpg?w=1296&#038;h=730&#038;crop=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:19:20"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Mike Flanagan Shutting Down Season 2 Of His 5-Year-Old Netflix Hit Is Music To My Ears",
+    "Link": "https://screenrant.com/mike-flanagan-midnight-mass-season-2-not-happening-good/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/riley-in-midnight-mass.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:19:23"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Unified WebSocket for Futures is live: trade and stream on one connection",
-    "Link": "https://blog.kraken.com/product/api/unified-websocket-for-futures-is-live",
-    "ImageUrl": "https://assets-cms.kraken.com/images/51n36hrp/facade/035dafa55989583a33bc0955bf52244228203619-1080x1080.png?w=2880&amp;fit=min",
+    "Title": "Jeff’s Ethereum ÐΞV Update II",
+    "Link": "https://blog.ethereum.org/en/2015/01/06/jeffs-ethereum-dev-update-2",
+    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:12"
+    "Date": "2026-12-19 06:19:43"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Kraken Prime to add federally chartered custody through Payward National Trust Company",
-    "Link": "https://blog.kraken.com/product/kraken-prime/kraken-prime-to-add-federally-chartered-custody-through-payward-national-trust-company",
-    "ImageUrl": "https://assets-cms.kraken.com/images/51n36hrp/facade/487c2374682a5aafe5e0802e82d882b0a610b77f-930x936.png?w=2880&amp;fit=min",
+    "Title": "The Ethereum Foundation's Next Chapter",
+    "Link": "https://blog.ethereum.org/en/2025/04/28/next-chapter",
+    "ImageUrl": "https://storage.googleapis.com/ethereum-hackmd/upload_f3cd5fc11a3c2ea772a988cca8cddcf0.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:16"
+    "Date": "2026-12-19 06:19:45"
   },
   {
-    "Topic": "Technology",
-    "Title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "Link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "ImageUrl": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png",
+    "Topic": "Trading & Crypto",
+    "Title": "Solidity Available in Visual Studio",
+    "Link": "https://blog.ethereum.org/en/2016/03/30/solidity-available-in-visual-studio",
+    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:24"
+    "Date": "2026-12-19 06:19:48"
   },
   {
-    "Topic": "Technology",
-    "Title": "Creative coding from algoraves to quantum computing",
-    "Link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-    "ImageUrl": "https://blog.github.com/wp-content/uploads/2025/07/LinkedIn-Light-Mode-16x9-1.png",
+    "Topic": "Trading & Crypto",
+    "Title": "Treasury Staking Initiative",
+    "Link": "https://blog.ethereum.org/en/2026/02/24/staking",
+    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:27"
+    "Date": "2026-12-19 06:19:52"
   },
   {
-    "Topic": "Technology",
-    "Title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "Link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "ImageUrl": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/header.jpg",
+    "Topic": "Trading & Crypto",
+    "Title": "eth2 quick update no. 15",
+    "Link": "https://blog.ethereum.org/en/2020/09/01/eth2-quick-update-no-15",
+    "ImageUrl": "https://blog.ethereum.org/images/posts/kumiko-background.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:29"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "12 years of the GitHub Security Bug Bounty program",
-    "Link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-    "ImageUrl": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:32"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Update on the May 2026 GitHub security incident",
-    "Link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "ImageUrl": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:35"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-    "Link": "https://www.collectspace.com/news/news-120926a-arthur-c-clarke-letters-smithsonian-transcription-challenge.html",
-    "ImageUrl": "https://www.collectspace.com/images/news-120926a-fb.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:44"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-    "Link": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Startup-Promising-Cleaner-Rare-Earths-Business-Alta-Tech2026-1-1152x648.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:48"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Telescope reveals most extensive map yet of the Milky Way",
-    "Link": "https://www.cbsnews.com/news/gaia-space-telescope-esa-image/",
-    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/02/3feefe67-32bf-4ece-b9f7-dfa554dc3789/thumbnail/1200x630/59a6b249782911e92f155ae5355d92ac/gaia-dr4-rgb-cartesian-2000x1000-media-9a2dd926-query-6ca46ae2.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:52"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "SpaceX pulls off first Starship recovery from orbit in spectacular fashion",
-    "Link": "https://www.cbsnews.com/news/spacex-catch-starship-rocket/",
-    "ImageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/11/16/ca3856a5-1990-49be-bb56-7f4481d8846a/thumbnail/1200x630/50fc601587e9cb7533ab2523d548f471/gettyimages-2305152668.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:56"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA releases first breathtaking images from Roman Space Telescope",
-    "Link": "https://www.cbsnews.com/video/nasa-releases-first-breathtaking-images-roman-space-telescope/",
-    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/08/d2b5cf56-fe85-4eda-9a3e-df53e10701b3/thumbnail/1200x630/3a810fd2efeaf54f25e294e09c5ccd21/cbsn-fusion-nasa-releases-first-breathtaking-images-roman-space-telescope-thumbnail.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:18:59"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-    "Link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108567412-17968362202026-12-09t170428z_401640728_rc2d4pao3vgx_rtrmadp_0_usa-stocks.jpeg?v=1796836295&amp;w=1920&amp;h=1080",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:08"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "FuelCell Energy, Inc. (FCEL) Q4 2026 Earnings Call Transcript",
-    "Link": "https://seekingalpha.com/article/4978724-fuelcell-energy-inc-fcel-q4-2026-earnings-call-transcript?source=feed_all_articles",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-18 06:19:12"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "Link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108571020-1797457475395-108571020-17973516232026-12-15t161341z_1453464073_rc2d8paiarh0_rtrmadp_0_usa-stocks.jpeg?v=1797457496&amp;w=1920&amp;h=1080",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:15"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Roadmap IAKD Terbaru Buka Peluang Pengembangan Industri Aset Digital ",
-    "Link": "https://ekonomi.republika.co.id/berita/tq6vb2416/roadmap-iakd-terbaru-buka-peluang-pengembangan-industri-aset-digital",
-    "ImageUrl": "https://static.republika.co.id/uploads/images/kanal_slide/uang-kripto_241221160404-552.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:19"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "Link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108280599-1773956111350-gettyimages-2267437819-anotherday197764726_agd3gqcv.jpeg?v=1773956163&amp;w=1920&amp;h=1080",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:24"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Enterprise AI spend pushes FinOps beyond cloud bills toward automated guardrails",
-    "Link": "https://siliconangle.com/2026/12/11/enterprise-ai-spend-pushes-finops-beyond-cloud-bills-toward-automated-guardrails-awsreinvent/",
-    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Enterprise-AI-spend-pushes-FinOps-beyond-cloud-bills-toward-automated-guardrails-scaled.jpeg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:31"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Elastic’s SPARK program bets AI will push security partners up the value chain",
-    "Link": "https://siliconangle.com/2026/12/14/elastics-spark-program-bets-ai-will-push-security-partners-up-the-value-chain/",
-    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/elastic-hof-scaled.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:34"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-    "Link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-    "ImageUrl": "https://blogs.nvidia.com/wp-content/uploads/2026/12/NVIDIA-Wireless-Networks-Physical-AI.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:36"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "AWS buys into DuckDB’s big idea: Not every analytics job needs a cluster",
-    "Link": "https://siliconangle.com/2026/12/01/duckdb-aws-make-case-single-node-analytics-ducklabs-cubeconversations/",
-    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/11/Screenshot-2026-11-25-183649.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:39"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Signed-data pioneer SignSplit launches with $400M to help everyone get paid for their AI contributions",
-    "Link": "https://siliconangle.com/2026/10/05/signed-data-pioneer-signsplit-launches-with-400m-to-help-everyone-get-paid-for-their-ai-contributions/",
-    "ImageUrl": "https://images.siliconangle.com/blogs.dir/1/files/2026/10/Screenshot-from-2026-10-06-08-41-10.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:43"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Download now",
-    "Link": "https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&at_campaign=rss",
-    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/4853/live/c5cc9030-a2ee-11f1-aed2-8d6da8d75094.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:50"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-    "Link": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1828/live/998135f0-fa6c-11f1-b3c1-5b52aed17e3c.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:54"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Senate and House override Trump's veto of Epstein files bill",
-    "Link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
-    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797535063062_nbc_spec_congress_overrides_trump_261217_S3_1920x1080-q5k1ji.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:19:58"
-  },
-  {
-    "Topic": "General News",
-    "Title": "What OPEC's surprise oil cut means for gas prices",
-    "Link": "https://www.cnn.com/2023/04/03/energy/gas-prices-opec/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230126154624-us-gas-station-0123.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:01"
-  },
-  {
-    "Topic": "General News",
-    "Title": "The best fitness trackers of 2026, tested and reviewed",
-    "Link": "https://www.nbcnews.com/select/shopping/best-fitness-tracker-rcna353372",
-    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-07/260706-fitness-trackers-oo-main-286a2a.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:05"
+    "Date": "2026-12-19 06:19:55"
   },
   {
     "Topic": "Science",
-    "Title": "Algal lineage offers rare glimpse into the evolution of photosynthetic organelles",
-    "Link": "https://phys.org/news/2026-12-algal-lineage-rare-glimpse-evolution.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Collage_of_lichen_growth_forms.jpg/960px-Collage_of_lichen_growth_forms.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-18 06:20:14"
+    "Title": "Engineers create revolutionary new sound technology that could transform music",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/novel-rotary-speaker.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:20:06"
   },
   {
     "Topic": "Science",
-    "Title": "An alien ocean’s glint could lead us to a habitable world",
-    "Link": "https://www.sciencenews.org/article/alien-ocean-glint-exoplanet-habitable",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Logo_The_Galileo_Project.svg/960px-Logo_The_Galileo_Project.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-18 06:20:18"
+    "Title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/plesiosaurs-feeding-on-sea-floor.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:20:09"
   },
   {
     "Topic": "Science",
-    "Title": "Christmas tree inclusive holiday symbol for local governments, researchers find",
-    "Link": "https://phys.org/news/2026-12-christmas-tree-inclusive-holiday-local.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/A1_Christmas_Tree_photo.jpg/960px-A1_Christmas_Tree_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-18 06:20:23"
+    "Title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/offshore-wind-farm-in-north-sea.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:20:12"
   },
   {
     "Topic": "Science",
-    "Title": "Physics isn’t immune to populist ideas",
-    "Link": "https://www.sciencenews.org/article/physics-populist-ideas-social-media",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-18 06:20:27"
+    "Title": "Scientists reveal the hidden cost of losing weight too quickly",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/human-nutrition-male-muscle-body-biochemistry.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-19 06:20:14"
   },
   {
     "Topic": "Science",
-    "Title": "New benchmark pits leading long-read RNA sequencing technologies against one another",
-    "Link": "https://phys.org/news/2026-12-benchmark-pits-rna-sequencing-technologies.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg/960px-View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-18 06:20:31"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Avengers: Doomsday Timeline Explained – When Does The Marvel Movie Take Place?",
-    "Link": "https://www.slashfilm.com/2347185/avengers-doomsday-marvel-timeline-explained/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/avengers-doomsday-timeline-explained-when-does-the-marvel-movie-take-place/l-intro-1797451934.jpg",
+    "Title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:38"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Dune: Part Three Director Denis Villeneuve Gave Florence Pugh One Crucial Note For Irulan",
-    "Link": "https://www.slashfilm.com/2345637/florence-pugh-irulan-dune-part-three-director-note/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/dune-part-three-director-denis-villeneuve-gave-florence-pugh-one-crucial-note-for-irulan/l-intro-1797273814.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:42"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’",
-    "Link": "https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
-    "ImageUrl": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2237895372.jpg?crop=0px%2C157px%2C8039px%2C4522px&#038;resize=1000%2C563",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:44"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "12 Years Later, Patrick Stewart's X-Men Line Is Still The Greatest Superhero Movie Quote Ever",
-    "Link": "https://www.slashfilm.com/2347238/patrick-stewart-x-men-line-greatest-superhero-movie-quote/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/12-years-later-patrick-stewarts-x-men-line-is-still-the-greatest-superhero-movie-quote-ever/l-intro-1797367136.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:48"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Stream It Or Skip It: ‘Hide And See!’ on Netflix, where a reporter investigates a murder in her hometown",
-    "Link": "https://decider.com/2026/12/17/hide-and-see-netflix-review/",
-    "ImageUrl": "https://decider.com/wp-content/uploads/2026/12/Hide_and_See_n_S1_E2_00_12_00_00-RESIZE.jpg?quality=75&#038;strip=all&#038;w=1200",
-    "ImageSource": "og:image",
-    "Date": "2026-12-18 06:20:51"
+    "Date": "2026-12-19 06:20:17"
   }
 ]
