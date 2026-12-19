@@ -1,322 +1,322 @@
 [
   {
-    "Topic": "Data / AI",
-    "Title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-    "Link": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22466-featured-image-1-1121x630.png",
+    "Topic": "Astronomy",
+    "Title": "After Seven Years Away Exploring an Asteroid, OSIRIS-REx is Landing Soon with Precious Samples",
+    "Link": "https://manyworlds.space/2023/09/11/after-seven-years-away-exploring-an-asteroid-osiris-rex-is-landing-soon-with-precious-samples/",
+    "ImageUrl": "https://manyworlds.space/wp-content/uploads/2023/10/297b6-53153681225_173dc2e28d_k.jpeg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:22"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-    "Link": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-21580-featured-image-1121x630.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:26"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Letting an AI agent earn a college degree",
-    "Link": "https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/",
-    "ImageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvZmxvd2luZ2RhdGEuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI1XC8wMVwvbG9nby1sb25lLXNxdWFyZTUxMng1MTIucG5nIiwidHh0IjoiRmxvd2luZ0RhdGEiLCJ0ZW1wbGF0ZSI6ImVkZ2UiLCJmb250IjoiIiwiYmxvZ19pZCI6MTkzODg4OX0.UFOEC8c0X-rVB0Xyf5x_xY6LW6d48WxRSUk-Ms57z7wMQ",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:30"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-    "Link": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22392-featured-image-1121x630.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:32"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-    "Link": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22421-featured-image-1121x630.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:35"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-    "Link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
-    "ImageUrl": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/191:100/w_1280,c_limit/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:42"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "Link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:45"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Google.org supports pediatric literacy in Georgia.",
-    "Link": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/",
-    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_261216_067.max-1440x810.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:48"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Balance lead volume and lead quality in your Google Ads campaigns.",
-    "Link": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
-    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AdsDecoded-s2e9-Thumbnail-social-share.max-1440x810.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:51"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "How to use evals to make GitHub Copilot more effective",
-    "Link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-    "ImageUrl": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:17:53"
-  },
-  {
-    "Topic": "General News",
-    "Title": "\n            Police search HQ of Spain's far-right Vox party amid fraud inquiry\n        ",
-    "Link": "\n            https://www.thelocal.com/20261217/police-search-hq-of-spains-far-right-vox-party-amid-fraud-inquiry\n        ",
-    "ImageUrl": "https://assets.thelocal.com/cdn-cgi/rs:fill:1200:675/quality:75/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/12/watermarks-logo-AFP__20240609__34W66VH__v1__MidRes__EuropeanParliamentElections.jpg@webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:03"
-  },
-  {
-    "Topic": "General News",
-    "Title": "80 funcionarios de Castilla y León piden parar el “terraplanismo administrativo” en la Consejería de Agricultura de Vox",
-    "Link": "https://elpais.com/espana/2026-12-18/80-funcionarios-de-castilla-y-leon-piden-parar-el-terraplanismo-administrativo-en-la-consejeria-de-agricultura-de-vox.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Torrelodones._Centro_de_Salud_y_Canto_del_Pico.jpg/960px-Torrelodones._Centro_de_Salud_y_Canto_del_Pico.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-19 06:18:06"
-  },
-  {
-    "Topic": "General News",
-    "Title": "La Fiscalía Europea investiga a un diputado electo y exjefe de la Oficina Técnica de Vox ",
-    "Link": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
-    "ImageUrl": "https://imagenes.elpais.com/resizer/v2/EKTMDJ2JOBHTPHEWPC4DC3QISU.JPG?auth=8102a07493fd434cc8ef6834f018142cd9b5ec5ed9ed03d61eb217c240656466&amp;width=1200",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:09"
-  },
-  {
-    "Topic": "General News",
-    "Title": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
-    "Link": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html",
-    "ImageUrl": "https://imagenes.elpais.com/resizer/v2/QJYB7IOQIZKW5LXBQSLEFHUHOA.jpg?auth=5703eb9f58f652e956694f42ec6334e04ebe174be8bacf639d6ddeaf62fe6048&amp;width=1200",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:12"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Los mejores musicales para regalar esta Navidad: de ‘Wicked’ a ‘El Rey León’, con entradas para todos los bolsillos",
-    "Link": "https://elpais.com/escaparate/estilo-de-vida/musicales-el-corte-ingles-navidad-2026.html",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-19 06:18:16"
+    "Date": "2026-12-20 05:42:59"
   },
   {
     "Topic": "Astronomy",
-    "Title": "SpaceX launches 2 Canadian Earth observation satellites",
-    "Link": "https://www.cbsnews.com/news/spacex-launch-satellites-canadian-earth-observation-stations/",
-    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/04/f5f38799-7c71-43f4-bf70-62f32588c784/thumbnail/1200x630/0e19321b6448ae00a94f61cdc6b6a7de/120426-spacex-f9-chorus-1.jpg",
+    "Title": "SpaceX launches Amazon Leo satellites from Florida",
+    "Link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
+    "ImageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219-LF-04-Launch.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:22"
+    "Date": "2026-12-20 05:43:02"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Spacecraft enters Mercury's orbit after 8-year journey despite glitch",
-    "Link": "https://www.cbsnews.com/news/bepicolombo-enters-mercury-orbit-despite-glitch/",
-    "ImageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/24/6abaf5b5-dc2e-4e6d-a21b-0fc0ba0f662b/thumbnail/1200x630/a27062d67b0841cf01e2b3aaf5bf3386/bepicolombo-mercury-orbit-insertion-010-media-9a2dd926-query2x-fff47336.jpg",
+    "Title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
+    "Link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+    "ImageUrl": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__social_share/metop-sg-b1-a6-fairing-1797000407.28763859.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:25"
+    "Date": "2026-12-20 05:43:05"
   },
   {
     "Topic": "Astronomy",
-    "Title": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land",
-    "Link": "https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Voyager_spacecraft_model.png/960px-Voyager_spacecraft_model.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-19 06:18:29"
+    "Title": "Deep space first: Hera asteroid mission learns to fly itself ",
+    "Link": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
+    "ImageUrl": "https://media.esa.int/global/public/common/image/2026/12/403004/image-thumb__403004__social_share/hera-milani-gif-reverse.dc34fb59.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:43:08"
   },
   {
     "Topic": "Astronomy",
-    "Title": "NASA outlines revised 2028 Artemis moon landing campaign",
-    "Link": "https://www.cbsnews.com/news/nasa-artemis-2028-moon-landing-program-adjustments/",
-    "ImageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/10/23/04378b7e-a933-485e-8b90-ba22cc2f26cf/thumbnail/1200x630/652989bebfad0a4accf187a571d0d1bb/102326-acceleration-panel.jpg",
+    "Title": "Webb Telescope Finds No Signs of a Thick Atmosphere Around a Second TRAPPIST-1 Planet",
+    "Link": "https://manyworlds.space/2023/06/26/webb-telescope-finds-no-signs-of-a-thick-atmosphere-on-a-second-trappist-1-planet/",
+    "ImageUrl": "https://manyworlds.space/wp-content/uploads/2023/10/70e4d-ssc2018-04d.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:33"
+    "Date": "2026-12-20 05:43:10"
   },
   {
-    "Topic": "Astronomy",
-    "Title": "\"Time capsule\" asteroid samples shed light on formation of universe",
-    "Link": "https://www.cbsnews.com/news/nasa-samples-asteroid-bennu-life-building-blocks-earth/",
-    "ImageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2023/10/11/f031f823-82f6-44ba-9659-cf96b4d376b0/thumbnail/1200x630/2c692c9545d0148f01be7af4faab0c08/101123-bennu.jpg",
+    "Topic": "Data / AI",
+    "Title": "Datatype Conversion in Power Query Affects Data Modeling in Power BI",
+    "Link": "https://biinsight.com/datatype-conversion-in-power-query-affects-data-modeling-in-power-bi/",
+    "ImageUrl": "https://biinsight.com/wp-content/uploads/2023/01/image-10.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:36"
+    "Date": "2026-12-20 05:43:21"
   },
   {
-    "Topic": "Economy",
-    "Title": "Take-Two stock jumps over 6% as Rockstar's long-awaited ‘GTA VI’ arrives after 13-year wait",
-    "Link": "https://www.foxbusiness.com/markets/take-two-stock-jumps-over-6-rockstars-long-awaited-gta-vi-arrives-after-13-year-wait",
-    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/grand-theft-auto-billboard-1.jpg?ve=1&amp;tl=1",
+    "Topic": "Data / AI",
+    "Title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+    "Link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:46"
+    "Date": "2026-12-20 05:43:24"
   },
   {
-    "Topic": "Economy",
-    "Title": "Anthropic IPO turns thousands of tech workers into overnight millionaires, reports say",
-    "Link": "https://www.foxbusiness.com/markets/anthropic-ipo-turns-thousands-tech-workers-overnight-millionaires-reports-say",
-    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/anthropic-sign-nasdaq-nyc.jpg?ve=1&amp;tl=1",
+    "Topic": "Data / AI",
+    "Title": "Optimising OData Refresh Performance in Power Query for Power BI and Excel",
+    "Link": "https://biinsight.com/optimising-odata-refresh-performance-in-power-query-for-power-bi-and-excel/",
+    "ImageUrl": "https://biinsight.com/wp-content/uploads/2022/02/Optimising-OData-Refresh-Performance-in-Power-Query-for-Power-BI-and-Excel.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:49"
+    "Date": "2026-12-20 05:43:28"
   },
   {
-    "Topic": "Economy",
-    "Title": "Anthropic makes stock market debut: Who stands to gain from the blockbuster IPO?",
-    "Link": "https://www.foxbusiness.com/markets/anthropic-makes-stock-market-debut-who-could-gain-from-blockbuster-ipo",
-    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/0/0/anthropic-ceo-dario-amodei.jpg?ve=1&amp;tl=1",
+    "Topic": "Data / AI",
+    "Title": "Microsoft Fabric: Source Control Options for Power BI Developers",
+    "Link": "https://biinsight.com/microsoft-fabric-source-control-options-for-power-bi-developers/",
+    "ImageUrl": "https://biinsight.com/wp-content/uploads/2024/03/Snag_1b5ae63-e1710388987674.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:55"
+    "Date": "2026-12-20 05:43:34"
   },
   {
-    "Topic": "Economy",
-    "Title": "Why Warren Buffett recommended a 90/10 rule for everyday investors",
-    "Link": "https://www.foxbusiness.com/markets/why-warren-buffett-recommended-90-10-rule-everyday-investors",
-    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/warren-buffett.png?ve=1&amp;tl=1",
+    "Topic": "Data / AI",
+    "Title": "Quick Tips: How to Quickly Switch Between Report Pages in Power BI",
+    "Link": "https://biinsight.com/quick-tips-how-to-quckly-switch-between-report-pages-in-power-bi/",
+    "ImageUrl": "https://biinsight.com/wp-content/uploads/2019/04/2019-04-03_15-04-12.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:18:59"
+    "Date": "2026-12-20 05:43:39"
   },
   {
-    "Topic": "Economy",
-    "Title": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies",
-    "Link": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger",
-    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-truth-social-phone.jpg?ve=1&amp;tl=1",
+    "Topic": "General News",
+    "Title": "This boiled bag of offal is banned in the US. In Scotland it's a fine-dining treat",
+    "Link": "https://www.cnn.com/travel/article/haggis-scotland-secrets/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230329092516-01-inside-haggis-top.jpg?c=16x9&q=w_800,c_fill",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:02"
+    "Date": "2026-12-20 05:43:49"
   },
   {
-    "Topic": "Movies",
-    "Title": "Hugh Laurie Is Switching Genres With New Series In 2027",
-    "Link": "https://screenrant.com/hugh-laurie-the-wanted-man-gangster-crime-tv-show-new-genre/",
-    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/hugh-laurie-as-felix-carmichael-in-apple-tv-s-the-wanted-man.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "Topic": "General News",
+    "Title": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
+    "Link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
+    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261216-annie-andrews-adam-hamilton-bf-1037-62bcc5.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:10"
+    "Date": "2026-12-20 05:43:53"
   },
   {
-    "Topic": "Movies",
-    "Title": "‘Avengers: Doomsday’ Summons Record $75M in Previews, Besting ‘Spider-Man: Brand New Day’",
-    "Link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-previews-record-dune-1236780067/",
-    "ImageUrl": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/XEA2280_comp_ILM_v0006.1067_C-H-2026.jpg?w=1296&#038;h=730&#038;crop=1",
+    "Topic": "General News",
+    "Title": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
+    "Link": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/vv-260617-mangione-ch-1038-bfd38f-9a4be9.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:13"
+    "Date": "2026-12-20 05:43:57"
   },
   {
-    "Topic": "Movies",
-    "Title": "Netflix & MGM+ Reportedly Teaming Up For From Sequel Series",
-    "Link": "https://screenrant.com/from-spinoff-series-netflix-mgm-report/",
-    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-14.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "Topic": "General News",
+    "Title": "Finland's Prime Minister Sanna Marin concedes election",
+    "Link": "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230402171722-03-finland-election-sanna-marin.jpg?c=16x9&q=w_800,c_fill",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:17"
+    "Date": "2026-12-20 05:44:01"
   },
   {
-    "Topic": "Movies",
-    "Title": "Paul Giamatti to Receive Chairman’s Award at Palm Springs International Film Festival (Exclusive)",
-    "Link": "https://www.hollywoodreporter.com/movies/movie-news/paul-giamatti-receive-chairmans-award-psiff-2027-1236779437/",
-    "ImageUrl": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2305292730-1.jpg?w=1296&#038;h=730&#038;crop=1",
+    "Topic": "General News",
+    "Title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
+    "Link": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
+    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261219-gaza-2-nd-20beaa.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:20"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Mike Flanagan Shutting Down Season 2 Of His 5-Year-Old Netflix Hit Is Music To My Ears",
-    "Link": "https://screenrant.com/mike-flanagan-midnight-mass-season-2-not-happening-good/",
-    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/riley-in-midnight-mass.jpg?w=1600&amp;h=900&amp;fit=crop",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:23"
+    "Date": "2026-12-20 05:44:05"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Jeff’s Ethereum ÐΞV Update II",
-    "Link": "https://blog.ethereum.org/en/2015/01/06/jeffs-ethereum-dev-update-2",
-    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "Title": "Ethereum Protocol Fellowship Cohort 4 Recap",
+    "Link": "https://blog.ethereum.org/en/2024/04/22/epf-4-recap",
+    "ImageUrl": "https://storage.googleapis.com/ethereum-hackmd/upload_ef8a5602779302657f773c9b6715e749.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:43"
+    "Date": "2026-12-20 05:44:16"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "The Ethereum Foundation's Next Chapter",
-    "Link": "https://blog.ethereum.org/en/2025/04/28/next-chapter",
-    "ImageUrl": "https://storage.googleapis.com/ethereum-hackmd/upload_f3cd5fc11a3c2ea772a988cca8cddcf0.png",
+    "Title": "Scroll to migrate SCR to Ethereum, keeping supply at 1 billion",
+    "Link": "https://crypto.news/scroll-scr-token-migration-ethereum/",
+    "ImageUrl": "https://media.crypto.news/2025/09/crypto-news-United-Kingdom-Ethereum-option01.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:45"
+    "Date": "2026-12-20 05:44:20"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Solidity Available in Visual Studio",
-    "Link": "https://blog.ethereum.org/en/2016/03/30/solidity-available-in-visual-studio",
-    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:48"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Treasury Staking Initiative",
-    "Link": "https://blog.ethereum.org/en/2026/02/24/staking",
-    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:52"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "eth2 quick update no. 15",
-    "Link": "https://blog.ethereum.org/en/2020/09/01/eth2-quick-update-no-15",
+    "Title": "eth2 quick update no. 4",
+    "Link": "https://blog.ethereum.org/en/2019/11/21/eth2-quick-update-no-4",
     "ImageUrl": "https://blog.ethereum.org/images/posts/kumiko-background.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:19:55"
+    "Date": "2026-12-20 05:44:22"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Applications of Security Deposits and Prediction Markets You Might Not Have Thought About",
+    "Link": "https://blog.ethereum.org/en/2015/11/24/applications-of-security-deposits-and-prediction-markets-you-might-not-have-thought-about",
+    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:44:25"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "What is Ethereum? Project, Platform, Fuel, Stack.",
+    "Link": "https://blog.ethereum.org/en/2014/05/14/what-is-ethereum-project-platform-fuel-stack",
+    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:44:29"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+    "Link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:44:47"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+    "Link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:44:50"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+    "Link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:44:54"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "Link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:44:58"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+    "Link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:45:01"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Emiten SRTG Sebar Tambahan Dividen Tunai Final Rp 147,47, Cek Jadwalnya Perdagangan Awal Pekan IHSG Ditutup di Zona Merah",
+    "Link": "https://www.liputan6.com/bisnis/read/8356916/emiten-srtg-sebar-tambahan-dividen-tunai-final-rp-14747-cek-jadwalnya",
+    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/DrIOjBwR75gO4Dgs8xMbqNPJTp4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2970772/original/032944800_1574070739-20191118-Perdagangan-Awal-Pekan-IHSG-Ditutup-di-Zona-Merah-2.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:45:11"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Buntut Transaksi Saham DSSA, OJK Beri Sanksi Direksi hingga Sales Supra Sekuritas 20151104-OJK",
+    "Link": "https://www.liputan6.com/bisnis/read/8357141/buntut-transaksi-saham-dssa-ojk-beri-sanksi-direksi-hingga-sales-supra-sekuritas",
+    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/icU-NX-ZM7cl9GFaJMoqUNEEhVI=/463x0:3308x1603/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-gray-landscape-new.png,1100,20,0)/kly-media-production/medias/1043411/original/005540900_1446622303-20151104-OJK-AY-4.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:45:14"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "The global borrowing window is getting narrower: Emerging-market bond issuance has nearly stopped, US junk debt flashes warning",
+    "Link": "https://www.investmentwatchblog.com/the-global-borrowing-window-is-getting-narrower-emerging-market-bond-issuance-has-nearly-stopped-us-junk-debt-flashes-warning/",
+    "ImageUrl": null,
+    "ImageSource": "none",
+    "Date": "2026-12-20 05:45:18"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Indonesia Bidik Pertumbuhan Ekonomi 6% pada 2027, Ini Strategi yang Disiapkan Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo (Foto: ekon.go.id)",
+    "Link": "https://www.liputan6.com/bisnis/read/8357015/indonesia-bidik-pertumbuhan-ekonomi-6-pada-2027-ini-strategi-yang-disiapkan",
+    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/Cgn6mdDEWEp5DlUD-4qENR7wlDs=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422642/original/006284700_1797657132-Wakil_Menteri_Koordinator_Bidang_Perekonomian_Dradjad_Hari_Wibowo-19_Desember_2026a.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:45:23"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Harga Emas Hari Ini Anjlok Terseret Lonjakan Dolar AS Harga emas dunia. (Ilustrasi by AI)",
+    "Link": "https://www.liputan6.com/bisnis/read/8356901/harga-emas-hari-ini-anjlok-terseret-lonjakan-dolar-as",
+    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/YQKS_AykERP4ahSudrwCbKvnSoY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9310806/original/096451100_1785371567-ChatGPT_Image_Jul_30__2026__07_24_25_AM.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:45:25"
   },
   {
     "Topic": "Science",
-    "Title": "Engineers create revolutionary new sound technology that could transform music",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261217005658.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/novel-rotary-speaker.webp",
+    "Title": "Hey, STAT News!  The Reason People Stopped Trusting Public Health is Because Disinformation Agents Told Them to Stop Trusting Public Health.",
+    "Link": "https://sciencebasedmedicine.org/hey-stat-news-people-stopped-trusting-public-health-because-they-were-told-to-stop-trusting-trust-public-health/?utm_source=rss&utm_medium=rss&utm_campaign=hey-stat-news-people-stopped-trusting-public-health-because-they-were-told-to-stop-trusting-trust-public-health",
+    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2026/12/image-5.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:20:06"
+    "Date": "2026-12-20 05:45:35"
   },
   {
     "Topic": "Science",
-    "Title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/plesiosaurs-feeding-on-sea-floor.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-19 06:20:09"
+    "Title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
+    "Link": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+    "ImageUrl": null,
+    "ImageSource": "none",
+    "Date": "2026-12-20 05:45:42"
   },
   {
     "Topic": "Science",
-    "Title": "Offshore wind farms are quietly reshaping the ocean floor on a massive scale",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261213004712.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/offshore-wind-farm-in-north-sea.webp",
+    "Title": "Lockdowns Can’t be Blamed for Parents Refusing the Hepatitis B Vaccine. Here’s Where to Point the Finger.",
+    "Link": "https://sciencebasedmedicine.org/lockdowns-cant-be-blamed-for-parents-refusing-the-hepatitis-b-vaccine-heres-where-to-point-the-finger/?utm_source=rss&utm_medium=rss&utm_campaign=lockdowns-cant-be-blamed-for-parents-refusing-the-hepatitis-b-vaccine-heres-where-to-point-the-finger",
+    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2025/10/image-18.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:20:12"
+    "Date": "2026-12-20 05:45:59"
   },
   {
     "Topic": "Science",
-    "Title": "Scientists reveal the hidden cost of losing weight too quickly",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/human-nutrition-male-muscle-body-biochemistry.webp",
+    "Title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
+    "Link": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416800.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:20:14"
+    "Date": "2026-12-20 05:46:27"
   },
   {
     "Topic": "Science",
-    "Title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp",
+    "Title": "Claude conjectures have nothing to do with the big problems in biology",
+    "Link": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324605655.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-19 06:20:17"
+    "Date": "2026-12-20 05:46:39"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "5 Christmas Movies Like 'Die Hard,' but Better",
+    "Link": "https://collider.com/christmas-movies-like-die-hard-but-better/",
+    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/die-hard-bruce-willis.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:46:48"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Keanu Reeves’ Very R-Rated ‘John Wick’ Sequel Is Leaving Free Streaming",
+    "Link": "https://collider.com/keanu-reeves-john-wick-3-parabellum-leaving-tubi-january-2027/",
+    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/03/mark-dacascos-as-zero-in-john-wick.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:46:52"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Marvel’s ‘Predator’ Crossover Adds a Very Dark Twist to Frank Castle’s Origin Story",
+    "Link": "https://collider.com/predator-vs-punisher-2-frank-castle-family-murder/",
+    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/the-punisher-one-last-kill-jon-bernthal-7.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:46:56"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Forget 'Pride and Prejudice,' Prime Video's 3-Part Historical Miniseries Is Your Weekend Binge",
+    "Link": "https://collider.com/pride-and-prejudice-replacement-series-death-comes-to-pemberley/",
+    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice-netflix-emma-corrin-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:47:00"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "ABC’s Long-Running ‘The Pitt’ Rival Is Quietly Taking Over Streaming",
+    "Link": "https://collider.com/greys-anatomy-streaming-hit-disney-plus-december-2026/",
+    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/tcdgran_ab230-1.jpg?w=1200&amp;h=675&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-20 05:47:03"
   }
 ]
