@@ -1,322 +1,282 @@
 [
   {
     "Topic": "Astronomy",
-    "Title": "After Seven Years Away Exploring an Asteroid, OSIRIS-REx is Landing Soon with Precious Samples",
-    "Link": "https://manyworlds.space/2023/09/11/after-seven-years-away-exploring-an-asteroid-osiris-rex-is-landing-soon-with-precious-samples/",
-    "ImageUrl": "https://manyworlds.space/wp-content/uploads/2023/10/297b6-53153681225_173dc2e28d_k.jpeg",
+    "Title": "Meet the next generation of Mars exploration",
+    "Link": "https://www.planetary.org/articles/the-new-faces-of-mars",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/phobos-over-olympus-mons.jpg?mtime=1753481675",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:42:59"
+    "Date": "2026-12-21 06:00:05"
   },
   {
     "Topic": "Astronomy",
-    "Title": "SpaceX launches Amazon Leo satellites from Florida",
-    "Link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-    "ImageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219-LF-04-Launch.jpg",
+    "Title": "NASA is betting on cheaper missions as a way to sustain science. We built a database to check whether it works.",
+    "Link": "https://www.planetary.org/articles/science-mission-impact-study",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/tps-science-mission-impact-preview.jpg?mtime=1794411077",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:02"
+    "Date": "2026-12-21 06:00:08"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
-    "Link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-    "ImageUrl": "https://media.esa.int/global/public/on-demand/image/2026/12/403081/image-thumb__403081__social_share/metop-sg-b1-a6-fairing-1797000407.28763859.jpg",
+    "Title": "Hubble Studies Galaxy Similar to Milky Way",
+    "Link": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
+    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:05"
+    "Date": "2026-12-21 06:00:11"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Deep space first: Hera asteroid mission learns to fly itself ",
-    "Link": "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/deep-space-first-hera-asteroid-mission-learns-to-fly-itself",
-    "ImageUrl": "https://media.esa.int/global/public/common/image/2026/12/403004/image-thumb__403004__social_share/hera-milani-gif-reverse.dc34fb59.jpg",
+    "Title": "Announcing our new STEP Grant winners: A Solar System shadow-tracker, a new telescope tool, and an asteroid database",
+    "Link": "https://www.planetary.org/articles/2026-step-grant-winners",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/the-two-metre-twin-telescope.jpg?mtime=1789756345",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:08"
+    "Date": "2026-12-21 06:00:13"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Webb Telescope Finds No Signs of a Thick Atmosphere Around a Second TRAPPIST-1 Planet",
-    "Link": "https://manyworlds.space/2023/06/26/webb-telescope-finds-no-signs-of-a-thick-atmosphere-on-a-second-trappist-1-planet/",
-    "ImageUrl": "https://manyworlds.space/wp-content/uploads/2023/10/70e4d-ssc2018-04d.jpg",
+    "Title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+    "Link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
+    "ImageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:10"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Datatype Conversion in Power Query Affects Data Modeling in Power BI",
-    "Link": "https://biinsight.com/datatype-conversion-in-power-query-affects-data-modeling-in-power-bi/",
-    "ImageUrl": "https://biinsight.com/wp-content/uploads/2023/01/image-10.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:21"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-    "Link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:24"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Optimising OData Refresh Performance in Power Query for Power BI and Excel",
-    "Link": "https://biinsight.com/optimising-odata-refresh-performance-in-power-query-for-power-bi-and-excel/",
-    "ImageUrl": "https://biinsight.com/wp-content/uploads/2022/02/Optimising-OData-Refresh-Performance-in-Power-Query-for-Power-BI-and-Excel.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:28"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Microsoft Fabric: Source Control Options for Power BI Developers",
-    "Link": "https://biinsight.com/microsoft-fabric-source-control-options-for-power-bi-developers/",
-    "ImageUrl": "https://biinsight.com/wp-content/uploads/2024/03/Snag_1b5ae63-e1710388987674.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:34"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Quick Tips: How to Quickly Switch Between Report Pages in Power BI",
-    "Link": "https://biinsight.com/quick-tips-how-to-quckly-switch-between-report-pages-in-power-bi/",
-    "ImageUrl": "https://biinsight.com/wp-content/uploads/2019/04/2019-04-03_15-04-12.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:39"
-  },
-  {
-    "Topic": "General News",
-    "Title": "This boiled bag of offal is banned in the US. In Scotland it's a fine-dining treat",
-    "Link": "https://www.cnn.com/travel/article/haggis-scotland-secrets/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230329092516-01-inside-haggis-top.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:49"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
-    "Link": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
-    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261216-annie-andrews-adam-hamilton-bf-1037-62bcc5.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:53"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
-    "Link": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
-    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-08/vv-260617-mangione-ch-1038-bfd38f-9a4be9.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:43:57"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Finland's Prime Minister Sanna Marin concedes election",
-    "Link": "https://www.cnn.com/2023/04/02/europe/sanna-marin-finland-elections-concedes-intl/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230402171722-03-finland-election-sanna-marin.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:01"
-  },
-  {
-    "Topic": "General News",
-    "Title": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’",
-    "Link": "https://www.nbcnews.com/world/gaza/christmas-visit-gaza-catholic-leader-finds-flooded-tents-people-need-e-rcna615458",
-    "ImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261219-gaza-2-nd-20beaa.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:05"
+    "Date": "2026-12-21 06:00:15"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Ethereum Protocol Fellowship Cohort 4 Recap",
-    "Link": "https://blog.ethereum.org/en/2024/04/22/epf-4-recap",
-    "ImageUrl": "https://storage.googleapis.com/ethereum-hackmd/upload_ef8a5602779302657f773c9b6715e749.png",
+    "Title": "Stocks and Yields Bounce, Dollar Climbs, Gold and Bitcoin Sit Out — What Will January Bring?",
+    "Link": "https://www.actionforex.com/action-insight/market-overview/weekly-report/664689-stocks-and-yields-bounce-dollar-climbs-gold-and-bitcoin-sit-out-what-will-january-bring/",
+    "ImageUrl": "https://www.actionforex.com/wp-content/uploads/2024/09/f-special154-1024x683.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:16"
+    "Date": "2026-12-21 06:00:26"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Scroll to migrate SCR to Ethereum, keeping supply at 1 billion",
-    "Link": "https://crypto.news/scroll-scr-token-migration-ethereum/",
-    "ImageUrl": "https://media.crypto.news/2025/09/crypto-news-United-Kingdom-Ethereum-option01.webp",
+    "Title": "EUR/AUD: A Quiet RSI Signal Challenges the Downtrend",
+    "Link": "https://fxopen.com/blog/en/an-eur-aud-a-quiet-rsi-signal-challenges-the-downtrend/",
+    "ImageUrl": "https://fxopen.com/blog/en/content/images/size/w1200/2026/09/euro.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:20"
+    "Date": "2026-12-21 06:00:29"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "eth2 quick update no. 4",
-    "Link": "https://blog.ethereum.org/en/2019/11/21/eth2-quick-update-no-4",
-    "ImageUrl": "https://blog.ethereum.org/images/posts/kumiko-background.jpg",
+    "Title": "European Neobank bunq Sets Its Sights on Canada",
+    "Link": "https://www.fintech.ca/2026/12/18/european-neobank-bunq-sets-its-sights-on-canada/",
+    "ImageUrl": "https://www.fintech.ca/wp-content/uploads/2026/12/bunq-fintech-ca.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:22"
+    "Date": "2026-12-21 06:00:33"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "Applications of Security Deposits and Prediction Markets You Might Not Have Thought About",
-    "Link": "https://blog.ethereum.org/en/2015/11/24/applications-of-security-deposits-and-prediction-markets-you-might-not-have-thought-about",
-    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "Title": "Dow Jones Reverses Up from 48000 Support",
+    "Link": "https://www.actionforex.com/contributors/technical-analysis/664679-dow-jones-reverses-up-from-48000-support/",
+    "ImageUrl": "https://www.actionforex.com/wp-content/uploads/2021/09/f-stocks136.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:25"
+    "Date": "2026-12-21 06:00:37"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "What is Ethereum? Project, Platform, Fuel, Stack.",
-    "Link": "https://blog.ethereum.org/en/2014/05/14/what-is-ethereum-project-platform-fuel-stack",
-    "ImageUrl": "https://blog.ethereum.org/images/eth-org.jpeg",
+    "Title": "ETH/USD Analysis: False Wedge Breakout Amid Diverging Bitcoin and Ethereum ETF Inflows",
+    "Link": "https://fxopen.com/blog/en/al-eth-usd-analysis-false-wedge-breakout-amid-diverging-bitcoin-and-ethereum-etf-inflows/",
+    "ImageUrl": "https://fxopen.com/blog/en/content/images/size/w1200/2026/09/ETH.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:29"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-    "Link": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_ksc_gigabay-1152x648.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:47"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-    "Link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309291557-1024x648.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:50"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-    "Link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NHQ20261217_admin_0003large-1152x648.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:54"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-    "Link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:44:58"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-    "Link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:01"
+    "Date": "2026-12-21 06:00:42"
   },
   {
     "Topic": "Economy",
-    "Title": "Emiten SRTG Sebar Tambahan Dividen Tunai Final Rp 147,47, Cek Jadwalnya Perdagangan Awal Pekan IHSG Ditutup di Zona Merah",
-    "Link": "https://www.liputan6.com/bisnis/read/8356916/emiten-srtg-sebar-tambahan-dividen-tunai-final-rp-14747-cek-jadwalnya",
-    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/DrIOjBwR75gO4Dgs8xMbqNPJTp4=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2970772/original/032944800_1574070739-20191118-Perdagangan-Awal-Pekan-IHSG-Ditutup-di-Zona-Merah-2.jpg",
+    "Title": "Bos Bulog Janji Tukar Beras Tak Layak di Gerai Koperasi Merah Putih Bulog Siap Operasi Pasar Murah Pekan Depan",
+    "Link": "https://www.liputan6.com/bisnis/read/8357152/bos-bulog-janji-tukar-beras-tak-layak-di-gerai-koperasi-merah-putih",
+    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/3mpS3Ii3DJBL2qLRblLP6QL5gEU=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422731/original/058567500_1797665040-1000541319.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:11"
+    "Date": "2026-12-21 06:00:52"
   },
   {
     "Topic": "Economy",
-    "Title": "Buntut Transaksi Saham DSSA, OJK Beri Sanksi Direksi hingga Sales Supra Sekuritas 20151104-OJK",
-    "Link": "https://www.liputan6.com/bisnis/read/8357141/buntut-transaksi-saham-dssa-ojk-beri-sanksi-direksi-hingga-sales-supra-sekuritas",
-    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/icU-NX-ZM7cl9GFaJMoqUNEEhVI=/463x0:3308x1603/1200x675/filters:quality(75):strip_icc():format(jpeg):watermark(kly-media-production/assets/images/watermarks/liputan6/watermark-gray-landscape-new.png,1100,20,0)/kly-media-production/medias/1043411/original/005540900_1446622303-20151104-OJK-AY-4.jpg",
+    "Title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+    "Link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/106964284-16348615362021-10-21t233844z_1_lynxmpeh9k1cq_rtroptp_0_usa-legal.jpeg?v=1779986538&amp;w=1920&amp;h=1080",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:14"
+    "Date": "2026-12-21 06:00:55"
   },
   {
     "Topic": "Economy",
-    "Title": "The global borrowing window is getting narrower: Emerging-market bond issuance has nearly stopped, US junk debt flashes warning",
-    "Link": "https://www.investmentwatchblog.com/the-global-borrowing-window-is-getting-narrower-emerging-market-bond-issuance-has-nearly-stopped-us-junk-debt-flashes-warning/",
+    "Title": "Daftar 43 Emiten Kena Peringatan Tertulis II hingga Denda Rp 50 Juta Indeks Harga Saham Gabungan Akhir Tahun 2022 Ditutup Lesu",
+    "Link": "https://www.liputan6.com/bisnis/read/8357271/daftar-43-emiten-kena-peringatan-tertulis-ii-hingga-denda-rp-50-juta",
+    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/f9OzW8LTHBTA-U3FTWYNvcYcfyI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4277617/original/021298300_1672400413-Penutupan_Perdagangan_Bursa_Efek_Indonesia_2022-Angga-6.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:00:57"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Tomorrowland Thailand 2026 drives an economic impact exceeding 5 billion Baht",
+    "Link": "https://www.thailand-business-news.com/tourism/345852-tomorrowland-thailand-2026-drives-an-economic-impact-exceeding-5-billion-baht",
+    "ImageUrl": "https://www.tatnews.org/wp-content/uploads/2026/12/Tomorrowland-Thailand-2026-Economic-Outcomes-01.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:00"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "Link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:03"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "This 27B AI Coding Model Is Smaller Than 6GB",
+    "Link": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_27b_ai_coding_model_smaller_6gb_3.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:12"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
+    "Link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/kdn-7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code-feature.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:14"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "The Data Scientist Who Never Built a Model",
+    "Link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Data-Scientist-Who-Never-Built-a-Model-1.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:16"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+    "Link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/kd-self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents-illustration-1200x600-feature.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:19"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+    "Link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_youre_probably_chatgpt_full_potential_10_plugins_worth_installing_11.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:22"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Avengers: Doomsday Is A Mess With Glorious Purpose {Review}",
+    "Link": "https://bleedingcool.com/movies/avengers-doomsday-is-a-mess-with-glorious-purpose-review/",
+    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/11/XFT2760-comp-ILM-v0008-1027-4096x2092-933dfdb-2000x1125.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:30"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Rogue Trooper: Official Teaser Trailer #2 Has Been Released",
+    "Link": "https://bleedingcool.com/movies/rogue-trooper-official-teaser-trailer-2-has-been-released/",
+    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/04/rogue-trooper-feature-image-2000x1125.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:33"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Ted: The Animated Series Showrunners on Seth MacFarlane, Humor &#038; More",
+    "Link": "https://bleedingcool.com/tv/ted-the-animated-series-showrunners-on-seth-macfarlane-humor-more/",
+    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/11/NUP-212318-00002-2000x1125.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:41"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Svengoolie Checks Out \"House of Dracula\" TONIGHT on MeTV: Preview",
+    "Link": "https://bleedingcool.com/tv/svengoolie-checks-out-house-of-dracula-tonight-on-metv-preview/",
+    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-18-Dec-2026-08-51-PM-6913-2000x1125.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:44"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Avengers: Doomsday, Dune: Part Three Set Thursday Preview Records",
+    "Link": "https://bleedingcool.com/movies/avengers-doomsday-dune-part-three-set-thursday-preview-records/",
+    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/12/XEC1440-comp-WTA-v0650-1048-4096x2092-933dfdb-2000x1125.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:47"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+    "Link": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria3.5_social.max-1440x810.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:56"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
+    "Link": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "ImageUrl": "https://res.infoq.com/news/2026/12/cisco-openai-shirudo/en/headerimage/generatedHeaderImage-1797121755845.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:01:59"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+    "Link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "ImageUrl": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-21 06:02:04"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Unlocking UK house-building with AI-accelerated planning",
+    "Link": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning/",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-20 05:45:18"
+    "Date": "2026-12-21 06:02:07"
   },
   {
-    "Topic": "Economy",
-    "Title": "Indonesia Bidik Pertumbuhan Ekonomi 6% pada 2027, Ini Strategi yang Disiapkan Wakil Menteri Koordinator Bidang Perekonomian Dradjad Hari Wibowo (Foto: ekon.go.id)",
-    "Link": "https://www.liputan6.com/bisnis/read/8357015/indonesia-bidik-pertumbuhan-ekonomi-6-pada-2027-ini-strategi-yang-disiapkan",
-    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/Cgn6mdDEWEp5DlUD-4qENR7wlDs=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422642/original/006284700_1797657132-Wakil_Menteri_Koordinator_Bidang_Perekonomian_Dradjad_Hari_Wibowo-19_Desember_2026a.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:23"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Harga Emas Hari Ini Anjlok Terseret Lonjakan Dolar AS Harga emas dunia. (Ilustrasi by AI)",
-    "Link": "https://www.liputan6.com/bisnis/read/8356901/harga-emas-hari-ini-anjlok-terseret-lonjakan-dolar-as",
-    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/YQKS_AykERP4ahSudrwCbKvnSoY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9310806/original/096451100_1785371567-ChatGPT_Image_Jul_30__2026__07_24_25_AM.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:25"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Hey, STAT News!  The Reason People Stopped Trusting Public Health is Because Disinformation Agents Told Them to Stop Trusting Public Health.",
-    "Link": "https://sciencebasedmedicine.org/hey-stat-news-people-stopped-trusting-public-health-because-they-were-told-to-stop-trusting-trust-public-health/?utm_source=rss&utm_medium=rss&utm_campaign=hey-stat-news-people-stopped-trusting-public-health-because-they-were-told-to-stop-trusting-trust-public-health",
-    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2026/12/image-5.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:35"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
-    "Link": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+    "Topic": "Technology",
+    "Title": "40C3 – Schedule Calendar",
+    "Link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-20 05:45:42"
+    "Date": "2026-12-21 06:02:11"
   },
   {
-    "Topic": "Science",
-    "Title": "Lockdowns Can’t be Blamed for Parents Refusing the Hepatitis B Vaccine. Here’s Where to Point the Finger.",
-    "Link": "https://sciencebasedmedicine.org/lockdowns-cant-be-blamed-for-parents-refusing-the-hepatitis-b-vaccine-heres-where-to-point-the-finger/?utm_source=rss&utm_medium=rss&utm_campaign=lockdowns-cant-be-blamed-for-parents-refusing-the-hepatitis-b-vaccine-heres-where-to-point-the-finger",
-    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2025/10/image-18.png",
+    "Topic": "General News",
+    "Title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "Link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:45:59"
+    "Date": "2026-12-21 06:02:18"
   },
   {
-    "Topic": "Science",
-    "Title": "Sniffer dogs trained to hunt down invasive species ravaging UK coasts",
-    "Link": "https://www.newscientist.com/article/2605005-sniffer-dogs-trained-to-hunt-down-invasive-species-ravaging-uk-coasts/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324416800.jpg",
+    "Topic": "General News",
+    "Title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "Link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:46:27"
+    "Date": "2026-12-21 06:02:21"
   },
   {
-    "Topic": "Science",
-    "Title": "Claude conjectures have nothing to do with the big problems in biology",
-    "Link": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
-    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324605655.jpg",
+    "Topic": "General News",
+    "Title": "Safety warning issued two years before Glasgow carnival ride accident",
+    "Link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
+    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82ce/live/e5276780-fc89-11f1-857b-116d6e26972c.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:46:39"
+    "Date": "2026-12-21 06:02:24"
   },
   {
-    "Topic": "Movies",
-    "Title": "5 Christmas Movies Like 'Die Hard,' but Better",
-    "Link": "https://collider.com/christmas-movies-like-die-hard-but-better/",
-    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/die-hard-bruce-willis.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "Topic": "General News",
+    "Title": " Japanese sake brewery to make foray into Indian market ",
+    "Link": "https://www.japantimes.co.jp/business/2024/12/17/companies/sake-brewery-india/",
+    "ImageUrl": "https://www.japantimes.co.jp/theme_japantimes/images/no-image.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:46:48"
+    "Date": "2026-12-21 06:02:29"
   },
   {
-    "Topic": "Movies",
-    "Title": "Keanu Reeves’ Very R-Rated ‘John Wick’ Sequel Is Leaving Free Streaming",
-    "Link": "https://collider.com/keanu-reeves-john-wick-3-parabellum-leaving-tubi-january-2027/",
-    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/03/mark-dacascos-as-zero-in-john-wick.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "Topic": "General News",
+    "Title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
+    "Link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
+    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-20 05:46:52"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Marvel’s ‘Predator’ Crossover Adds a Very Dark Twist to Frank Castle’s Origin Story",
-    "Link": "https://collider.com/predator-vs-punisher-2-frank-castle-family-murder/",
-    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/the-punisher-one-last-kill-jon-bernthal-7.jpg?w=1600&amp;h=900&amp;fit=crop",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:46:56"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Forget 'Pride and Prejudice,' Prime Video's 3-Part Historical Miniseries Is Your Weekend Binge",
-    "Link": "https://collider.com/pride-and-prejudice-replacement-series-death-comes-to-pemberley/",
-    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice-netflix-emma-corrin-1.jpeg?w=1600&amp;h=900&amp;fit=crop",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:47:00"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "ABC’s Long-Running ‘The Pitt’ Rival Is Quietly Taking Over Streaming",
-    "Link": "https://collider.com/greys-anatomy-streaming-hit-disney-plus-december-2026/",
-    "ImageUrl": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/tcdgran_ab230-1.jpg?w=1200&amp;h=675&amp;fit=crop",
-    "ImageSource": "og:image",
-    "Date": "2026-12-20 05:47:03"
+    "Date": "2026-12-21 06:02:33"
   }
 ]
