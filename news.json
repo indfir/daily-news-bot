@@ -1,282 +1,322 @@
 [
   {
-    "Topic": "Astronomy",
-    "Title": "Meet the next generation of Mars exploration",
-    "Link": "https://www.planetary.org/articles/the-new-faces-of-mars",
-    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/phobos-over-olympus-mons.jpg?mtime=1753481675",
+    "Topic": "Movies",
+    "Title": "The Pitt Season 3 Trailer: Dr. Robby Is Back For Another Shift Of Medical Misery",
+    "Link": "https://www.slashfilm.com/2352471/the-pitt-season-3-trailer-hbo-max/",
+    "ImageUrl": "https://www.slashfilm.com/img/gallery/the-pitt-season-3-trailer-dr-robby-is-back-for-another-shift-of-medical-misery/l-intro-1797869289.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:05"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "NASA is betting on cheaper missions as a way to sustain science. We built a database to check whether it works.",
-    "Link": "https://www.planetary.org/articles/science-mission-impact-study",
-    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/tps-science-mission-impact-preview.jpg?mtime=1794411077",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:08"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Hubble Studies Galaxy Similar to Milky Way",
-    "Link": "https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:11"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Announcing our new STEP Grant winners: A Solar System shadow-tracker, a new telescope tool, and an asteroid database",
-    "Link": "https://www.planetary.org/articles/2026-step-grant-winners",
-    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/the-two-metre-twin-telescope.jpg?mtime=1789756345",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:13"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-    "Link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
-    "ImageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:15"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Stocks and Yields Bounce, Dollar Climbs, Gold and Bitcoin Sit Out — What Will January Bring?",
-    "Link": "https://www.actionforex.com/action-insight/market-overview/weekly-report/664689-stocks-and-yields-bounce-dollar-climbs-gold-and-bitcoin-sit-out-what-will-january-bring/",
-    "ImageUrl": "https://www.actionforex.com/wp-content/uploads/2024/09/f-special154-1024x683.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:26"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "EUR/AUD: A Quiet RSI Signal Challenges the Downtrend",
-    "Link": "https://fxopen.com/blog/en/an-eur-aud-a-quiet-rsi-signal-challenges-the-downtrend/",
-    "ImageUrl": "https://fxopen.com/blog/en/content/images/size/w1200/2026/09/euro.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:29"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "European Neobank bunq Sets Its Sights on Canada",
-    "Link": "https://www.fintech.ca/2026/12/18/european-neobank-bunq-sets-its-sights-on-canada/",
-    "ImageUrl": "https://www.fintech.ca/wp-content/uploads/2026/12/bunq-fintech-ca.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:33"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Dow Jones Reverses Up from 48000 Support",
-    "Link": "https://www.actionforex.com/contributors/technical-analysis/664679-dow-jones-reverses-up-from-48000-support/",
-    "ImageUrl": "https://www.actionforex.com/wp-content/uploads/2021/09/f-stocks136.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:37"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "ETH/USD Analysis: False Wedge Breakout Amid Diverging Bitcoin and Ethereum ETF Inflows",
-    "Link": "https://fxopen.com/blog/en/al-eth-usd-analysis-false-wedge-breakout-amid-diverging-bitcoin-and-ethereum-etf-inflows/",
-    "ImageUrl": "https://fxopen.com/blog/en/content/images/size/w1200/2026/09/ETH.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:42"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Bos Bulog Janji Tukar Beras Tak Layak di Gerai Koperasi Merah Putih Bulog Siap Operasi Pasar Murah Pekan Depan",
-    "Link": "https://www.liputan6.com/bisnis/read/8357152/bos-bulog-janji-tukar-beras-tak-layak-di-gerai-koperasi-merah-putih",
-    "ImageUrl": "https://cdn1-production-images-kly.akamaized.net/3mpS3Ii3DJBL2qLRblLP6QL5gEU=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9422731/original/058567500_1797665040-1000541319.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:52"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-    "Link": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/106964284-16348615362021-10-21t233844z_1_lynxmpeh9k1cq_rtroptp_0_usa-legal.jpeg?v=1779986538&amp;w=1920&amp;h=1080",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:55"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Daftar 43 Emiten Kena Peringatan Tertulis II hingga Denda Rp 50 Juta Indeks Harga Saham Gabungan Akhir Tahun 2022 Ditutup Lesu",
-    "Link": "https://www.liputan6.com/bisnis/read/8357271/daftar-43-emiten-kena-peringatan-tertulis-ii-hingga-denda-rp-50-juta",
-    "ImageUrl": "https://cdn0-production-images-kly.akamaized.net/f9OzW8LTHBTA-U3FTWYNvcYcfyI=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/4277617/original/021298300_1672400413-Penutupan_Perdagangan_Bursa_Efek_Indonesia_2022-Angga-6.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:00:57"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "Tomorrowland Thailand 2026 drives an economic impact exceeding 5 billion Baht",
-    "Link": "https://www.thailand-business-news.com/tourism/345852-tomorrowland-thailand-2026-drives-an-economic-impact-exceeding-5-billion-baht",
-    "ImageUrl": "https://www.tatnews.org/wp-content/uploads/2026/12/Tomorrowland-Thailand-2026-Economic-Outcomes-01.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:00"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "Link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&amp;w=1920&amp;h=1080",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:03"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "This 27B AI Coding Model Is Smaller Than 6GB",
-    "Link": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_27b_ai_coding_model_smaller_6gb_3.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:12"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
-    "Link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
-    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/kdn-7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code-feature.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:14"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "The Data Scientist Who Never Built a Model",
-    "Link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Data-Scientist-Who-Never-Built-a-Model-1.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:16"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-    "Link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/kd-self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents-illustration-1200x600-feature.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:19"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-    "Link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-    "ImageUrl": "https://www.kdnuggets.com/wp-content/uploads/awan_youre_probably_chatgpt_full_potential_10_plugins_worth_installing_11.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:22"
+    "Date": "2026-12-22 08:56:28"
   },
   {
     "Topic": "Movies",
-    "Title": "Avengers: Doomsday Is A Mess With Glorious Purpose {Review}",
-    "Link": "https://bleedingcool.com/movies/avengers-doomsday-is-a-mess-with-glorious-purpose-review/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/11/XFT2760-comp-ILM-v0008-1027-4096x2092-933dfdb-2000x1125.jpg",
+    "Title": "Marvel Fans Have An Intriguing Ant-Man Theory After Avengers: Doomsday, But Is It Plausible?",
+    "Link": "https://www.slashfilm.com/2352180/marvel-theory-ant-man-survived-avengers-doomsday/",
+    "ImageUrl": "https://www.slashfilm.com/img/gallery/marvel-fans-have-an-intriguing-ant-man-theory-after-avengers-doomsday-but-is-it-plausible/l-intro-1797861392.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:30"
+    "Date": "2026-12-22 08:56:31"
   },
   {
     "Topic": "Movies",
-    "Title": "Rogue Trooper: Official Teaser Trailer #2 Has Been Released",
-    "Link": "https://bleedingcool.com/movies/rogue-trooper-official-teaser-trailer-2-has-been-released/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/04/rogue-trooper-feature-image-2000x1125.jpg",
+    "Title": "Devon Ross Stars in WWII Revenge Thriller 'Vindicta' Official Trailer",
+    "Link": "https://www.firstshowing.net/2026/devon-ross-stars-in-wwii-revenge-thriller-vindicta-official-trailer/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/vindictapostermainimgbigsvtw1.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:33"
+    "Date": "2026-12-22 08:56:33"
   },
   {
     "Topic": "Movies",
-    "Title": "Ted: The Animated Series Showrunners on Seth MacFarlane, Humor &#038; More",
-    "Link": "https://bleedingcool.com/tv/ted-the-animated-series-showrunners-on-seth-macfarlane-humor-more/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/11/NUP-212318-00002-2000x1125.jpg",
+    "Title": "First Trailer for 'Vampyr' - What If Edvard Munch Was a Serial Killer?",
+    "Link": "https://www.firstshowing.net/2026/first-trailer-for-vampyr-what-if-edvard-munch-was-a-serial-killer/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/vampyrmunchfilm27bigimgtw1.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:41"
+    "Date": "2026-12-22 08:56:37"
   },
   {
     "Topic": "Movies",
-    "Title": "Svengoolie Checks Out \"House of Dracula\" TONIGHT on MeTV: Preview",
-    "Link": "https://bleedingcool.com/tv/svengoolie-checks-out-house-of-dracula-tonight-on-metv-preview/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-18-Dec-2026-08-51-PM-6913-2000x1125.jpg",
+    "Title": "New Harry Potter HBO TV Series Action Figures Are Coming From Hasbro",
+    "Link": "https://www.slashfilm.com/2352759/harry-potter-hbo-tv-series-figures-hasbro/",
+    "ImageUrl": "https://www.slashfilm.com/img/gallery/new-harry-potter-tv-series-action-figures-are-coming-from-hasbro/l-intro-1797874878.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:44"
+    "Date": "2026-12-22 08:56:39"
   },
   {
-    "Topic": "Movies",
-    "Title": "Avengers: Doomsday, Dune: Part Three Set Thursday Preview Records",
-    "Link": "https://bleedingcool.com/movies/avengers-doomsday-dune-part-three-set-thursday-preview-records/",
-    "ImageUrl": "https://bleedingcool.com/wp-content/uploads/2026/12/XEC1440-comp-WTA-v0650-1048-4096x2092-933dfdb-2000x1125.jpg",
+    "Topic": "Data / AI",
+    "Title": "Building A Generative AI Platform",
+    "Link": "https://huyenchip.com//2024/07/25/genai-platform.html",
+    "ImageUrl": "https://huyenchip.com/assets/pics/genai-platform/1-genai-platform.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:47"
+    "Date": "2026-12-22 08:56:47"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "What I learned from looking at 900 most popular open source AI tools",
+    "Link": "https://huyenchip.com//2024/03/14/ai-oss.html",
+    "ImageUrl": "https://huyenchip.com/assets/pics/ai-oss/2-ai-timeline.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:56:50"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Generative AI Strategy",
+    "Link": "https://huyenchip.com//2023/06/07/generative-ai-strategy.html",
+    "ImageUrl": "https://huyenchip.com/assets/pics/rlhf/1-chatgpt-training.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:56:53"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Open challenges in LLM research",
+    "Link": "https://huyenchip.com//2023/08/16/llm-research-open-challenges.html",
+    "ImageUrl": "https://huyenchip.com/assets/pics/llm-research/10-open-challenges-llm-research.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:56:57"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Predictive Human Preference: From Model Ranking to Model Routing",
+    "Link": "https://huyenchip.com//2024/02/28/predictive-human-preference.html",
+    "ImageUrl": "https://huyenchip.com/assets/pics/predictive-preference/8-easy-hard-prompts.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:56:59"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Dogecoin jumps after Elon Musk replaces Twitter bird with Shiba Inu",
+    "Link": "https://www.cnn.com/2023/04/03/investing/dogecoin-elon-musk-twitter/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/220114042008-dogecoin-illustration-restricted.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:57:18"
+  },
+  {
+    "Topic": "General News",
+    "Title": "2023 March Madness: Will UConn or San Diego State triumph in the national championship game that 'means everything?'",
+    "Link": "https://www.cnn.com/2023/04/03/sport/march-madness-championship-game-final-preview-spt-intl/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230402102934-03-mens-march-madness-final-preview-2023.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:57:22"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Syrian refugee elected mayor of German town, years after fleeing war",
+    "Link": "https://www.cnn.com/2023/04/04/europe/germany-mayor-syrian-refugee-intl/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230404145409-ryyan-alshebl-040423.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:57:26"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Kwame Brathwaite, photographer of 'Black is Beautiful' movement, dies at 85",
+    "Link": "https://www.cnn.com/style/article/kwame-brathwaite-obituary-tan/index.html",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230404141742-04b-kwame-brathwaite-obituary-orange-crop.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:57:29"
+  },
+  {
+    "Topic": "General News",
+    "Title": "A snowboarder got buried upside down in snow. See skier's quick reaction.",
+    "Link": "https://www.cnn.com/videos/us/2023/03/31/snowboarder-rescue-mt-baker-washington-cprog-lon-orig-na.cnn",
+    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230331130407-snowboarder-rescue-lon-orig-na.jpg?c=16x9&q=w_800,c_fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:57:32"
   },
   {
     "Topic": "Technology",
-    "Title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
-    "Link": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
-    "ImageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Lyria3.5_social.max-1440x810.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:56"
+    "Title": "OpenAI Is Ready to Democratize AI for the Filthy Rich",
+    "Link": "https://gizmodo.com/openai-is-ready-to-democratize-ai-for-the-filthy-rich-2000854791",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/960px-OpenAI_logo_2025_%28symbol%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-22 08:57:39"
   },
   {
     "Topic": "Technology",
-    "Title": "Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection",
-    "Link": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "ImageUrl": "https://res.infoq.com/news/2026/12/cisco-openai-shirudo/en/headerimage/generatedHeaderImage-1797121755845.jpg",
+    "Title": "AI taught robots to think. Now they need to learn to move.",
+    "Link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:01:59"
+    "Date": "2026-12-22 08:57:42"
   },
   {
     "Topic": "Technology",
-    "Title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-    "Link": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "ImageUrl": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-21 06:02:04"
+    "Title": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
+    "Link": "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Epstein_Files_Phase_1%2C_Part_C_%E2%80%93_Contact_Book_Redacted.pdf/page1-960px-Epstein_Files_Phase_1%2C_Part_C_%E2%80%93_Contact_Book_Redacted.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-22 08:57:46"
   },
   {
     "Topic": "Technology",
-    "Title": "Unlocking UK house-building with AI-accelerated planning",
-    "Link": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning/",
+    "Title": "Samsung’s New Soundbar Floods Your Floor With Sound",
+    "Link": "https://gizmodo.com/samsung-soundbar-q1000j-2000854868",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sony_headquaters_2.jpg/960px-Sony_headquaters_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-22 08:57:49"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Why dim software factories are the way forward",
+    "Link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:57:52"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Gravitational wave discoveries reveal black hole mysteries",
+    "Link": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/LIGO_measurement_of_gravitational_waves.svg/960px-LIGO_measurement_of_gravitational_waves.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-22 08:58:01"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "US Postal Service secretly sent stamps to space station for America's 250th",
+    "Link": "https://www.collectspace.com/news/news-121626a-usps-postage-stamps-space-station-250th.html",
+    "ImageUrl": "https://www.collectspace.com/images/news-121626a-fb.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:58:05"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
+    "Link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
+    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/WilliamRowanHamilton.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-22 08:58:08"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "New radio survey reveals distant parts of the universe never seen before",
+    "Link": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-21 06:02:07"
+    "Date": "2026-12-22 08:58:11"
   },
   {
-    "Topic": "Technology",
-    "Title": "40C3 – Schedule Calendar",
-    "Link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "Topic": "Astronomy",
+    "Title": "Astronomer Isabel Angelo hunts for odd signals in telescope data",
+    "Link": "https://www.sciencenews.org/article/telescope-data-isabel-angelo-sn-10",
     "ImageUrl": null,
     "ImageSource": "none",
-    "Date": "2026-12-21 06:02:11"
+    "Date": "2026-12-22 08:58:14"
   },
   {
-    "Topic": "General News",
-    "Title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "Link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+    "Topic": "Trading & Crypto",
+    "Title": "MEXC Ranks No.1 in Silver Futures Liquidity, Saving Users $240M Through 0-Fee Trading in May",
+    "Link": "https://cryptocurrencynews.com/crypto/mexc-ranks-no-1-in-silver-futures-liquidity-saving-users-240m-through-0-fee-trading-in-may/",
+    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/11/137868d0d73a40c2e3aca094e5871239.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:02:18"
+    "Date": "2026-12-22 08:58:22"
   },
   {
-    "Topic": "General News",
-    "Title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "Link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg",
+    "Topic": "Trading & Crypto",
+    "Title": "KuCoin Pay Integrates Crypto Into Latin America’s QR Payment Culture",
+    "Link": "https://cryptocurrencynews.com/crypto/kucoin-pay-integrates-crypto-into-latin-americas-qr-payment-culture/",
+    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/10/3b49927132f06fb94b0f7f782720500d.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:02:21"
+    "Date": "2026-12-22 08:58:26"
   },
   {
-    "Topic": "General News",
-    "Title": "Safety warning issued two years before Glasgow carnival ride accident",
-    "Link": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss",
-    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/82ce/live/e5276780-fc89-11f1-857b-116d6e26972c.jpg",
+    "Topic": "Trading & Crypto",
+    "Title": "MEXC Prediction Markets Launches Combo to Enable Multi-Event Combination Trading",
+    "Link": "https://cryptocurrencynews.com/crypto/mexc-prediction-markets-launches-combo-to-enable-multi-event-combination-trading/",
+    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/12/8702dc8a6b00f9007c7689cbd9803ed2.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:02:24"
+    "Date": "2026-12-22 08:58:29"
   },
   {
-    "Topic": "General News",
-    "Title": " Japanese sake brewery to make foray into Indian market ",
-    "Link": "https://www.japantimes.co.jp/business/2024/12/17/companies/sake-brewery-india/",
-    "ImageUrl": "https://www.japantimes.co.jp/theme_japantimes/images/no-image.png",
+    "Topic": "Trading & Crypto",
+    "Title": "SCRYPT Integrates Franklin Templeton’s BENJI to Tokenise its Treasury Operations on Swiss-Licensed Infrastructure",
+    "Link": "https://cryptocurrencynews.com/crypto/scrypt-integrates-franklin-templetons-benji-to-tokenise-its-treasury-operations-on-swiss-licensed-infrastructure/",
+    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/08/3365e77214b03e142f2a067480311b79.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:02:29"
+    "Date": "2026-12-22 08:58:32"
   },
   {
-    "Topic": "General News",
-    "Title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-    "Link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-    "ImageUrl": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
+    "Topic": "Trading & Crypto",
+    "Title": "KuCoin Wealth Introduces Its First Quant Fund as Demand Grows for Professional Digital Asset Allocation",
+    "Link": "https://cryptocurrencynews.com/crypto/kucoin-wealth-introduces-its-first-quant-fund-as-demand-grows-for-professional-digital-asset-allocation/",
+    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/11/5b56698318cd06a491d6f49b90f750e3.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-21 06:02:33"
+    "Date": "2026-12-22 08:58:35"
+  },
+  {
+    "Topic": "Science",
+    "Title": "California’s ocean is turning tropical amid a devastating heat wave",
+    "Link": "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/d246b6a8-b00d-4d37-aaf2-c5d760b71c9a/Screenshot-2026-12-15-at-11-41-16-AM.jpg?m=1797364799.721&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:58:42"
+  },
+  {
+    "Topic": "Science",
+    "Title": "This endangered California fish spotlights controversial changes to Endangered Species Act",
+    "Link": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/de67de57-c753-4ca1-a59f-4c3b9ddfd756/Southern-California-steelhead-trout.jpg?m=1796849748.444&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:58:45"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
+    "Link": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/7a61d9fc-eb43-4bda-b162-77e7cc75d050/Anthropic.jpg?m=1797019545.173&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:58:49"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Shower epiphanies are real. Neuroscience explains why they happen",
+    "Link": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/54da6e65-799e-48c0-afaf-093989b701d6/cognitive-process.jpg?m=1797022685.786&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:58:51"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Scientists discover first new U.S. land mammal in eight decades",
+    "Link": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/46e4e881-a1ff-42a3-b5db-6261d92633d1/Screenshot-2026-12-16-at-7-55-28-AM.png?m=1797433846.106&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:58:54"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+    "Link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108570163-1797258588060-25_58-Alberto_Musalem_SQUAWK_BOX_261214-y130mxf.jpg?v=1797258704&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:59:12"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+    "Link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108550657-1794523910753-108550657-1794523778580-gettyimages-2235057510-yeh_8158_95i9s3ni_kxuzy9en_yn8fiozr.jpeg?v=1795019793&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:59:15"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "Link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108285958-1775048847413-gettyimages-2269291716-6e6a0716_copy_dwyr67au.jpeg?v=1797026844&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:59:19"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "Link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:59:22"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
+    "Link": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
+    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/wall-street-ai-stock-market-crash-2026.jpg?ve=1&amp;tl=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-22 08:59:27"
   }
 ]
