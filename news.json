@@ -1,322 +1,306 @@
 [
   {
-    "Topic": "Movies",
-    "Title": "The Pitt Season 3 Trailer: Dr. Robby Is Back For Another Shift Of Medical Misery",
-    "Link": "https://www.slashfilm.com/2352471/the-pitt-season-3-trailer-hbo-max/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/the-pitt-season-3-trailer-dr-robby-is-back-for-another-shift-of-medical-misery/l-intro-1797869289.jpg",
+    "Topic": "Trading & Crypto",
+    "Title": "Bank of Canada Proposes 1.5-Second Limit for Most Open Banking Requests",
+    "Link": "https://www.fintech.ca/2026/12/16/bank-of-canada-proposes-1-5-second-limit-for-most-open-banking-requests/",
+    "ImageUrl": "https://www.fintech.ca/wp-content/uploads/2026/12/bank-of-canada-open-banking-compressed.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:28"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Marvel Fans Have An Intriguing Ant-Man Theory After Avengers: Doomsday, But Is It Plausible?",
-    "Link": "https://www.slashfilm.com/2352180/marvel-theory-ant-man-survived-avengers-doomsday/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/marvel-fans-have-an-intriguing-ant-man-theory-after-avengers-doomsday-but-is-it-plausible/l-intro-1797861392.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:31"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Devon Ross Stars in WWII Revenge Thriller 'Vindicta' Official Trailer",
-    "Link": "https://www.firstshowing.net/2026/devon-ross-stars-in-wwii-revenge-thriller-vindicta-official-trailer/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/vindictapostermainimgbigsvtw1.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:33"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "First Trailer for 'Vampyr' - What If Edvard Munch Was a Serial Killer?",
-    "Link": "https://www.firstshowing.net/2026/first-trailer-for-vampyr-what-if-edvard-munch-was-a-serial-killer/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/vampyrmunchfilm27bigimgtw1.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:37"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "New Harry Potter HBO TV Series Action Figures Are Coming From Hasbro",
-    "Link": "https://www.slashfilm.com/2352759/harry-potter-hbo-tv-series-figures-hasbro/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/new-harry-potter-tv-series-action-figures-are-coming-from-hasbro/l-intro-1797874878.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:39"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Building A Generative AI Platform",
-    "Link": "https://huyenchip.com//2024/07/25/genai-platform.html",
-    "ImageUrl": "https://huyenchip.com/assets/pics/genai-platform/1-genai-platform.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:47"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "What I learned from looking at 900 most popular open source AI tools",
-    "Link": "https://huyenchip.com//2024/03/14/ai-oss.html",
-    "ImageUrl": "https://huyenchip.com/assets/pics/ai-oss/2-ai-timeline.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:50"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Generative AI Strategy",
-    "Link": "https://huyenchip.com//2023/06/07/generative-ai-strategy.html",
-    "ImageUrl": "https://huyenchip.com/assets/pics/rlhf/1-chatgpt-training.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:53"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Open challenges in LLM research",
-    "Link": "https://huyenchip.com//2023/08/16/llm-research-open-challenges.html",
-    "ImageUrl": "https://huyenchip.com/assets/pics/llm-research/10-open-challenges-llm-research.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:57"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Predictive Human Preference: From Model Ranking to Model Routing",
-    "Link": "https://huyenchip.com//2024/02/28/predictive-human-preference.html",
-    "ImageUrl": "https://huyenchip.com/assets/pics/predictive-preference/8-easy-hard-prompts.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:56:59"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Dogecoin jumps after Elon Musk replaces Twitter bird with Shiba Inu",
-    "Link": "https://www.cnn.com/2023/04/03/investing/dogecoin-elon-musk-twitter/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/220114042008-dogecoin-illustration-restricted.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:18"
-  },
-  {
-    "Topic": "General News",
-    "Title": "2023 March Madness: Will UConn or San Diego State triumph in the national championship game that 'means everything?'",
-    "Link": "https://www.cnn.com/2023/04/03/sport/march-madness-championship-game-final-preview-spt-intl/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230402102934-03-mens-march-madness-final-preview-2023.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:22"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Syrian refugee elected mayor of German town, years after fleeing war",
-    "Link": "https://www.cnn.com/2023/04/04/europe/germany-mayor-syrian-refugee-intl/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230404145409-ryyan-alshebl-040423.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:26"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Kwame Brathwaite, photographer of 'Black is Beautiful' movement, dies at 85",
-    "Link": "https://www.cnn.com/style/article/kwame-brathwaite-obituary-tan/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230404141742-04b-kwame-brathwaite-obituary-orange-crop.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:29"
-  },
-  {
-    "Topic": "General News",
-    "Title": "A snowboarder got buried upside down in snow. See skier's quick reaction.",
-    "Link": "https://www.cnn.com/videos/us/2023/03/31/snowboarder-rescue-mt-baker-washington-cprog-lon-orig-na.cnn",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230331130407-snowboarder-rescue-lon-orig-na.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:32"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "OpenAI Is Ready to Democratize AI for the Filthy Rich",
-    "Link": "https://gizmodo.com/openai-is-ready-to-democratize-ai-for-the-filthy-rich-2000854791",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/OpenAI_logo_2025_%28symbol%29.svg/960px-OpenAI_logo_2025_%28symbol%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-22 08:57:39"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "AI taught robots to think. Now they need to learn to move.",
-    "Link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:42"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Leading Dems Urge DOJ to Consider Blocking Nvidia’s Acquisition of Hugging Face",
-    "Link": "https://gizmodo.com/leading-dems-urge-doj-to-consider-blocking-nvidias-acquisition-of-hugging-face-2000854846",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Epstein_Files_Phase_1%2C_Part_C_%E2%80%93_Contact_Book_Redacted.pdf/page1-960px-Epstein_Files_Phase_1%2C_Part_C_%E2%80%93_Contact_Book_Redacted.pdf.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-22 08:57:46"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Samsung’s New Soundbar Floods Your Floor With Sound",
-    "Link": "https://gizmodo.com/samsung-soundbar-q1000j-2000854868",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sony_headquaters_2.jpg/960px-Sony_headquaters_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-22 08:57:49"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Why dim software factories are the way forward",
-    "Link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-    "ImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:57:52"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Gravitational wave discoveries reveal black hole mysteries",
-    "Link": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/LIGO_measurement_of_gravitational_waves.svg/960px-LIGO_measurement_of_gravitational_waves.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-22 08:58:01"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "US Postal Service secretly sent stamps to space station for America's 250th",
-    "Link": "https://www.collectspace.com/news/news-121626a-usps-postage-stamps-space-station-250th.html",
-    "ImageUrl": "https://www.collectspace.com/images/news-121626a-fb.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:05"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "AI and celestial mechanics turn brief asteroid sightings into initial orbit estimates",
-    "Link": "https://phys.org/news/2026-12-ai-celestial-mechanics-asteroid-sightings.html",
-    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/WilliamRowanHamilton.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-22 08:58:08"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "New radio survey reveals distant parts of the universe never seen before",
-    "Link": "https://phys.org/news/2026-12-radio-survey-reveals-distant-universe.html",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-22 08:58:11"
-  },
-  {
-    "Topic": "Astronomy",
-    "Title": "Astronomer Isabel Angelo hunts for odd signals in telescope data",
-    "Link": "https://www.sciencenews.org/article/telescope-data-isabel-angelo-sn-10",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-22 08:58:14"
+    "Date": "2026-12-23 07:06:18"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "MEXC Ranks No.1 in Silver Futures Liquidity, Saving Users $240M Through 0-Fee Trading in May",
-    "Link": "https://cryptocurrencynews.com/crypto/mexc-ranks-no-1-in-silver-futures-liquidity-saving-users-240m-through-0-fee-trading-in-may/",
-    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/11/137868d0d73a40c2e3aca094e5871239.jpg",
+    "Title": "Bitget Identifies 3 Catalysts for a Sustainable Bitcoin Recovery in 2027",
+    "Link": "https://news.bitcoin.com/featured/bitget-identifies-3-catalysts-for-a-sustainable-bitcoin-recovery-in-2027/",
+    "ImageUrl": "https://static.news.bitcoin.com/Bitget-Wallet-Card-HQ.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:22"
+    "Date": "2026-12-23 07:06:22"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "KuCoin Pay Integrates Crypto Into Latin America’s QR Payment Culture",
-    "Link": "https://cryptocurrencynews.com/crypto/kucoin-pay-integrates-crypto-into-latin-americas-qr-payment-culture/",
-    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/10/3b49927132f06fb94b0f7f782720500d.jpg",
+    "Title": "196 Developer Forum Posts Reveal Bitcoin’s Deepening Cryptographic Divide",
+    "Link": "https://news.bitcoin.com/technology/developer-forum-posts-reveal-bitcoin-deepening-cryptographic-divide/",
+    "ImageUrl": "https://static.news.bitcoin.com/196%20Developer%20Forum%20Posts%20Reveal%20Bitcoin%E2%80%99s%20Deepening%20Cryptographic%20Divide.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:26"
+    "Date": "2026-12-23 07:06:29"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "MEXC Prediction Markets Launches Combo to Enable Multi-Event Combination Trading",
-    "Link": "https://cryptocurrencynews.com/crypto/mexc-prediction-markets-launches-combo-to-enable-multi-event-combination-trading/",
-    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/12/8702dc8a6b00f9007c7689cbd9803ed2.jpg",
+    "Title": "Bitcoin Holders Pull 1.56M BTC From Quantum-Exposed Wallets in 30 Days",
+    "Link": "https://news.bitcoin.com/security/quantum-exposed-bitcoin-falls-1-56-million-btc-30-days/",
+    "ImageUrl": "https://static.news.bitcoin.com/Glassnode%20data%20exposed%20BTC.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:29"
+    "Date": "2026-12-23 07:06:34"
   },
   {
     "Topic": "Trading & Crypto",
-    "Title": "SCRYPT Integrates Franklin Templeton’s BENJI to Tokenise its Treasury Operations on Swiss-Licensed Infrastructure",
-    "Link": "https://cryptocurrencynews.com/crypto/scrypt-integrates-franklin-templetons-benji-to-tokenise-its-treasury-operations-on-swiss-licensed-infrastructure/",
-    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/08/3365e77214b03e142f2a067480311b79.jpg",
+    "Title": "Bitcoin ETFs Lose $217M as December Outflows Approach $2B",
+    "Link": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-lose-217m-as-december-outflows-approach-2b/",
+    "ImageUrl": "https://static.news.bitcoin.com/Bitcoin%20ETFs%20Lose%20%24217M%20as%20December%20Outflows%20Approach%20%242B.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:32"
+    "Date": "2026-12-23 07:06:40"
   },
   {
-    "Topic": "Trading & Crypto",
-    "Title": "KuCoin Wealth Introduces Its First Quant Fund as Demand Grows for Professional Digital Asset Allocation",
-    "Link": "https://cryptocurrencynews.com/crypto/kucoin-wealth-introduces-its-first-quant-fund-as-demand-grows-for-professional-digital-asset-allocation/",
-    "ImageUrl": "https://cryptocurrencynews.com/wp-content/uploads/2026/11/5b56698318cd06a491d6f49b90f750e3.jpg",
+    "Topic": "Movies",
+    "Title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+    "Link": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+    "ImageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020_308844-e1797975136834.jpg?w=1000&#038;h=563&#038;crop=1",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:35"
+    "Date": "2026-12-23 07:06:47"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Marvel Comics Announces Massive Deadpool Retcon For New X-Men Series",
+    "Link": "https://screenrant.com/new-deadpool-retcon-days-future-pest-xmen/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/deadpool-raises-his-eyebrows-in-marvel-comics-art.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:06:52"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+    "Link": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+    "ImageUrl": "https://variety.com/wp-content/uploads/2026/12/MCDJUOP_SP009.jpg?w=1000&#038;h=563&#038;crop=1",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:06:55"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
+    "Link": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+    "ImageUrl": "https://variety.com/wp-content/uploads/2026/12/Michael-Movie.jpg?crop=0px%2C0px%2C1200px%2C675px&#038;resize=1000%2C563",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:06:58"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Peaky Blinders Creator’s 12-Part 100% Rotten Tomatoes War Thriller Is Netflix’s Perfect New Binge",
+    "Link": "https://screenrant.com/peaky-blinders-creator-rogue-heroes-netflix-war-thriller-perfect-binge/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/rogue-heroes.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:01"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Xero's 80% Off (3 Months) & QuickBooks' 50% Off Promo Trap: Modeling 3-Year Bookkeeping Lock-In in Pure JS",
+    "Link": "https://dev.to/mscsupport2026lab/xeros-80-off-3-months-quickbooks-50-off-promo-trap-modeling-3-year-bookkeeping-lock-in-in-2l11",
+    "ImageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F7dqh47kl0ffbjyj7v4bl.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:08"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+    "Link": "https://tellviolet.com/",
+    "ImageUrl": "https://tellviolet.com/violet-site/assets/violet-phone-og-762c71285a7e.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:10"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Building source-cited AI support for WordPress and WooCommerce (without letting it guess)",
+    "Link": "https://dev.to/dfyecom/building-source-cited-ai-support-for-wordpress-and-woocommerce-without-letting-it-guess-2g9a",
+    "ImageUrl": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fe73k467vrexoejj9hwbo.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:13"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More (#893)",
+    "Link": "https://tim.blog/2026/12/10/jonathan-downar/",
+    "ImageUrl": "https://tim.blog/wp-content/uploads/2026/12/Dr_Jonathan_Downar-scaled.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:17"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "An update on OpenAI's approach to safety cases",
+    "Link": "https://openai.com/index/openai-safety-cases-update/",
+    "ImageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:20"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "NASA-ISRO Radar Mission Peers Through Clouds to See Mississippi River Delta",
+    "Link": "https://www.jpl.nasa.gov/news/nasa-isro-radar-mission-peers-through-clouds-to-see-mississippi-river-delta",
+    "ImageUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/1-PIA26620-NISAR-NOLA-web.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:32"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "NASA Fires Up Powerful Lithium-Fed Thruster for Trips to Mars",
+    "Link": "https://www.jpl.nasa.gov/news/nasa-fires-up-powerful-lithium-fed-thruster-for-trips-to-mars",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Shuttle_Main_Engine_Test_Firing.jpg/960px-Shuttle_Main_Engine_Test_Firing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-23 07:07:37"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Japan’s Lunar Mission Reveals Traces Of an Extraordinary Transformation Inside The Moon",
+    "Link": "https://dailygalaxy.com/2026/12/japans-mission-transformation-the-moon/",
+    "ImageUrl": "https://dailygalaxy.com/wp-content/uploads/2026/12/Japans-Lunar-Mission-Reveals-Traces-Of-An-Extraordinary-Transformation-Inside-The-Moon-scaled-1.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:40"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "The Space Advocate Newsletter, October 2026",
+    "Link": "https://www.planetary.org/space-advocate/space-advocate-october-2026",
+    "ImageUrl": "https://planetary.s3.amazonaws.com/web/assets/email/newsletter/_1200x630_crop_center-center_82_none/moon-from-iss.jpg?mtime=1753479023",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:07:44"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "NASA’s Psyche Mission to Fly by Mars for Gravity Assist",
+    "Link": "https://www.jpl.nasa.gov/news/nasas-psyche-mission-to-fly-by-mars-for-gravity-assist",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/PIA21499_-_Artist%27s_Concept_of_Psyche_Spacecraft_with_Five-Panel_Array.jpg/960px-PIA21499_-_Artist%27s_Concept_of_Psyche_Spacecraft_with_Five-Panel_Array.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-23 07:07:47"
   },
   {
     "Topic": "Science",
-    "Title": "California’s ocean is turning tropical amid a devastating heat wave",
-    "Link": "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/",
-    "ImageUrl": "https://static.scientificamerican.com/dam/asset/d246b6a8-b00d-4d37-aaf2-c5d760b71c9a/Screenshot-2026-12-15-at-11-41-16-AM.jpg?m=1797364799.721&w=1200",
+    "Title": "A flurry of new quantum computer designs has entered the race to usefulness",
+    "Link": "https://www.newscientist.com/article/2605112-could-a-flurry-of-new-quantum-computer-designs-change-the-race-to-quantum-usefulness/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324523084.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:42"
+    "Date": "2026-12-23 07:08:07"
   },
   {
     "Topic": "Science",
-    "Title": "This endangered California fish spotlights controversial changes to Endangered Species Act",
-    "Link": "https://www.scientificamerican.com/article/this-endangered-california-fish-spotlights-controversial-changes-to-endangered-species-act/",
-    "ImageUrl": "https://static.scientificamerican.com/dam/asset/de67de57-c753-4ca1-a59f-4c3b9ddfd756/Southern-California-steelhead-trout.jpg?m=1796849748.444&w=1200",
+    "Title": "Biological clocks can give very different results at different times of the day",
+    "Link": "https://www.newscientist.com/article/2605960-biological-clocks-can-give-very-different-reults-at-different-times-of-the-day/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_324591151.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:45"
+    "Date": "2026-12-23 07:08:14"
   },
   {
     "Topic": "Science",
-    "Title": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term",
-    "Link": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/",
-    "ImageUrl": "https://static.scientificamerican.com/dam/asset/7a61d9fc-eb43-4bda-b162-77e7cc75d050/Anthropic.jpg?m=1797019545.173&w=1200",
+    "Title": "Can we boost our own GLP-1 as an alternative to drugs like Ozempic?",
+    "Link": "https://www.newscientist.com/article/2602270-can-we-boost-our-own-glp-1-as-an-alternative-to-drugs-like-ozempic/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "ImageUrl": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322915970.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:49"
+    "Date": "2026-12-23 07:08:19"
   },
   {
-    "Topic": "Science",
-    "Title": "Shower epiphanies are real. Neuroscience explains why they happen",
-    "Link": "https://www.scientificamerican.com/article/shower-epiphanies-are-real-neuroscience-explains-why-they-happen/",
-    "ImageUrl": "https://static.scientificamerican.com/dam/asset/54da6e65-799e-48c0-afaf-093989b701d6/cognitive-process.jpg?m=1797022685.786&w=1200",
+    "Topic": "Data / AI",
+    "Title": "Building a Multi-Agent Verification Loop in Python with Small Open Models",
+    "Link": "https://machinelearningmastery.com/building-a-multi-agent-verification-loop-in-python-with-small-open-models/",
+    "ImageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/11/mlm-building-a-multi-agent-verification-loop-in-python-with-small-open-models-feature.webp",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:51"
+    "Date": "2026-12-23 07:08:33"
   },
   {
-    "Topic": "Science",
-    "Title": "Scientists discover first new U.S. land mammal in eight decades",
-    "Link": "https://www.scientificamerican.com/article/scientists-discover-first-new-u-s-land-mammal-in-eight-decades/",
-    "ImageUrl": "https://static.scientificamerican.com/dam/asset/46e4e881-a1ff-42a3-b5db-6261d92633d1/Screenshot-2026-12-16-at-7-55-28-AM.png?m=1797433846.106&w=1200",
+    "Topic": "Data / AI",
+    "Title": "7 AI risks your governance  framework forgot to mention",
+    "Link": "https://www.aiacceleratorinstitute.com/7-ai-risks-your-governance-framework-forgot-to-mention/",
+    "ImageUrl": "https://storage.ghost.io/c/26/b3/26b323cb-c378-4831-bc7d-27e29def746a/content/images/2026/12/AIAI_Website_Article_Images_Doodles--5--3.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:58:54"
+    "Date": "2026-12-23 07:08:36"
   },
   {
-    "Topic": "Economy",
-    "Title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-    "Link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108570163-1797258588060-25_58-Alberto_Musalem_SQUAWK_BOX_261214-y130mxf.jpg?v=1797258704&amp;w=1920&amp;h=1080",
+    "Topic": "Data / AI",
+    "Title": "Build a Real-Time Video Analytics Pipeline with YOLO26 and ByteTrack",
+    "Link": "https://pyimagesearch.com/2026/11/02/build-a-real-time-video-analytics-pipeline-with-yolo26-and-bytetrack/",
+    "ImageUrl": "https://pyimagesearch.com/wp-content/uploads/2026/11/build-real-time-video-analytics-pipeline-yolo26-bytetrack-featured_v2.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:59:12"
+    "Date": "2026-12-23 07:08:39"
   },
   {
-    "Topic": "Economy",
-    "Title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-    "Link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108550657-1794523910753-108550657-1794523778580-gettyimages-2235057510-yeh_8158_95i9s3ni_kxuzy9en_yn8fiozr.jpeg?v=1795019793&amp;w=1920&amp;h=1080",
+    "Topic": "Data / AI",
+    "Title": "AI inference costs could be 5x by 2028.  Here are 6 fixes",
+    "Link": "https://www.aiacceleratorinstitute.com/ai-inference-costs-could-be-5x-by-2028-here-are-6-fixes/",
+    "ImageUrl": "https://storage.ghost.io/c/26/b3/26b323cb-c378-4831-bc7d-27e29def746a/content/images/2026/12/AIAI_Website_Article_Images_Doodles--5--8.png",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:59:15"
+    "Date": "2026-12-23 07:08:42"
   },
   {
-    "Topic": "Economy",
-    "Title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-    "Link": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108285958-1775048847413-gettyimages-2269291716-6e6a0716_copy_dwyr67au.jpeg?v=1797026844&amp;w=1920&amp;h=1080",
+    "Topic": "Data / AI",
+    "Title": "Anatomy of an LLM Serving Engine",
+    "Link": "https://machinelearningmastery.com/anatomy-of-an-llm-serving-engine/",
+    "ImageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/taylor-floyd-mews-5CY9gTo0rJk-unsplash-scaled.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:59:19"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "Link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&amp;w=1920&amp;h=1080",
-    "ImageSource": "og:image",
-    "Date": "2026-12-22 08:59:22"
+    "Date": "2026-12-23 07:08:47"
   },
   {
     "Topic": "Economy",
-    "Title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-    "Link": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
-    "ImageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/11/0/0/wall-street-ai-stock-market-crash-2026.jpg?ve=1&amp;tl=1",
+    "Title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+    "Link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108296877-1777038905299-Prediction_Markets_Explainer-26099732446186-AP.jpg?v=1777038976&amp;w=1920&amp;h=1080",
     "ImageSource": "og:image",
-    "Date": "2026-12-22 08:59:27"
+    "Date": "2026-12-23 07:09:00"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+    "Link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108321583-1781431459437-gettyimages-2280864591-ag_knicks_54.jpeg?v=1781431534&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:04"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+    "Link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108224218-17628747112019-05-30t045252z_1190246376_rc15eefff780_rtrmadp_0_usa-trade-china-rareearth.jpeg?v=1762874765&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:13"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "Link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797632135&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:16"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "Link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "ImageUrl": "https://image.cnbcfm.com/api/v1/image/108269130-1771945561289-gettyimages-2262828778-nabe_022426_johnson_011.jpeg?v=1771945592&amp;w=1920&amp;h=1080",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:21"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Kurniawan Dwi Yulianto Minta Publik Dukung Siapa Pun Pelatih Timnas U-23 Pilihan PSSI",
+    "Link": "https://news.republika.co.id/berita/tqgy3z348/kurniawan-dwi-yulianto-minta-publik-dukung-siapa-pun-pelatih-timnas-u23-pilihan-pssi",
+    "ImageUrl": "https://cdn.republika.co.id/uploads/images/headline_slide/012354800-1690270293-830-556.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:30"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Kebakaran Gardu Induk PLN Sentul Sempat Picu Pemadaman Listrik di Bogor",
+    "Link": "https://visual.republika.co.id/berita/tqgjlh375/kebakaran-gardu-induk-pln-sentul-sempat-picu-pemadaman-listrik-di-bogor",
+    "ImageUrl": "https://cdn.republika.co.id/uploads/images/headline_slide/084529100-1797960796-830-556.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:33"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Lazio Juara Piala Super Italia, Mengapa Hadiahnya Lebih Kecil?",
+    "Link": "https://skor.id/posts/799310/lazio-juara-piala-super-italia-mengapa-hadiahnya-lebih-kecil",
+    "ImageUrl": "https://cdn.skor.id/uploads/member/images/news/thumbnail400/261223064649-168.jpeg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:37"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Buffon Pasang Badan untuk Ancelotti, Minta Brasil tak Terburu-buru Menghakimi",
+    "Link": "https://news.republika.co.id/berita/tqgyh7348/buffon-pasang-badan-untuk-ancelotti-minta-brasil-tak-terburuburu-menghakimi",
+    "ImageUrl": "https://cdn.republika.co.id/uploads/images/headline_slide/carlo-ancelotti-saat-diperkenalkan-kepada-awak-media-di-rio_250527060626-950.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:40"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Tak Terima Merasa Dihina, Andre Rosiade Laporkan Tiga Pihak ke Bareskrim Polri",
+    "Link": "https://news.republika.co.id/berita/tqh1nb377/tak-terima-merasa-dihina-andre-rosiade-laporkan-tiga-pihak-ke-bareskrim-polri",
+    "ImageUrl": "https://cdn.republika.co.id/uploads/images/headline_slide/cuplikan-koreografi-yang-membuat-andre-rosiade-melapor-ke-polisi_261223070627-836.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-23 07:09:44"
   }
 ]
