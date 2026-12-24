@@ -1,161 +1,5 @@
 [
   {
-    "CanonicalKey": "https://scmp.com/week-asia/economics/article/3375514/philippines-touts-power-cable-malaysias-sabah-yet-sabah-no-rush",
-    "SentDate": "2026-11-24 11:32:45"
-  },
-  {
-    "CanonicalKey": "https://scmp.com/news/world/europe/article/3375527/uks-former-prince-andrew-took-bribe-help-turkish-heiress-uk-court-told",
-    "SentDate": "2026-11-24 11:32:49"
-  },
-  {
-    "CanonicalKey": "https://scmp.com/news/hong-kong/society/article/3375545/hong-kongs-wang-fuk-court-fire-victims-receive-new-cash-grant-hk300000",
-    "SentDate": "2026-11-24 11:32:52"
-  },
-  {
-    "CanonicalKey": "https://scmp.com/news/people-culture/china-personalities/article/3375544/eternal-hometown-us-man-95-donates-medical-devices-small-chinese-town-over-2-decades",
-    "SentDate": "2026-11-24 11:32:56"
-  },
-  {
-    "CanonicalKey": "https://lemonde.fr/economie/article/2026/11/24/inflation-pourquoi-la-hausse-des-cours-de-l-energie-tarde-a-se-repercuter-sur-l-ensemble-des-prix-en-france_6814604_3234.html",
-    "SentDate": "2026-11-24 11:33:00"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/11/23/nvidia-stock-jensen-huang-ai-trade.html",
-    "SentDate": "2026-11-24 11:33:11"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
-    "SentDate": "2026-11-24 11:33:15"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/research/20261124092126-128-787854/harga-emas-antam-logam-mulia-hari-ini-naik-rp2000-buyback-rp-15000",
-    "SentDate": "2026-11-24 11:33:17"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/opini/20261124110038-14-787892/di-balik-manisnya-kupon-panda-bond",
-    "SentDate": "2026-11-24 11:33:20"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/news/20261123191115-4-787765/djkn-kemenkeu-optimalkan-1121-bmn-hemat-apbn-rp767-t",
-    "SentDate": "2026-11-24 11:33:22"
-  },
-  {
-    "CanonicalKey": "https://space.com/space-exploration/satellites/nonprofit-common-space-will-launch-1st-humanitarian-satellite-in-2027",
-    "SentDate": "2026-11-24 11:33:31"
-  },
-  {
-    "CanonicalKey": "https://space.com/entertainment/space-games/gta-hasnt-gone-to-space-yet-but-these-sci-fi-games-can-offer-you-a-life-of-crime-among-the-stars",
-    "SentDate": "2026-11-24 11:33:34"
-  },
-  {
-    "CanonicalKey": "https://dailygalaxy.com/2026/11/meteorite-crashes-sleeping-woman-bedroom",
-    "SentDate": "2026-11-24 11:33:37"
-  },
-  {
-    "CanonicalKey": "https://space.com/space-exploration/launches-spacecraft/spacex-will-retire-1st-starship-upper-stage-ever-caught-by-chopsticks-elon-musk-says",
-    "SentDate": "2026-11-24 11:33:39"
-  },
-  {
-    "CanonicalKey": "https://centauri-dreams.org/2026/11/12/seeing-planets-awash-in-starshine",
-    "SentDate": "2026-11-24 11:33:44"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/what-i-learned-from-kaggle-googles-free-agentic-ai-course",
-    "SentDate": "2026-11-24 11:33:51"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/open-source-vs-proprietary-llms-a-decision-framework-for-2026",
-    "SentDate": "2026-11-24 11:33:55"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/introducing-gemini-decision-1-a-model-that-picks-answers-instead-of-writing-them",
-    "SentDate": "2026-11-24 11:34:00"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/one-table-many-engines-running-bigquery-spark-and-trino-on-a-single-iceberg-copy",
-    "SentDate": "2026-11-24 11:34:02"
-  },
-  {
-    "CanonicalKey": "https://kdnuggets.com/jagged-intelligence-why-ai-is-brilliant-one-minute-and-clueless-the-next",
-    "SentDate": "2026-11-24 11:34:07"
-  },
-  {
-    "CanonicalKey": "https://coindesk.com/markets/2026/11/23/bitcoin-breaks-a-record-streak-of-lower-highs-here-s-what-it-means",
-    "SentDate": "2026-11-24 11:34:16"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/defi/derive-announces-six-real-world-asset-options-markets",
-    "SentDate": "2026-11-24 11:34:19"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/tradfi-and-fintech/vstock-metagood-issuer-sponsored-tokenization",
-    "SentDate": "2026-11-24 11:34:23"
-  },
-  {
-    "CanonicalKey": "https://coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
-    "SentDate": "2026-11-24 11:34:26"
-  },
-  {
-    "CanonicalKey": "https://thedefiant.io/news/defi/btcs-warns-of-liquidation-risk-on-54m-aave-debt",
-    "SentDate": "2026-11-24 11:34:30"
-  },
-  {
-    "CanonicalKey": "https://screenrant.com/mckenna-grace-hunger-games-sunrise-on-the-reaping-box-office-explained",
-    "SentDate": "2026-11-24 11:34:38"
-  },
-  {
-    "CanonicalKey": "https://screenrant.com/apple-tv-black-bird-true-crime-masterpiece-documentary",
-    "SentDate": "2026-11-24 11:34:42"
-  },
-  {
-    "CanonicalKey": "https://screenrant.com/tv-shows-said-unfilmable",
-    "SentDate": "2026-11-24 11:34:46"
-  },
-  {
-    "CanonicalKey": "https://screenrant.com/hunger-games-movies-president-snow-actors-ranked",
-    "SentDate": "2026-11-24 11:34:50"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/retracted-study-of-ivermectin-and-mebendazole-for-cancer-removed-by-publisher",
-    "SentDate": "2026-11-24 11:35:02"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/i-used-to-wonder-how-the-tuskegee-experiment-happened-no-more",
-    "SentDate": "2026-11-24 11:35:05"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/rfk-jr-is-definitely-coming-for-your-vaccines-part-12-the-new-nih-vaccine-injury-clinic-is-likely-a-sham",
-    "SentDate": "2026-11-24 11:35:09"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/what-is-the-greatest-threat-to-science-in-the-us",
-    "SentDate": "2026-11-24 11:35:12"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/dr-jay-bhattacharya-blew-off-literal-death-from-covid-why-should-anyone-care-about-his-new-vaccine-injury-clinic",
-    "SentDate": "2026-11-24 11:35:16"
-  },
-  {
-    "CanonicalKey": "https://infoq.com/news/2026/11/google-agent-compute-engine",
-    "SentDate": "2026-11-24 11:35:27"
-  },
-  {
-    "CanonicalKey": "https://engadget.com/2325655/nvidia-jensen-huang-will-testify-publlicly-before-senators-on-december-3",
-    "SentDate": "2026-11-24 11:35:30"
-  },
-  {
-    "CanonicalKey": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
-    "SentDate": "2026-11-24 11:35:34"
-  },
-  {
-    "CanonicalKey": "https://deepmind.google/blog/decoupled-diloco",
-    "SentDate": "2026-11-24 11:35:37"
-  },
-  {
-    "CanonicalKey": "https://engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau",
-    "SentDate": "2026-11-24 11:35:40"
-  },
-  {
     "CanonicalKey": "https://webscrypto.com/bitcoin-plunges-34-from-october-peak-as-global-risk-assets-enter-correction-territory",
     "SentDate": "2026-11-25 10:17:20"
   },
@@ -4670,5 +4514,153 @@
   {
     "CanonicalKey": "https://nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage",
     "SentDate": "2026-12-24 06:58:29"
+  },
+  {
+    "CanonicalKey": "https://tradersdna.com/prop-firm-meaning",
+    "SentDate": "2026-12-25 06:52:10"
+  },
+  {
+    "CanonicalKey": "https://financemagnates.com/forex/as-holidays-approach-multiple-broker-outages-put-trading-infrastructure-to-the-test",
+    "SentDate": "2026-12-25 06:52:16"
+  },
+  {
+    "CanonicalKey": "https://financemagnates.com/forex/brokers/short-selling-broker-tradezero-launches-235-trading-but-overnight-shorts-must-wait",
+    "SentDate": "2026-12-25 06:52:20"
+  },
+  {
+    "CanonicalKey": "https://financemagnates.com/cryptocurrency/regulation/us-gives-state-licensed-stablecoin-issuers-up-to-a-year-but-caps-new-tokens",
+    "SentDate": "2026-12-25 06:52:23"
+  },
+  {
+    "CanonicalKey": "https://financemagnates.com/thought-leadership/arcatrader-supports-five-perpetuals-prop-firm-launches-over-black-friday",
+    "SentDate": "2026-12-25 06:52:27"
+  },
+  {
+    "CanonicalKey": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+    "SentDate": "2026-12-25 06:52:35"
+  },
+  {
+    "CanonicalKey": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+    "SentDate": "2026-12-25 06:52:37"
+  },
+  {
+    "CanonicalKey": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model",
+    "SentDate": "2026-12-25 06:52:40"
+  },
+  {
+    "CanonicalKey": "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding",
+    "SentDate": "2026-12-25 06:52:45"
+  },
+  {
+    "CanonicalKey": "https://siliconangle.com/2026/12/22/ai-deployment-infor-thecube-insights-inforvelocity",
+    "SentDate": "2026-12-25 06:52:49"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html",
+    "SentDate": "2026-12-25 06:52:57"
+  },
+  {
+    "CanonicalKey": "https://theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+    "SentDate": "2026-12-25 06:52:59"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/ausland/asien/syrien-christen-sorgen-weihnachten-100.html",
+    "SentDate": "2026-12-25 06:53:01"
+  },
+  {
+    "CanonicalKey": "https://tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+    "SentDate": "2026-12-25 06:53:05"
+  },
+  {
+    "CanonicalKey": "https://theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+    "SentDate": "2026-12-25 06:53:07"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/box-office/avengers-doomsday-india-record-box-office-year-higher-1236984187",
+    "SentDate": "2026-12-25 06:53:14"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/news/avengers-doomsday-directors-bad-reviews-deaths-kids-movie-1236984067",
+    "SentDate": "2026-12-25 06:53:17"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119",
+    "SentDate": "2026-12-25 06:53:20"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/news/king-review-1236984165",
+    "SentDate": "2026-12-25 06:53:24"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+    "SentDate": "2026-12-25 06:53:27"
+  },
+  {
+    "CanonicalKey": "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks",
+    "SentDate": "2026-12-25 06:53:35"
+  },
+  {
+    "CanonicalKey": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration",
+    "SentDate": "2026-12-25 06:53:38"
+  },
+  {
+    "CanonicalKey": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+    "SentDate": "2026-12-25 06:53:41"
+  },
+  {
+    "CanonicalKey": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+    "SentDate": "2026-12-25 06:53:43"
+  },
+  {
+    "CanonicalKey": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
+    "SentDate": "2026-12-25 06:53:46"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/55606049603-e8822462fe-o",
+    "SentDate": "2026-12-25 06:53:57"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/1-pia26715-bae-sunshade-inspection-2",
+    "SentDate": "2026-12-25 06:54:01"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/mike-lippert-x-59-lbfd-flight-39-3",
+    "SentDate": "2026-12-25 06:54:04"
+  },
+  {
+    "CanonicalKey": "https://centauri-dreams.org/2026/12/23/habitable-rogue-planets",
+    "SentDate": "2026-12-25 06:54:07"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/iss075e0292191",
+    "SentDate": "2026-12-25 06:54:10"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2606011-some-genes-have-memories-and-were-learning-how-to-manipulate-them",
+    "SentDate": "2026-12-25 06:54:19"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2606104-we-finally-know-which-neurons-trigger-the-release-of-breast-milk",
+    "SentDate": "2026-12-25 06:54:23"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2602885-well-soon-find-out-if-banning-social-media-boosts-childrens-mental-health",
+    "SentDate": "2026-12-25 06:54:28"
+  },
+  {
+    "CanonicalKey": "https://newscientist.com/article/2604752-tade-thompson-chooses-his-favourite-science-fiction-novel",
+    "SentDate": "2026-12-25 06:54:35"
+  },
+  {
+    "CanonicalKey": "https://cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "SentDate": "2026-12-25 06:54:55"
+  },
+  {
+    "CanonicalKey": "https://cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+    "SentDate": "2026-12-25 06:55:19"
+  },
+  {
+    "CanonicalKey": "https://cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+    "SentDate": "2026-12-25 06:55:23"
   }
 ]
