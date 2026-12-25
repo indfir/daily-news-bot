@@ -1,153 +1,5 @@
 [
   {
-    "CanonicalKey": "https://webscrypto.com/bitcoin-plunges-34-from-october-peak-as-global-risk-assets-enter-correction-territory",
-    "SentDate": "2026-11-25 10:17:20"
-  },
-  {
-    "CanonicalKey": "https://coinjournal.net/news/why-do-most-crypto-press-releases-get-no-coverage-and-what-do-editors-pick-up",
-    "SentDate": "2026-11-25 10:17:23"
-  },
-  {
-    "CanonicalKey": "https://investing.com/news/cryptocurrency-news/bitrue-ai-finds-xrp-echoes-november-2022-before-its-rally-the-next-year-5045671",
-    "SentDate": "2026-11-25 10:17:26"
-  },
-  {
-    "CanonicalKey": "https://investing.com/news/cryptocurrency-news/luqee-reaches-milestone-of-100-bitcoin-cash-blocks-found-through-its-solo-mining-platform-5048870",
-    "SentDate": "2026-11-25 10:17:30"
-  },
-  {
-    "CanonicalKey": "https://webscrypto.com/ethereum-price-falls-below-4000-as-178m-liquidations-shake-market",
-    "SentDate": "2026-11-25 10:17:33"
-  },
-  {
-    "CanonicalKey": "https://foxbusiness.com/markets/what-jensen-huangs-return-means-nvidia-wall-street",
-    "SentDate": "2026-11-25 10:17:43"
-  },
-  {
-    "CanonicalKey": "https://foxbusiness.com/markets/nvidia-stock-faces-rare-downgrades-board-investigates-ceo-jensen-huangs-admitted-affair",
-    "SentDate": "2026-11-25 10:17:48"
-  },
-  {
-    "CanonicalKey": "https://foxbusiness.com/markets/anthropic-begins-trading-nasdaq-record-breaking-ipo",
-    "SentDate": "2026-11-25 10:17:54"
-  },
-  {
-    "CanonicalKey": "https://foxbusiness.com/markets/anthropic-targets-valuation-around-1t-blockbuster-ai-ipo-below-initial-expectation",
-    "SentDate": "2026-11-25 10:18:01"
-  },
-  {
-    "CanonicalKey": "https://foxbusiness.com/markets/nvidia-stock-slide-wipes-out-billions-value-jensen-huang-days",
-    "SentDate": "2026-11-25 10:18:05"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/rfk-jr-is-definitely-coming-for-your-vaccines-part-13-the-nih-vaccinology-and-immunology-center",
-    "SentDate": "2026-11-25 10:18:16"
-  },
-  {
-    "CanonicalKey": "https://sciencebasedmedicine.org/fda-adds-optic-neuropathy-warning-to-glp-1-ra-drug-labels",
-    "SentDate": "2026-11-25 10:18:26"
-  },
-  {
-    "CanonicalKey": "https://jpl.nasa.gov/news/hello-universe-nasas-next-gen-space-processor-undergoes-testing",
-    "SentDate": "2026-11-25 10:18:36"
-  },
-  {
-    "CanonicalKey": "https://jpl.nasa.gov/news/nasas-curiosity-rover-sees-martian-spiderwebs-up-close",
-    "SentDate": "2026-11-25 10:18:41"
-  },
-  {
-    "CanonicalKey": "https://jpl.nasa.gov/news/nasa-scientists-take-to-air-and-space-to-study-arctic-sea-ice",
-    "SentDate": "2026-11-25 10:18:45"
-  },
-  {
-    "CanonicalKey": "https://nasa.gov/blogs/missions/2026/10/07/nasa-releases-artemis-ii-lunar-science-data-images",
-    "SentDate": "2026-11-25 10:18:47"
-  },
-  {
-    "CanonicalKey": "https://jpl.nasa.gov/news/us-french-satellite-takes-stock-of-worlds-river-water",
-    "SentDate": "2026-11-25 10:18:51"
-  },
-  {
-    "CanonicalKey": "https://ekonomi.republika.co.id/berita/tp1cp9370/keterbukaan-informasi-jadi-kunci-bni-raih-penghargaan-ara-2025-di-bei",
-    "SentDate": "2026-11-25 10:19:08"
-  },
-  {
-    "CanonicalKey": "https://news.republika.co.id/berita/tp1fae451/serang-kanselir-jerman-alice-weidel-perang-iran-singkap-kehancuran-ekonomi-kita",
-    "SentDate": "2026-11-25 10:19:35"
-  },
-  {
-    "CanonicalKey": "https://republika.co.id/page/shorts/yt-tp1cx1559350275/warga-gagalkan-aksi-perampokan-toko-emas-satu-pelaku-anggota-polisi",
-    "SentDate": "2026-11-25 10:20:02"
-  },
-  {
-    "CanonicalKey": "https://republika.co.id/page/shorts/yt-tp1fp11435380133/jersey-palestina-dilarang-di-konser-ed-sheeran",
-    "SentDate": "2026-11-25 10:20:28"
-  },
-  {
-    "CanonicalKey": "https://ekonomi.republika.co.id/berita/tp1ekx370/usai-outage-24-jam-microsoft-aktifkan-code-red-untuk-perbaiki-respons-gangguan",
-    "SentDate": "2026-11-25 10:20:32"
-  },
-  {
-    "CanonicalKey": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-    "SentDate": "2026-11-25 10:20:40"
-  },
-  {
-    "CanonicalKey": "https://siliconangle.com/2026/11/19/superhuman-unveils-personal-ai-assistant-and-expands-go-across-entire-suite",
-    "SentDate": "2026-11-25 10:20:44"
-  },
-  {
-    "CanonicalKey": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-    "SentDate": "2026-11-25 10:20:48"
-  },
-  {
-    "CanonicalKey": "https://siliconangle.com/2026/11/19/resolve-ais-sre-1-model-finds-root-causes-of-production-alerts-as-ai-agents-go-on-call",
-    "SentDate": "2026-11-25 10:20:51"
-  },
-  {
-    "CanonicalKey": "https://siliconangle.com/2026/11/21/inference-two-thirds-ai-workloads-chip-deployment-positron-sc26",
-    "SentDate": "2026-11-25 10:20:54"
-  },
-  {
-    "CanonicalKey": "https://hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-on-the-reaping-thanksgiving-box-office-1236762317",
-    "SentDate": "2026-11-25 10:21:01"
-  },
-  {
-    "CanonicalKey": "https://slashfilm.com/2324904/hexed-disney-movie-review",
-    "SentDate": "2026-11-25 10:21:04"
-  },
-  {
-    "CanonicalKey": "https://hollywoodreporter.com/movies/movie-features/the-spiral-director-paolo-strippoli-oscars-1236762355",
-    "SentDate": "2026-11-25 10:21:08"
-  },
-  {
-    "CanonicalKey": "https://hollywoodreporter.com/movies/movie-news/meet-the-parents-movie-review-2000-stiller-deniro-1236762170",
-    "SentDate": "2026-11-25 10:21:11"
-  },
-  {
-    "CanonicalKey": "https://slashfilm.com/2324507/x-men-character-marvel-hero-doctor-doom-respects-most-storm",
-    "SentDate": "2026-11-25 10:21:13"
-  },
-  {
-    "CanonicalKey": "https://readwrite.com/penns-interactive-revenue-rise-rests-on-partner-taxes-as-gaming-revenue-slips-2-1",
-    "SentDate": "2026-11-25 10:21:22"
-  },
-  {
-    "CanonicalKey": "https://jobs.ashbyhq.com/weave-os",
-    "SentDate": "2026-11-25 10:21:26"
-  },
-  {
-    "CanonicalKey": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
-    "SentDate": "2026-11-25 10:21:29"
-  },
-  {
-    "CanonicalKey": "https://readwrite.com/michigan-online-casino-revenue-rises-16-7-in-october-as-us-igaming-growth-slows",
-    "SentDate": "2026-11-25 10:21:33"
-  },
-  {
-    "CanonicalKey": "https://engadget.com/2326845/gta-6-cloud-streaming-comes-to-ps5-and-playstation-portal",
-    "SentDate": "2026-11-25 10:21:36"
-  },
-  {
     "CanonicalKey": "https://infoq.com/news/2026/11/qcon-ai-agent-security",
     "SentDate": "2026-11-26 09:35:10"
   },
@@ -4662,5 +4514,157 @@
   {
     "CanonicalKey": "https://cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
     "SentDate": "2026-12-25 06:55:23"
+  },
+  {
+    "CanonicalKey": "https://nasional.sindonews.com/read/1787341/15/kemenag-salurkan-bop-dan-insentif-guru-ngaji-tahun-2026-sebesar-rp3485-miliar-1798215162",
+    "SentDate": "2026-12-26 06:39:48"
+  },
+  {
+    "CanonicalKey": "https://ekbis.sindonews.com/read/1787325/34/hubungan-china-jepang-panas-imbas-ekspor-ilegal-mineral-kritis-dua-perusahaan-didenda-rp12-t-1798204323",
+    "SentDate": "2026-12-26 06:39:57"
+  },
+  {
+    "CanonicalKey": "https://nakedcapitalism.com/2026/12/the-economics-of-giving.html",
+    "SentDate": "2026-12-26 06:40:08"
+  },
+  {
+    "CanonicalKey": "https://engadget.com/2356544/x-free-users-long-form-articles",
+    "SentDate": "2026-12-26 06:40:19"
+  },
+  {
+    "CanonicalKey": "https://engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem",
+    "SentDate": "2026-12-26 06:40:21"
+  },
+  {
+    "CanonicalKey": "https://mashable.com/tech/dec-22-twelve-south-airfly-deals",
+    "SentDate": "2026-12-26 06:40:23"
+  },
+  {
+    "CanonicalKey": "https://engadget.com/2355840/techs-biggest-losers-of-2026",
+    "SentDate": "2026-12-26 06:40:26"
+  },
+  {
+    "CanonicalKey": "https://engadget.com/2349952/downsides-of-using-solar-thermal-energy",
+    "SentDate": "2026-12-26 06:40:28"
+  },
+  {
+    "CanonicalKey": "https://blog.ethereum.org/en/2019/02/22/ethereum-constantinople-st-petersburg-upgrade-announcement",
+    "SentDate": "2026-12-26 06:40:39"
+  },
+  {
+    "CanonicalKey": "https://blog.ethereum.org/en/2018/02/14/geth-1-8-iceberg",
+    "SentDate": "2026-12-26 06:40:42"
+  },
+  {
+    "CanonicalKey": "https://blog.ethereum.org/en/2014/07/23/ether-purchase-troubleshooting",
+    "SentDate": "2026-12-26 06:40:44"
+  },
+  {
+    "CanonicalKey": "https://blog.ethereum.org/en/2016/12/19/security-alert-12192016-ethereum-org-forums-database-compromised",
+    "SentDate": "2026-12-26 06:40:47"
+  },
+  {
+    "CanonicalKey": "https://investinglive.com/stocks/santa-claus-rally-gets-off-to-a-running-start-but-key-technical-hurdles-remain",
+    "SentDate": "2026-12-26 06:40:50"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/galaxies-in-a-cosmic-house-of-mirrors",
+    "SentDate": "2026-12-26 06:40:59"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/afs-8-101-1328",
+    "SentDate": "2026-12-26 06:41:02"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/full-res-for-display-6",
+    "SentDate": "2026-12-26 06:41:05"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/iss075e0144232",
+    "SentDate": "2026-12-26 06:41:09"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/image-detail/nasas-inspiration-tour-at-lincoln-financial-field",
+    "SentDate": "2026-12-26 06:41:14"
+  },
+  {
+    "CanonicalKey": "https://siliconangle.com/2026/12/22/sambanova-sustainable-inference-aifactoriesdatacenters",
+    "SentDate": "2026-12-26 06:41:22"
+  },
+  {
+    "CanonicalKey": "https://biinsight.com/quick-tips-export-power-bi-desktop-and-power-bi-service-model-data-as-a-whole-with-dax-studio",
+    "SentDate": "2026-12-26 06:41:26"
+  },
+  {
+    "CanonicalKey": "https://biinsight.com/microsoft-fabric-terminologies-and-personas-explained",
+    "SentDate": "2026-12-26 06:41:32"
+  },
+  {
+    "CanonicalKey": "https://futurism.com/artificial-intelligence/ai-steal-video-game-anti-ai",
+    "SentDate": "2026-12-26 06:41:35"
+  },
+  {
+    "CanonicalKey": "https://biinsight.com/quick-tips-how-to-copy-visual-formatting-to-multiple-other-visuals-in-one-go-using-format-painter-tool-in-power-bi",
+    "SentDate": "2026-12-26 06:41:38"
+  },
+  {
+    "CanonicalKey": "https://bleedingcool.com/movies/joe-russo-responds-to-avengers-doomsday-reactions-insults-everyone",
+    "SentDate": "2026-12-26 06:41:48"
+  },
+  {
+    "CanonicalKey": "https://bleedingcool.com/tv/sdcc-addresses-hall-h-policy-after-marvel-studios-wristband-issues",
+    "SentDate": "2026-12-26 06:41:51"
+  },
+  {
+    "CanonicalKey": "https://bleedingcool.com/movies/as-good-as-dead-2-white-on-bringing-authenticity-to-action-comedy",
+    "SentDate": "2026-12-26 06:41:55"
+  },
+  {
+    "CanonicalKey": "https://tmz.com/2026/12/25/ted-grossman-dead",
+    "SentDate": "2026-12-26 06:41:58"
+  },
+  {
+    "CanonicalKey": "https://bleedingcool.com/tv/millennium-aliens-near-dark-actor-lance-henriksen-dies-at-age-86",
+    "SentDate": "2026-12-26 06:42:01"
+  },
+  {
+    "CanonicalKey": "https://bbc.co.uk/news/articles/c9x22ny8pjpno",
+    "SentDate": "2026-12-26 06:42:09"
+  },
+  {
+    "CanonicalKey": "https://theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "SentDate": "2026-12-26 06:42:11"
+  },
+  {
+    "CanonicalKey": "https://theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+    "SentDate": "2026-12-26 06:42:26"
+  },
+  {
+    "CanonicalKey": "https://bbc.co.uk/sport/cricket/articles/cq622m64gd85o",
+    "SentDate": "2026-12-26 06:42:28"
+  },
+  {
+    "CanonicalKey": "https://bbc.co.uk/weather/articles/cq74482xkpgzo",
+    "SentDate": "2026-12-26 06:42:30"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/12/261221061308.htm",
+    "SentDate": "2026-12-26 06:42:38"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/12/261215075921.htm",
+    "SentDate": "2026-12-26 06:42:40"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/12/261215010444.htm",
+    "SentDate": "2026-12-26 06:42:43"
+  },
+  {
+    "CanonicalKey": "https://sciencedaily.com/releases/2026/12/261222065115.htm",
+    "SentDate": "2026-12-26 06:42:46"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
+    "SentDate": "2026-12-26 06:42:50"
   }
 ]
