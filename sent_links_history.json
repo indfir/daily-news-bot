@@ -1,165 +1,5 @@
 [
   {
-    "CanonicalKey": "https://infoq.com/news/2026/11/qcon-ai-agent-security",
-    "SentDate": "2026-11-26 09:35:10"
-  },
-  {
-    "CanonicalKey": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
-    "SentDate": "2026-11-26 09:35:13"
-  },
-  {
-    "CanonicalKey": "https://worksinprogress.news/p/the-trouble-with-serendipity",
-    "SentDate": "2026-11-26 09:35:16"
-  },
-  {
-    "CanonicalKey": "https://kalzumeus.com/2026/11/25/multiagent-coding-is-the-future",
-    "SentDate": "2026-11-26 09:35:19"
-  },
-  {
-    "CanonicalKey": "https://bjin.github.io/go-codegolf-benchmark",
-    "SentDate": "2026-11-26 09:35:23"
-  },
-  {
-    "CanonicalKey": "https://variety.com/2026/film/features/focker-in-law-director-ariana-grande-casting-next-sequel-1236953332",
-    "SentDate": "2026-11-26 09:35:30"
-  },
-  {
-    "CanonicalKey": "https://bleedingcool.com/movies/april-x-composer-on-adapting-to-director-flexibility-cyberpunk-more",
-    "SentDate": "2026-11-26 09:35:32"
-  },
-  {
-    "CanonicalKey": "https://bleedingcool.com/comics/official-jim-lee-anne-depies-report-to-josh-silverman-at-dc-comics",
-    "SentDate": "2026-11-26 09:35:36"
-  },
-  {
-    "CanonicalKey": "https://bleedingcool.com/tv/dc-studios-fincher-on-gunn-dcs-innate-dna-being-dysfunctional",
-    "SentDate": "2026-11-26 09:35:39"
-  },
-  {
-    "CanonicalKey": "https://variety.com/2026/film/reviews/situations-review-1236958625",
-    "SentDate": "2026-11-26 09:35:42"
-  },
-  {
-    "CanonicalKey": "https://lemonde.fr/politique/article/2026/11/25/comment-le-candidat-david-lisnard-seduit-les-decus-d-une-partie-de-la-droite-avec-retailleau-et-philippe-on-continue-sans-rien-changer_6815170_823448.html",
-    "SentDate": "2026-11-26 09:35:52"
-  },
-  {
-    "CanonicalKey": "https://lemonde.fr/planete/article/2026/11/25/en-france-une-secheresse-persistante-malgre-les-pluies-d-automne-et-des-zones-inondees_6815147_3244.html",
-    "SentDate": "2026-11-26 09:35:56"
-  },
-  {
-    "CanonicalKey": "https://lemonde.fr/planete/article/2026/11/26/des-grandes-marees-historiques-inondent-le-littoral-californien-san-francisco-evite-les-devastations-redoutees_6815334_3244.html",
-    "SentDate": "2026-11-26 09:35:59"
-  },
-  {
-    "CanonicalKey": "https://lemonde.fr/international/article/2026/11/25/au-yemen-des-positions-des-houthistes-a-nouveau-bombardees-des-ports-saoudiens-pris-pour-cible-en-represailles_6815174_3210.html",
-    "SentDate": "2026-11-26 09:36:02"
-  },
-  {
-    "CanonicalKey": "https://lemonde.fr/disparitions/article/2026/11/26/theodore-zeldin-le-plus-francophile-des-historiens-britanniques-est-mort_6815330_3382.html",
-    "SentDate": "2026-11-26 09:36:05"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261119194538.htm",
-    "SentDate": "2026-11-26 09:36:14"
-  },
-  {
-    "CanonicalKey": "https://newscientist.com/article/2600097-reality-check-4",
-    "SentDate": "2026-11-26 09:36:17"
-  },
-  {
-    "CanonicalKey": "https://arstechnica.com/space/2026/11/europes-hera-mission-returns-to-the-chaotic-scene-of-a-cosmic-smashup",
-    "SentDate": "2026-11-26 09:36:21"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261120075602.htm",
-    "SentDate": "2026-11-26 09:36:24"
-  },
-  {
-    "CanonicalKey": "https://sciencedaily.com/releases/2026/11/261120075549.htm",
-    "SentDate": "2026-11-26 09:36:27"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-nasa-hubble-views-ocean-stars.html",
-    "SentDate": "2026-11-26 09:36:37"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-webb-farthest-red-dot-universe.html",
-    "SentDate": "2026-11-26 09:36:41"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-hera-didymos-asteroid-eclipse.html",
-    "SentDate": "2026-11-26 09:36:44"
-  },
-  {
-    "CanonicalKey": "https://nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard",
-    "SentDate": "2026-11-26 09:36:48"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-nasa-europa-clipper-earth-jupiter.html",
-    "SentDate": "2026-11-26 09:36:51"
-  },
-  {
-    "CanonicalKey": "https://404media.co/google-wants-to-make-a-24-7-ai-tv-channel-youll-be-the-main-character",
-    "SentDate": "2026-11-26 09:36:58"
-  },
-  {
-    "CanonicalKey": "https://sqlbi.com/tv/the-hidden-complexity-of-a-daily-average-in-dax",
-    "SentDate": "2026-11-26 09:37:04"
-  },
-  {
-    "CanonicalKey": "https://sqlbi.com/blog/marco/2026/11/14/opening-your-microsoft-whiteboard-boards-in-sqlbi-whiteboard",
-    "SentDate": "2026-11-26 09:37:07"
-  },
-  {
-    "CanonicalKey": "https://aiacceleratorinstitute.com/chatgpt-in-2027-is-it-the-new-blackberry",
-    "SentDate": "2026-11-26 09:37:11"
-  },
-  {
-    "CanonicalKey": "https://404media.co/googles-customized-ai-tv-channel-starring-you",
-    "SentDate": "2026-11-26 09:37:14"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/news/20261126075930-4-788565/terkubur-banjir-di-tambang-emas-ilegal-bogor-16-orang-meninggal-dunia",
-    "SentDate": "2026-11-26 09:37:23"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/news/20261126002530-4-788533/pabrik-bertebaran-segini-upah-minimum-2027-di-koridor-industri-jabar",
-    "SentDate": "2026-11-26 09:37:25"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/news/20261125182005-4-788489/ahmad-lutfi-ketok-umk-umsp-2027-gaji-buruh-pabrik-kretek-jateng-segini",
-    "SentDate": "2026-11-26 09:37:28"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
-    "SentDate": "2026-11-26 09:37:32"
-  },
-  {
-    "CanonicalKey": "https://cnbcindonesia.com/news/20261125102923-7-788204/detik-detik-penyanderaan-di-supermarket-usai-perampokan-berakhir-gagal",
-    "SentDate": "2026-11-26 09:37:34"
-  },
-  {
-    "CanonicalKey": "https://financemagnates.com/institutional-forex/exchanges/london-stock-exchange-owner-and-tradeweb-automate-settlement-of-uncleared-repo-trades",
-    "SentDate": "2026-11-26 09:37:54"
-  },
-  {
-    "CanonicalKey": "https://financemagnates.com/cryptocurrency/regulation/sec-investor-panel-to-examine-broker-free-trading-of-tokenised-us-stocks",
-    "SentDate": "2026-11-26 09:37:57"
-  },
-  {
-    "CanonicalKey": "https://financemagnates.com/cryptocurrency/regulation/fca-proposes-one-fee-for-firms-applying-for-payments-and-crypto-approval",
-    "SentDate": "2026-11-26 09:38:02"
-  },
-  {
-    "CanonicalKey": "https://financemagnates.com/institutional-forex/regulation/us-futures-watchdog-posts-record-225-million-surplus-as-it-halves-trading-fee",
-    "SentDate": "2026-11-26 09:38:06"
-  },
-  {
-    "CanonicalKey": "https://financemagnates.com/forex/brokers/bossafxs-owner-builds-a-new-brand-for-people-who-never-open-a-trading-app",
-    "SentDate": "2026-11-26 09:38:10"
-  },
-  {
     "CanonicalKey": "https://esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
     "SentDate": "2026-11-27 09:35:21"
   },
@@ -4666,5 +4506,153 @@
   {
     "CanonicalKey": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic",
     "SentDate": "2026-12-26 06:42:50"
+  },
+  {
+    "CanonicalKey": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill",
+    "SentDate": "2026-12-27 06:18:39"
+  },
+  {
+    "CanonicalKey": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff",
+    "SentDate": "2026-12-27 06:18:41"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/first-trailer-for-curry-barkers-anything-but-ghosts-horror-comedy",
+    "SentDate": "2026-12-27 06:18:49"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/hard-sci-fi-full-trailer-for-season-2-of-3-body-problem-alien-series",
+    "SentDate": "2026-12-27 06:18:52"
+  },
+  {
+    "CanonicalKey": "https://decider.com/2026/12/25/best-movie-sex-scenes-2026",
+    "SentDate": "2026-12-27 06:18:54"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/michelle-yeoh-in-new-teaser-for-the-wandering-earth-3-chinese-sci-fi",
+    "SentDate": "2026-12-27 06:18:57"
+  },
+  {
+    "CanonicalKey": "https://firstshowing.net/2026/final-trailer-for-hurricanna-film-starring-sylvia-hoeks-holly-hunter",
+    "SentDate": "2026-12-27 06:19:00"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special",
+    "SentDate": "2026-12-27 06:19:08"
+  },
+  {
+    "CanonicalKey": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn",
+    "SentDate": "2026-12-27 06:19:11"
+  },
+  {
+    "CanonicalKey": "https://sqlbi.com/blog/marco/2026/12/03/sqlbi-in-person-courses-2027-pre-order-now-and-save-20",
+    "SentDate": "2026-12-27 06:19:15"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+    "SentDate": "2026-12-27 06:19:18"
+  },
+  {
+    "CanonicalKey": "https://sqlbi.com/tools/sqlbi-whiteboard",
+    "SentDate": "2026-12-27 06:19:21"
+  },
+  {
+    "CanonicalKey": "https://cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
+    "SentDate": "2026-12-27 06:19:30"
+  },
+  {
+    "CanonicalKey": "https://cnn.com/2023/04/03/world/artemis-2-astronaut-crew-scn/index.html",
+    "SentDate": "2026-12-27 06:19:32"
+  },
+  {
+    "CanonicalKey": "https://skor.id/posts/799769/nano-nano-gennaro-gattuso-dari-tragedi-italia-kini-jadi-pemuncak-serie-a",
+    "SentDate": "2026-12-27 06:19:37"
+  },
+  {
+    "CanonicalKey": "https://cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
+    "SentDate": "2026-12-27 06:19:39"
+  },
+  {
+    "CanonicalKey": "https://cnn.com/2023/04/03/entertainment/emma-willis-mabel-birthday-photos-intl-scli/index.html",
+    "SentDate": "2026-12-27 06:19:42"
+  },
+  {
+    "CanonicalKey": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
+    "SentDate": "2026-12-27 06:20:01"
+  },
+  {
+    "CanonicalKey": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
+    "SentDate": "2026-12-27 06:20:04"
+  },
+  {
+    "CanonicalKey": "https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734",
+    "SentDate": "2026-12-27 06:20:07"
+  },
+  {
+    "CanonicalKey": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
+    "SentDate": "2026-12-27 06:20:10"
+  },
+  {
+    "CanonicalKey": "https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430",
+    "SentDate": "2026-12-27 06:20:14"
+  },
+  {
+    "CanonicalKey": "https://smartliquidity.info/2026/12/11/fourtis-simplifying-multichain-crypto",
+    "SentDate": "2026-12-27 06:20:22"
+  },
+  {
+    "CanonicalKey": "https://smartliquidity.info/2026/08/21/can-ai-predict-defi-exploits",
+    "SentDate": "2026-12-27 06:20:28"
+  },
+  {
+    "CanonicalKey": "https://smartliquidity.info/2026/09/22/sproutly-where-blockchain-meets-verified-reforestation-and-real-world-impact",
+    "SentDate": "2026-12-27 06:20:31"
+  },
+  {
+    "CanonicalKey": "https://leaprate.com/regulation/uk-sanctioned-persia-international-bank-asks-court-for-administration",
+    "SentDate": "2026-12-27 06:20:40"
+  },
+  {
+    "CanonicalKey": "https://leaprate.com/regulation/us-occ-grants-stripes-bridge-trust-bank-charter-with-45m-capital-floor",
+    "SentDate": "2026-12-27 06:20:45"
+  },
+  {
+    "CanonicalKey": "https://sciencebasedmedicine.org/rfk-jr-is-definitely-coming-for-your-vaccines-part-14-the-vaccine-injury-compensation-program",
+    "SentDate": "2026-12-27 06:20:54"
+  },
+  {
+    "CanonicalKey": "https://sciencenews.org/article/galileo-musical-science-broadway-review",
+    "SentDate": "2026-12-27 06:21:01"
+  },
+  {
+    "CanonicalKey": "https://sciencebasedmedicine.org/fda-adds-optic-neuropathy-warning-to-glp-1-ra-drug-labels",
+    "SentDate": "2026-12-27 06:21:06"
+  },
+  {
+    "CanonicalKey": "https://sciencenews.org/article/new-species-discovered-2026-best-2026",
+    "SentDate": "2026-12-27 06:21:11"
+  },
+  {
+    "CanonicalKey": "https://sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
+    "SentDate": "2026-12-27 06:21:16"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/blogs/missions/2026/06/04/final-artemis-iii-sls-booster-segments-en-route-to-nasa-kennedy",
+    "SentDate": "2026-12-27 06:21:23"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/blogs/missions/2026/07/16/nasa-taps-spacexs-starlink-to-deliver-artemis-iii-imagery-from-orion",
+    "SentDate": "2026-12-27 06:21:26"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/blogs/missions/2026/10/07/nasa-releases-artemis-ii-lunar-science-data-images",
+    "SentDate": "2026-12-27 06:21:29"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/blogs/missions/2026/08/27/nasa-starts-artemis-iii-engine-install-boosters-crew-training-advance",
+    "SentDate": "2026-12-27 06:21:31"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/blogs/missions/2026/08/05/nasa-joins-artemis-iii-orion-modules-rocket-hardware-update",
+    "SentDate": "2026-12-27 06:21:34"
   }
 ]
