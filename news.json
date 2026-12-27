@@ -1,298 +1,322 @@
 [
   {
+    "Topic": "Technology",
+    "Title": "5 clever Raspberry Pi ideas for a better bedroom setup",
+    "Link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
+    "ImageUrl": "https://www.engadget.com/img/gallery/5-clever-raspberry-pi-ideas-for-a-better-bedroom-setup/l-intro-1797355434.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:25:44"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+    "Link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+    "ImageUrl": "https://cdn.infoq.com/statics_s2_20261215035843/styles/static/images/logo/logo-big.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:25:47"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "Link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
+    "ImageUrl": null,
+    "ImageSource": "none",
+    "Date": "2026-12-28 06:25:51"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "Link": "https://www.nippon.com/en/articles/-/58275",
+    "ImageUrl": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:25:56"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Every new iPhone expected in 2027",
+    "Link": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
+    "ImageUrl": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:25:59"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
+    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms",
+    "ImageUrl": "https://img.etimg.com/thumb/msid-137001931,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:07"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
+    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+    "ImageUrl": "https://img.etimg.com/thumb/msid-137074829,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:10"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+    "ImageUrl": "https://img.etimg.com/photo/42031747.cms",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:13"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
+    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
+    "ImageUrl": "https://img.etimg.com/thumb/msid-137013751,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:16"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
+    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
+    "ImageUrl": "https://img.etimg.com/thumb/msid-137057933,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:19"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+    "Link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-featured-image-1121x630.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:27"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Scientists are seriously asking if bees and ChatGPT are conscious",
+    "Link": "https://www.sciencedaily.com/releases/2026/06/260604044258.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/extreme-close-up-of-eye.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:30"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "Link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:33"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+    "Link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22304-featured-image-1121x630.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:36"
+  },
+  {
+    "Topic": "Data / AI",
+    "Title": "Brain-inspired chip runs near absolute zero and could transform quantum computing",
+    "Link": "https://www.sciencedaily.com/releases/2026/06/260612032024.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/digital-brain-circuit-computer-chip.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:39"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/statin-capsule-close.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:49"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Scientists discover a better way to make materials glow in the dark",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:26:51"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Molecular shape helps sensor tell similar gas molecules apart",
+    "Link": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
+    "ImageUrl": null,
+    "ImageSource": "none",
+    "Date": "2026-12-28 06:26:57"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
+    "Link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg/960px-Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-28 06:27:00"
+  },
+  {
+    "Topic": "Science",
+    "Title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+    "Link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+    "ImageUrl": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:03"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Finnland meldet Luftraumverletzung durch Russland",
+    "Link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+    "ImageUrl": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1280",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:12"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Hong Kong flu season yet to peak and could last until Chinese New Year, expert warns",
+    "Link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379442/hong-kong-flu-season-yet-peak-and-could-last-until-chinese-new-year-expert-warns",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/c3e8a6b2-182a-4ff6-9659-0e402bdd23d1_76c89911.jpg?itok=Ty_sYu5j&amp;v=1798355122",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:15"
+  },
+  {
+    "Topic": "General News",
+    "Title": "India’s airlines keep failing, even as millions take to the skies",
+    "Link": "https://www.scmp.com/week-asia/economics/article/3379342/indias-airlines-keep-failing-even-millions-take-skies",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/25/1542e51d-750f-43e0-b413-c06c024f1c3f_9565aa9e.jpg?itok=cyckoA5a&amp;v=1798188688",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:18"
+  },
+  {
+    "Topic": "General News",
+    "Title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+    "Link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
+    "ImageUrl": "https://images.tagesschau.de/image/16630ac9-32a5-4b92-801e-8db23c4ff97d/AAABorHIAVY/AAABnSSvrFg/16x9-big/ebola-kongo-210.jpg?width=1280",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:21"
+  },
+  {
+    "Topic": "General News",
+    "Title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+    "Link": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/28/e288dde0-87f4-4472-8a3f-d919d43c49b1_06189563.jpg?itok=Yx4VlZYH&amp;v=1798393054",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:24"
+  },
+  {
     "Topic": "Economy",
-    "Title": "China pledges retaliatory measures if U.S. enacts chip export bill",
-    "Link": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-    "ImageUrl": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2204624068/image_2204624068.jpg?io=getty-c-og",
+    "Title": "How to Profit When the Oil Market Splits",
+    "Link": "https://economicprism.com/how-to-profit-when-the-oil-market-splits",
+    "ImageUrl": "https://economicprism.com/wp-content/uploads/2012/01/Oil.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:18:39"
+    "Date": "2026-12-28 06:27:35"
   },
   {
     "Topic": "Economy",
-    "Title": "Gold to bounce back in 2027 after record selloff: FT survey",
-    "Link": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-    "ImageUrl": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/691696582/image_691696582.jpg?io=getty-c-og",
+    "Title": "How Demographics are Driving America’s Long-Term Fiscal Illness",
+    "Link": "https://economicprism.com/how-demographics-are-driving-americas-long-term-fiscal-illness",
+    "ImageUrl": "https://economicprism.com/wp-content/uploads/2013/10/Frankenstein.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:18:41"
+    "Date": "2026-12-28 06:27:39"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "How to Protect Your Money Amid Rising Inflation",
+    "Link": "https://economicprism.com/how-to-protect-your-money-amid-rising-inflation",
+    "ImageUrl": "https://economicprism.com/wp-content/uploads/2025/04/DollarFire.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:52"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "From Pharaohs to the Fed",
+    "Link": "https://economicprism.com/from-pharaohs-to-the-fed",
+    "ImageUrl": "https://economicprism.com/wp-content/uploads/2026/06/EgyptianPharaoh.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:27:57"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "One World, Under Debt",
+    "Link": "https://economicprism.com/one-world-under-debt",
+    "ImageUrl": "https://economicprism.com/wp-content/uploads/2026/10/PaperAssignats200x200.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-28 06:28:05"
   },
   {
     "Topic": "Movies",
-    "Title": "First Trailer for Curry Barker's 'Anything But Ghosts' Horror Comedy",
-    "Link": "https://www.firstshowing.net/2026/first-trailer-for-curry-barkers-anything-but-ghosts-horror-comedy/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/anythingbutghostsmainrlsbigtw1.jpg",
+    "Title": "18 Rotten Christmas Movies We Love",
+    "Link": "https://editorial.rottentomatoes.com/article/rotten-christmas-movies-we-love/",
+    "ImageUrl": "https://editorial.rottentomatoes.com/wp-content/uploads/2018/12/RT_Rotten_Chistmas_Mocies_We_Love_600x314.jpg?w=600",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:18:49"
+    "Date": "2026-12-28 06:28:12"
   },
   {
     "Topic": "Movies",
-    "Title": "Hard Sci-Fi Full Trailer for Season 2 of '3 Body Problem' Alien Series",
-    "Link": "https://www.firstshowing.net/2026/hard-sci-fi-full-trailer-for-season-2-of-3-body-problem-alien-series/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/3bodyproblemssn2mainfullimgtw.jpg",
+    "Title": "Best New Action Movies of 2026",
+    "Link": "https://editorial.rottentomatoes.com/guide/best-new-action-movies-2026/",
+    "ImageUrl": "https://editorial.rottentomatoes.com/wp-content/uploads/2026/12/MCDDUPA_WB119-600x314-1.png?w=600",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:18:52"
+    "Date": "2026-12-28 06:28:15"
   },
   {
     "Topic": "Movies",
-    "Title": "Best movie sex scenes of 2026, from Olivia Wilde in ‘I Want Your Sex’ to Olivia Coleman in ‘Wicker’",
-    "Link": "https://decider.com/2026/12/25/best-movie-sex-scenes-2026/",
-    "ImageUrl": "https://decider.com/wp-content/uploads/2026/12/best-movie-sex-scenes-2026.jpg?quality=75&#038;strip=all&#038;w=1200",
+    "Title": "15 Box Office Flops That Became Streaming Hits",
+    "Link": "https://www.slashfilm.com/2352491/box-office-flops-streaming-hits/",
+    "ImageUrl": "https://www.slashfilm.com/img/gallery/15-box-office-flops-that-became-streaming-hits/l-intro-1797013131.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:18:54"
+    "Date": "2026-12-28 06:28:18"
   },
   {
     "Topic": "Movies",
-    "Title": "Michelle Yeoh in New Teaser for 'The Wandering Earth 3' Sci-Fi Sequel",
-    "Link": "https://www.firstshowing.net/2026/michelle-yeoh-in-new-teaser-for-the-wandering-earth-3-chinese-sci-fi/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/wanderingearth3yeohtsrposttw1.jpg",
+    "Title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
+    "Link": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
+    "ImageUrl": "https://editorial.rottentomatoes.com/wp-content/uploads/2026/12/Avengers_Doomsday_BO1-Rep.jpg?w=600",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:18:57"
+    "Date": "2026-12-28 06:28:20"
   },
   {
     "Topic": "Movies",
-    "Title": "Final Trailer for 'Hurricanna' Film Starring Sylvia Hoeks & Holly Hunter",
-    "Link": "https://www.firstshowing.net/2026/final-trailer-for-hurricanna-film-starring-sylvia-hoeks-holly-hunter/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/hurricannapostermainimgbigtw2.jpg",
+    "Title": "Surprise Teaser for 'Seasons' Horror Starring Lily James & Jack Reynor",
+    "Link": "https://www.firstshowing.net/2026/surprise-teaser-for-seasons-horror-starring-lily-james-jack-reynor/",
+    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/seasonshorrortsr27mainimgtw3.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:00"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "When AI can outthink us, what still makes humans special?",
-    "Link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Candid_Meghan-Sullivan-1152x648.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:08"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Monitoring a Production Model for Data Drift with Evidently and scikit-learn: What the Report Can and Can’t Tell You",
-    "Link": "https://machinelearningmastery.com/monitoring-a-production-ml-model-for-data-drift-with-evidently-and-scikit-learn/",
-    "ImageUrl": "https://machinelearningmastery.com/wp-content/uploads/2026/12/mlm-monitoring-a-production-model-for-data-drift-with-evidently-and-scikit-learn-what-the-report-can-and-cant-tell-you-illustration-1200x600-feature.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:11"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "SQLBI in-person courses 2027: pre-order now and save 20%",
-    "Link": "https://www.sqlbi.com/blog/marco/2026/12/03/sqlbi-in-person-courses-2027-pre-order-now-and-save-20/",
-    "ImageUrl": "https://www.sqlbi.com/wp-content/uploads/courses-2027-lineup-logo1.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:15"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Anthropic wants to solve biology. It needs scientists’ help.",
-    "Link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-2560x1440.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:18"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "SQLBI Whiteboard",
-    "Link": "https://www.sqlbi.com/tools/sqlbi-whiteboard/",
-    "ImageUrl": "https://www.sqlbi.com/wp-content/uploads/SQLBI.Whiteboard.svg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:21"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Erdogan's political fate may be determined by Turkey's Kurds ",
-    "Link": "https://www.cnn.com/2023/04/03/middleeast/kurdish-kingmaker-turkish-elections-mime-intl/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230403105239-mime-turkey-kurds-elections.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:30"
-  },
-  {
-    "Topic": "General News",
-    "Title": "The four astronauts NASA picked for the first crewed moon mission in 50 years",
-    "Link": "https://www.cnn.com/2023/04/03/world/artemis-2-astronaut-crew-scn/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230403120057-artemis-ii-crew-official-portrait.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:32"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Nano-Nano Gennaro Gattuso: dari Tragedi Italia kini Jadi Pemuncak Serie A",
-    "Link": "https://skor.id/posts/799769/nano-nano-gennaro-gattuso-dari-tragedi-italia-kini-jadi-pemuncak-serie-a",
-    "ImageUrl": "https://cdn.skor.id/uploads/member/images/news/thumbnail400/medium_Gennaro_Gattuso_e066c938ba_1763277005.jpeg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:37"
-  },
-  {
-    "Topic": "General News",
-    "Title": "French minister under fire for Playboy magazine cover",
-    "Link": "https://www.cnn.com/2023/04/02/europe/french-minister-playboy-cover-intl/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230402111625-marlene-schiappa-2022-restricted.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:39"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Emma Heming Willis shares family photos as daughter Mabel turns 11",
-    "Link": "https://www.cnn.com/2023/04/03/entertainment/emma-willis-mabel-birthday-photos-intl-scli/index.html",
-    "ImageUrl": "https://media.cnn.com/api/v1/images/stellar/prod/230403090928-bruce-willis-daughter-birthday-video-insta.jpg?c=16x9&q=w_800,c_fill",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:19:42"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Archaeologists May Have Found the Tomb of Ramses II’s Son—the World’s ‘First Egyptologist’",
-    "Link": "https://gizmodo.com/archaeologists-may-have-found-the-tomb-of-ramses-iis-son-the-worlds-first-egyptologist-2000856458",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Scavi_villa_di_Augusto_foto1.JPG/960px-Scavi_villa_di_Augusto_foto1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-27 06:20:01"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Did AI Just Help Find a Chinese Nuclear Bomb Test in Apollo 8 Photos From 1968?",
-    "Link": "https://gizmodo.com/did-ai-just-help-find-a-chinese-nuclear-bomb-test-in-apollo-8-photos-from-1968-2000856729",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-27 06:20:04"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "The ‘Oswald the Lucky Rabbit’ Special Hops to Disney+ in February",
-    "Link": "https://gizmodo.com/the-oswald-the-lucky-rabbit-special-hops-to-disney-in-february-2000856734",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Oswald_pointing_at_himself_-_Color.svg/960px-Oswald_pointing_at_himself_-_Color.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-27 06:20:07"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "‘Serious Warning’: Stanford Researcher Claims Claude’s Misguided ‘Biosafety’ Concerns Undermined Legitimate Work",
-    "Link": "https://gizmodo.com/serious-warning-stanford-researcher-claims-claudes-misguided-biosafety-concerns-undermined-legitimate-work-2000856745",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-27 06:20:10"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "This Year’s Horror Success Means So Much More",
-    "Link": "https://gizmodo.com/this-years-horror-success-means-so-much-more-2000856430",
-    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Max_Schreck_as_Count_Orlok_in_Nosferatu_%E2%80%93_Eine_Symphonie_des_Grauens_%281922%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-27 06:20:14"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Fourtis: Simplifying Multi-Chain Crypto",
-    "Link": "https://smartliquidity.info/2026/12/11/fourtis-simplifying-multichain-crypto/",
-    "ImageUrl": "https://smartliquidity.info/wp-content/uploads/2026/12/photo_2026-12-11_15-42-50.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:20:22"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Can AI Predict DeFi Exploits?",
-    "Link": "https://smartliquidity.info/2026/08/21/can-ai-predict-defi-exploits/",
-    "ImageUrl": "https://smartliquidity.info/wp-content/uploads/2026/08/SMARTCRYTONEWS-53.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:20:28"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Sproutly: Where Blockchain Meets Verified Reforestation and Real-World Impact",
-    "Link": "https://smartliquidity.info/2026/09/22/sproutly-where-blockchain-meets-verified-reforestation-and-real-world-impact/",
-    "ImageUrl": "https://smartliquidity.info/wp-content/uploads/2026/09/Sproutly-883x497.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:20:31"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "UK-Sanctioned Persia International Bank Asks Court for Administration",
-    "Link": "https://www.leaprate.com/regulation/uk-sanctioned-persia-international-bank-asks-court-for-administration/",
-    "ImageUrl": "https://www.leaprate.com/wp-content/uploads/2023/09/FIN-LP-Bank-of-England-hounded-by-think-tank-5113571795iStock-1394239178.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:20:40"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "US OCC grants Stripe’s Bridge trust bank charter with $45m capital floor",
-    "Link": "https://www.leaprate.com/regulation/us-occ-grants-stripes-bridge-trust-bank-charter-with-45m-capital-floor/",
-    "ImageUrl": "https://www.leaprate.com/wp-content/uploads/2026/12/STORY-78471-a-scaled.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:20:45"
-  },
-  {
-    "Topic": "Science",
-    "Title": "RFK Jr. is definitely coming for your vaccines (part 14): The Vaccine Injury Compensation Program",
-    "Link": "https://sciencebasedmedicine.org/rfk-jr-is-definitely-coming-for-your-vaccines-part-14-the-vaccine-injury-compensation-program/?utm_source=rss&utm_medium=rss&utm_campaign=rfk-jr-is-definitely-coming-for-your-vaccines-part-14-the-vaccine-injury-compensation-program",
-    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2025/10/RFKVaxDidntSaveUs.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:20:54"
-  },
-  {
-    "Topic": "Science",
-    "Title": "“Galileo” briefly brought science to Broadway",
-    "Link": "https://www.sciencenews.org/article/galileo-musical-science-broadway-review",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff/lossy-page1-960px-Galileo_Galilei_%281564-1642%29_RMG_BHC2700.tiff.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-27 06:21:01"
-  },
-  {
-    "Topic": "Science",
-    "Title": "FDA Adds Optic Neuropathy Warning to GLP-1 RA Drug Labels",
-    "Link": "https://sciencebasedmedicine.org/fda-adds-optic-neuropathy-warning-to-glp-1-ra-drug-labels/?utm_source=rss&utm_medium=rss&utm_campaign=fda-adds-optic-neuropathy-warning-to-glp-1-ra-drug-labels",
-    "ImageUrl": "https://sciencebasedmedicine.org/wp-content/uploads/2026/11/NAIDS-eye.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-27 06:21:06"
-  },
-  {
-    "Topic": "Science",
-    "Title": "We loved meeting these 6 species this year",
-    "Link": "https://www.sciencenews.org/article/new-species-discovered-2026-best-2026",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-27 06:21:11"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Energy drinks may raise kids’ blood pressure. What would a sales ban change?",
-    "Link": "https://www.sciencenews.org/article/energy-drinks-kids-sales-ban-caffeine",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Energy_Drink_Display.jpg/960px-Energy_Drink_Display.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "ImageSource": "wikipedia",
-    "Date": "2026-12-27 06:21:16"
+    "Date": "2026-12-28 06:28:23"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Final Artemis III SLS Booster Segments En Route to NASA Kennedy",
-    "Link": "https://www.nasa.gov/blogs/missions/2026/06/04/final-artemis-iii-sls-booster-segments-en-route-to-nasa-kennedy/",
-    "ImageUrl": "https://images-assets.nasa.gov/image/NG_06022026_Artemis%20III%20Booster%20Segment%20Shipment%20to%20KSC-1-31/NG_06022026_Artemis%20III%20Booster%20Segment%20Shipment%20to%20KSC-1-31~large.jpg",
+    "Title": "Crew-13 Rocket and Spacecraft at Launch Pad",
+    "Link": "https://www.nasa.gov/image-detail/afs-8-101-1312/",
+    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/55555912182-5c7a52ae0f-o.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:21:23"
+    "Date": "2026-12-28 06:28:29"
   },
   {
     "Topic": "Astronomy",
-    "Title": "NASA Taps SpaceX’s Starlink to Deliver Artemis III Imagery from Orion",
-    "Link": "https://www.nasa.gov/blogs/missions/2026/07/16/nasa-taps-spacexs-starlink-to-deliver-artemis-iii-imagery-from-orion/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/07/orion-earth-image.jpg",
+    "Title": "Replica Spacesuit at Embassy of Italy",
+    "Link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
+    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:21:26"
+    "Date": "2026-12-28 06:28:31"
   },
   {
     "Topic": "Astronomy",
-    "Title": "NASA Releases Artemis II Lunar Science Data, Images",
-    "Link": "https://www.nasa.gov/blogs/missions/2026/10/07/nasa-releases-artemis-ii-lunar-science-data-images/",
-    "ImageUrl": "https://images-assets.nasa.gov/image/art002e025880/art002e025880~large.jpg",
+    "Title": "Great Egret at NASA Kennedy",
+    "Link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
+    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:21:29"
+    "Date": "2026-12-28 06:28:35"
   },
   {
     "Topic": "Astronomy",
-    "Title": "NASA Starts Artemis III Engine Install; Boosters, Crew Training Advance",
-    "Link": "https://www.nasa.gov/blogs/missions/2026/08/27/nasa-starts-artemis-iii-engine-install-boosters-crew-training-advance/",
-    "ImageUrl": "https://images-assets.nasa.gov/image/KSC-20260825-PH-RCR01_0045/KSC-20260825-PH-RCR01_0045~large.jpg",
+    "Title": "Arianespace launch of Metop-SGB1 delayed to January",
+    "Link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+    "ImageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:21:31"
+    "Date": "2026-12-28 06:28:37"
   },
   {
     "Topic": "Astronomy",
-    "Title": "NASA Joins Artemis III Orion Modules; Rocket Hardware Update",
-    "Link": "https://www.nasa.gov/blogs/missions/2026/08/05/nasa-joins-artemis-iii-orion-modules-rocket-hardware-update/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/08/ksc-20260730-ph-as01-6583.jpg",
+    "Title": "NASA's Curiosity Mars Rover Collects Samples",
+    "Link": "https://www.nasa.gov/image-detail/pia26804/",
+    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
     "ImageSource": "og:image",
-    "Date": "2026-12-27 06:21:34"
+    "Date": "2026-12-28 06:28:41"
   }
 ]
