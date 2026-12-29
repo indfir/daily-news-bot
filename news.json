@@ -1,322 +1,282 @@
 [
   {
-    "Topic": "Technology",
-    "Title": "5 clever Raspberry Pi ideas for a better bedroom setup",
-    "Link": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup/",
-    "ImageUrl": "https://www.engadget.com/img/gallery/5-clever-raspberry-pi-ideas-for-a-better-bedroom-setup/l-intro-1797355434.jpg",
+    "Topic": "Science",
+    "Title": "AI solves the Beal conjecture, a difficult generalization of Fermat’s last theorem",
+    "Link": "https://www.scientificamerican.com/article/ai-solves-the-beal-conjecture-a-difficult-generalization-of-fermats-last-theorem/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/3fc464e7-bb18-4fa7-8721-b0b6cd27dca4/Mosaic-for-Beal-Conjecture-Breakthrough.jpg?m=1797982354.756&w=1200",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:25:44"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-    "Link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-    "ImageUrl": "https://cdn.infoq.com/statics_s2_20261215035843/styles/static/images/logo/logo-big.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:25:47"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "Link": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-28 06:25:51"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-    "Link": "https://www.nippon.com/en/articles/-/58275",
-    "ImageUrl": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:25:56"
-  },
-  {
-    "Topic": "Technology",
-    "Title": "Every new iPhone expected in 2027",
-    "Link": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027/",
-    "ImageUrl": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:25:59"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
-    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/jbm-auto-among-4-stocks-flashing-rsi-trending-up-signal/slideshow/137001931.cms",
-    "ImageUrl": "https://img.etimg.com/thumb/msid-137001931,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:07"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
-    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
-    "ImageUrl": "https://img.etimg.com/thumb/msid-137074829,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:10"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "Sebi proposes extending automated trading restrictions to all UPSI events",
-    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
-    "ImageUrl": "https://img.etimg.com/photo/42031747.cms",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:13"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "IT Q3 preview: Where Motilal Oswal sees growth, margin pressure and value in tech stocks",
-    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/it-q3-preview-where-motilal-oswal-sees-growth-margin-pressure-and-value-in-tech-stocks/slideshow/137013751.cms",
-    "ImageUrl": "https://img.etimg.com/thumb/msid-137013751,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:16"
-  },
-  {
-    "Topic": "Trading & Crypto",
-    "Title": "TCS and Infosys among 5 stocks with highest dividend yield. Check these income generators",
-    "Link": "https://economictimes.indiatimes.com/markets/stocks/news/tcs-and-infosys-among-5-stocks-with-highest-dividend-yield-check-these-income-generators/slideshow/137057933.cms",
-    "ImageUrl": "https://img.etimg.com/thumb/msid-137057933,width-1200,height-900,overlay-etmarkets/slideshow.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:19"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-    "Link": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-featured-image-1121x630.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:27"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Scientists are seriously asking if bees and ChatGPT are conscious",
-    "Link": "https://www.sciencedaily.com/releases/2026/06/260604044258.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/extreme-close-up-of-eye.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:30"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
-    "Link": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/brain-computer-interface-neural-headset-computer-controller.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:33"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
-    "Link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-    "ImageUrl": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22304-featured-image-1121x630.png",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:36"
-  },
-  {
-    "Topic": "Data / AI",
-    "Title": "Brain-inspired chip runs near absolute zero and could transform quantum computing",
-    "Link": "https://www.sciencedaily.com/releases/2026/06/260612032024.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/digital-brain-circuit-computer-chip.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:39"
+    "Date": "2026-12-29 09:43:34"
   },
   {
     "Topic": "Science",
-    "Title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261223070714.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/statin-capsule-close.webp",
+    "Title": "NASA’s International Space Station reports serious malfunction in a critical component",
+    "Link": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/9042bba1-101e-446f-8912-6ef404f5aceb/ISS.jpg?m=1797953316.668&w=1200",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:49"
+    "Date": "2026-12-29 09:43:37"
   },
   {
     "Topic": "Science",
-    "Title": "Scientists discover a better way to make materials glow in the dark",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/organic-glow-in-the-dark-materials.webp",
+    "Title": "Grace Meng explains how a Democratic Congress plans to renew faith in American science",
+    "Link": "https://www.scientificamerican.com/article/grace-meng-explains-how-a-democratic-congress-plans-to-renew-faith-in-american-science/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/ab2d0152-645e-400e-be4c-b9892c47aef7/Grace-Meng.jpg?m=1797896679.597&w=1200",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:26:51"
+    "Date": "2026-12-29 09:43:39"
   },
   {
     "Topic": "Science",
-    "Title": "Molecular shape helps sensor tell similar gas molecules apart",
-    "Link": "https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html",
-    "ImageUrl": null,
-    "ImageSource": "none",
-    "Date": "2026-12-28 06:26:57"
+    "Title": "10 brain discoveries that blew our minds in 2026",
+    "Link": "https://www.scientificamerican.com/article/10-brain-discoveries-that-blew-our-minds-in-2026/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/1f3da9b3-9f47-4872-9826-01332c12b306/brain-cutout-illustration.jpg?m=1797520785.72&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:43:42"
   },
   {
     "Topic": "Science",
-    "Title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
-    "Link": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
-    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg/960px-Artist%E2%80%99s_impression_of_the_magnetar_in_the_star_cluster_Westerlund_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "Title": "This geothermal power plant generated electricity a mile underwater",
+    "Link": "https://www.scientificamerican.com/article/this-geothermal-power-plant-generated-electricity-a-mile-underwater/",
+    "ImageUrl": "https://static.scientificamerican.com/dam/asset/3cb73209-92d5-4b8e-8bd1-6e64ff776105/Adelie-underwater.png?m=1798115882.08&w=1200",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:43:44"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "We may have spotted a cluster of the Universe's first stars",
+    "Link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+    "ImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1-1152x648-1797870471.jpeg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:43:52"
+  },
+  {
+    "Topic": "Astronomy",
+    "Title": "Christmas night under the stars",
+    "Link": "https://astronomynow.com/2026/12/21/christmas-night-under-the-stars/",
+    "ImageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/A_Visit_From_St_Nicholas_-_Troy_Sentinel_%28cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "ImageSource": "wikipedia",
-    "Date": "2026-12-28 06:27:00"
-  },
-  {
-    "Topic": "Science",
-    "Title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-    "Link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-    "ImageUrl": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:03"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Finnland meldet Luftraumverletzung durch Russland",
-    "Link": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-    "ImageUrl": "https://images.tagesschau.de/image/97a44ff7-b0c8-4cd4-bf0e-1cb8081834d8/AAABorAKcbc/AAABnSSvrFg/16x9-big/stubb-116.jpg?width=1280",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:12"
-  },
-  {
-    "Topic": "General News",
-    "Title": "Hong Kong flu season yet to peak and could last until Chinese New Year, expert warns",
-    "Link": "https://www.scmp.com/news/hong-kong/health-environment/article/3379442/hong-kong-flu-season-yet-peak-and-could-last-until-chinese-new-year-expert-warns",
-    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/27/c3e8a6b2-182a-4ff6-9659-0e402bdd23d1_76c89911.jpg?itok=Ty_sYu5j&amp;v=1798355122",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:15"
-  },
-  {
-    "Topic": "General News",
-    "Title": "India’s airlines keep failing, even as millions take to the skies",
-    "Link": "https://www.scmp.com/week-asia/economics/article/3379342/indias-airlines-keep-failing-even-millions-take-skies",
-    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/25/1542e51d-750f-43e0-b413-c06c024f1c3f_9565aa9e.jpg?itok=cyckoA5a&amp;v=1798188688",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:18"
-  },
-  {
-    "Topic": "General News",
-    "Title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
-    "Link": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
-    "ImageUrl": "https://images.tagesschau.de/image/16630ac9-32a5-4b92-801e-8db23c4ff97d/AAABorHIAVY/AAABnSSvrFg/16x9-big/ebola-kongo-210.jpg?width=1280",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:21"
-  },
-  {
-    "Topic": "General News",
-    "Title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
-    "Link": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
-    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/28/e288dde0-87f4-4472-8a3f-d919d43c49b1_06189563.jpg?itok=Yx4VlZYH&amp;v=1798393054",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:24"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "How to Profit When the Oil Market Splits",
-    "Link": "https://economicprism.com/how-to-profit-when-the-oil-market-splits",
-    "ImageUrl": "https://economicprism.com/wp-content/uploads/2012/01/Oil.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:35"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "How Demographics are Driving America’s Long-Term Fiscal Illness",
-    "Link": "https://economicprism.com/how-demographics-are-driving-americas-long-term-fiscal-illness",
-    "ImageUrl": "https://economicprism.com/wp-content/uploads/2013/10/Frankenstein.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:39"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "How to Protect Your Money Amid Rising Inflation",
-    "Link": "https://economicprism.com/how-to-protect-your-money-amid-rising-inflation",
-    "ImageUrl": "https://economicprism.com/wp-content/uploads/2025/04/DollarFire.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:52"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "From Pharaohs to the Fed",
-    "Link": "https://economicprism.com/from-pharaohs-to-the-fed",
-    "ImageUrl": "https://economicprism.com/wp-content/uploads/2026/06/EgyptianPharaoh.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:27:57"
-  },
-  {
-    "Topic": "Economy",
-    "Title": "One World, Under Debt",
-    "Link": "https://economicprism.com/one-world-under-debt",
-    "ImageUrl": "https://economicprism.com/wp-content/uploads/2026/10/PaperAssignats200x200.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:05"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "18 Rotten Christmas Movies We Love",
-    "Link": "https://editorial.rottentomatoes.com/article/rotten-christmas-movies-we-love/",
-    "ImageUrl": "https://editorial.rottentomatoes.com/wp-content/uploads/2018/12/RT_Rotten_Chistmas_Mocies_We_Love_600x314.jpg?w=600",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:12"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Best New Action Movies of 2026",
-    "Link": "https://editorial.rottentomatoes.com/guide/best-new-action-movies-2026/",
-    "ImageUrl": "https://editorial.rottentomatoes.com/wp-content/uploads/2026/12/MCDDUPA_WB119-600x314-1.png?w=600",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:15"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "15 Box Office Flops That Became Streaming Hits",
-    "Link": "https://www.slashfilm.com/2352491/box-office-flops-streaming-hits/",
-    "ImageUrl": "https://www.slashfilm.com/img/gallery/15-box-office-flops-that-became-streaming-hits/l-intro-1797013131.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:18"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-    "Link": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
-    "ImageUrl": "https://editorial.rottentomatoes.com/wp-content/uploads/2026/12/Avengers_Doomsday_BO1-Rep.jpg?w=600",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:20"
-  },
-  {
-    "Topic": "Movies",
-    "Title": "Surprise Teaser for 'Seasons' Horror Starring Lily James & Jack Reynor",
-    "Link": "https://www.firstshowing.net/2026/surprise-teaser-for-seasons-horror-starring-lily-james-jack-reynor/",
-    "ImageUrl": "https://media2.firstshowing.net/firstshowing/img18/seasonshorrortsr27mainimgtw3.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:23"
+    "Date": "2026-12-29 09:43:56"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Crew-13 Rocket and Spacecraft at Launch Pad",
-    "Link": "https://www.nasa.gov/image-detail/afs-8-101-1312/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/55555912182-5c7a52ae0f-o.jpg",
+    "Title": "Vega C opens launch week after Starship double catch",
+    "Link": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/",
+    "ImageUrl": "https://www.astronomy.com/wp-content/uploads/2026/12/HaPRGjdW4AAo0pU.jpeg?resize=1200,630",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:29"
+    "Date": "2026-12-29 09:44:00"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Replica Spacesuit at Embassy of Italy",
-    "Link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg",
-    "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:31"
+    "Title": "NASA’s spacecraft impact left stadium-sized crater in asteroid, ESA’s Hera reveals",
+    "Link": "https://astronomynow.com/2026/11/25/nasas-spacecraft-impact-left-stadium-sized-crater-in-asteroid-esas-hera-reveals/",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Deep_Impact.jpg/960px-Deep_Impact.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-29 09:44:04"
   },
   {
     "Topic": "Astronomy",
-    "Title": "Great Egret at NASA Kennedy",
-    "Link": "https://www.nasa.gov/image-detail/afs-8-101-1333/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg",
+    "Title": "Dec. 26, 1995: Comet C/1955 Y1 is discovered",
+    "Link": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-26-1995-comet-c-1955-y1-is-discovered/",
+    "ImageUrl": "https://www.astronomy.com/wp-content/uploads/2025/12/Hyakutake_Color.jpg?resize=1200,630",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:35"
+    "Date": "2026-12-29 09:44:07"
   },
   {
-    "Topic": "Astronomy",
-    "Title": "Arianespace launch of Metop-SGB1 delayed to January",
-    "Link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
-    "ImageUrl": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+    "Topic": "General News",
+    "Title": "Japan’s Takaichi has lost a second minister in 3 months. Will this dent her popularity?",
+    "Link": "https://www.scmp.com/week-asia/politics/article/3379606/japans-takaichi-has-lost-second-minister-3-months-will-dent-her-popularity",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/29/b5bc7eba-1770-465e-bf4e-e1a6ff52e45b_af29a878.jpg?itok=DNAwG1au&amp;v=1798502421",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:37"
+    "Date": "2026-12-29 09:44:18"
   },
   {
-    "Topic": "Astronomy",
-    "Title": "NASA's Curiosity Mars Rover Collects Samples",
-    "Link": "https://www.nasa.gov/image-detail/pia26804/",
-    "ImageUrl": "https://www.nasa.gov/wp-content/uploads/2026/11/pia26804.jpg",
+    "Topic": "General News",
+    "Title": "Year-in-review: milestones that defined China’s chip self-sufficiency drive in 2026",
+    "Link": "https://www.scmp.com/tech/tech-war/article/3379553/year-review-milestones-defined-chinas-chip-self-sufficiency-drive-2026",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/28/4eac75e4-4abd-4df1-8eef-ac40beda2464_f5969b64.jpg?itok=3cky3g6L&amp;v=1798448502",
     "ImageSource": "og:image",
-    "Date": "2026-12-28 06:28:41"
+    "Date": "2026-12-29 09:44:21"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Wall collapse during unauthorised repair kills suspected illegal worker in Hong Kong",
+    "Link": "https://www.scmp.com/news/hong-kong/society/article/3379568/worker-killed-mud-and-rocks-bury-him-during-hong-kong-retaining-wall-works",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/28/898c2aeb-4337-49bb-aa35-1d681aec6610_32316801.jpg?itok=sTO2j2Lx&amp;v=1798473405",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:24"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Hong Kong restaurants, retailers get Christmas boost as tourist numbers surge",
+    "Link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379583/hong-kong-restaurants-retailers-get-christmas-boost-tourist-numbers-surge",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/28/e0050dbf-c40a-46cb-a1e2-a8f443723e8d_4a4ff855.jpg?itok=no0W5yiB&amp;v=1798462263",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:26"
+  },
+  {
+    "Topic": "General News",
+    "Title": "Taiwan expands arsenal of less-lethal weapons to counter Beijing’s maritime militia",
+    "Link": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia",
+    "ImageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/28/53758bc4-788b-45e1-90de-c8c685897f02_8c3e34a1.jpg?itok=phfcsaS-&amp;v=1798445876",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:29"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "US stock rule opposed by tokenization firms will end on June 21, 2027",
+    "Link": "https://cryptonews.com/news/sec-rule-611-tokenized-stocks-ends-june-21-2027/",
+    "ImageUrl": "http://cryptonews.com/wp-content/uploads/2026/12/sec-rule-611-tokenized-stocks-ends-june-21-2027.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:36"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "OCC weighs changes to $1.3 billion stablecoin expense rule weeks before GENIUS Act starts",
+    "Link": "https://cryptonews.com/news/occ-stablecoin-buffer-review-genius-act/",
+    "ImageUrl": "http://cryptonews.com/wp-content/uploads/2026/12/pp1UPH3YcfY9_l4iOj99L_e6b9f5d01f55417493190fda56e93b8d.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:40"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Coinbase says platform bug let attackers take corporate cash as analysts trace $80M",
+    "Link": "https://cryptonews.com/news/coinbase-corporate-cash-stolen-platform-bug/",
+    "ImageUrl": "http://cryptonews.com/wp-content/uploads/2026/12/liwu96Yy8Ni1tXQt3ALNY_9a9dc901a9b84d938ae8e4c9f86d7eba.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:44"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Initia intends to cover losses from $3.5M exploit as its blockchain stays halted",
+    "Link": "https://cryptonews.com/news/initia-exploit-shortfall-cover-chain-halted/",
+    "ImageUrl": "http://cryptonews.com/wp-content/uploads/2026/12/initia-exploit-shortfall-cover-chain-halted.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:49"
+  },
+  {
+    "Topic": "Trading & Crypto",
+    "Title": "Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+    "Link": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+    "ImageUrl": "https://economictimes.indiatimes.com/thumb/msid-137125332,width-1200,height-900,resizemode-4,imglength-197893/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:44:54"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "US stock bull market under pressure as 2027 kicks off",
+    "Link": "https://www.investing.com/news/economy-news/analysisus-stock-bull-market-under-pressure-as-2027-kicks-off-5104311",
+    "ImageUrl": null,
+    "ImageSource": "none",
+    "Date": "2026-12-29 09:45:03"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Bank Mandiri Tebar Dividen Interim Kedua Rp12 Triliun, Totalnya Rp18,2 Triliun",
+    "Link": "https://www.viva.co.id/bisnis/1953729-bank-mandiri-tebar-dividen-interim-kedua-rp12-triliun-totalnya-rp182-triliun",
+    "ImageUrl": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/09/30/68db8cfa04d0d-gedung-bank-mandiri_1265_711.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:05"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Catatan Tahun 2026, Begini Pergerakan Rupiah yang Penuh Gejolak, dari Rp16.700 hingga Dekati Level Rp18.500 per Dolar AS",
+    "Link": "https://www.viva.co.id/bisnis/1953688-catatan-tahun-2026-begini-pergerakan-rupiah-yang-penuh-gejolak-dari-rp16700-hingga-dekati-level-rp18500-per-dolar-as",
+    "ImageUrl": "https://thumb.viva.co.id/media/frontend/thumbs3/2013/11/28/231275_rupiah-sempat-tembus-rp-12-000-per-dolar-as_1265_711.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:07"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+    "Link": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+    "ImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Wall_Street_%2855314253740%29.jpg/960px-Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "ImageSource": "wikipedia",
+    "Date": "2026-12-29 09:45:11"
+  },
+  {
+    "Topic": "Economy",
+    "Title": "Ramalan Zodiak Selasa 29 Desember 2026: Leo Penuh Percaya Diri, Taurus Perlu Jaga Keuangan!",
+    "Link": "https://www.viva.co.id/gaya-hidup/1953737-ramalan-zodiak-selasa-29-desember-2026-leo-penuh-percaya-diri-taurus-perlu-jaga-keuangan",
+    "ImageUrl": "https://thumb.viva.co.id/media/frontend/thumbs3/2018/05/11/5af4f92ce3002-ilustrasi-zodiak-taurus_1265_711.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:13"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Here’s Everything Coming to HBO Max in January 2027",
+    "Link": "https://cordcuttersnews.com/heres-everything-coming-to-hbo-max-in-january-2027/",
+    "ImageUrl": "https://cordcuttersnews.com/wp-content/uploads/2020/05/HBO-Max-Logo-Light.png",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:22"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)",
+    "Link": "https://screenrant.com/best-new-apple-tv-series-binge-watch-week-dec-28-jan-1-2027/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tv-binge-guide-31.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:26"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Thousands of Indie Audiobooks Could Disappear From Audible After December 31",
+    "Link": "https://cordcuttersnews.com/thousands-of-indie-audiobooks-could-disappear-from-audible-after-december-31/",
+    "ImageUrl": "https://cordcuttersnews.com/wp-content/uploads/2026/07/shutterstock_2676643225-scaled.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:28"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "The New Harry Potter Series Earned Record Sign Ups for HBO Max",
+    "Link": "https://cordcuttersnews.com/the-new-harry-potter-series-earned-record-sign-ups-for-hbo-max/",
+    "ImageUrl": "https://cordcuttersnews.com/wp-content/uploads/2026/12/HarryPotterHBO.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:31"
+  },
+  {
+    "Topic": "Movies",
+    "Title": "Netflix's 4-Season Fantasy Series Is A Masterclass In Creature Design & Worldbuilding",
+    "Link": "https://screenrant.com/the-witcher-fantasy-series-creature-design-worldbuilding/",
+    "ImageUrl": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/mages-in-the-witcher-netflix.jpg?w=1600&amp;h=900&amp;fit=crop",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:33"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers",
+    "Link": "https://www.wired.com/review/review-klipsch-the-sevens-ii/",
+    "ImageUrl": "https://media.wired.com/photos/6b2b35a955c12b4d1b2dbdc2/191:100/w_1280,c_limit/Review--Klipsch-the-Sevens-II-Powered-Speakers.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:41"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+    "Link": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/",
+    "ImageUrl": "https://media.wired.com/photos/6b286b4293af3ca41aa3c342/191:100/w_1280,c_limit/Sceye%20ST1%20Lauch%206.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:44"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+    "Link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+    "ImageUrl": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/191:100/w_1280,c_limit/Religious%20AI%20final.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:47"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "Carbon Removal’s New Hero? Big Oil",
+    "Link": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
+    "ImageUrl": "https://media.wired.com/photos/6b1c746130365752dbb1d94d/191:100/w_1280,c_limit/wired-etw-big-oil-carbon-4x3.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:50"
+  },
+  {
+    "Topic": "Technology",
+    "Title": "A Fusion Company Put Its Power Plant Design Through Peer Review",
+    "Link": "https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/",
+    "ImageUrl": "https://media.wired.com/photos/6b2401b9a24b2adfd642360e/191:100/w_1280,c_limit/20260515-xcimer-006-scaled.jpg",
+    "ImageSource": "og:image",
+    "Date": "2026-12-29 09:45:54"
   }
 ]
