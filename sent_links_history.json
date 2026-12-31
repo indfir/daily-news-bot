@@ -1,165 +1,5 @@
 [
   {
-    "CanonicalKey": "https://wired.com/story/best-black-friday-toy-deals-11-29-26",
-    "SentDate": "2026-11-30 08:45:41"
-  },
-  {
-    "CanonicalKey": "https://infoq.com/news/2026/11/qcon-sf-26-kill-code-review",
-    "SentDate": "2026-11-30 08:45:45"
-  },
-  {
-    "CanonicalKey": "https://github.blog/news-insights/company-news/github-availability-report-october-2026",
-    "SentDate": "2026-11-30 08:45:49"
-  },
-  {
-    "CanonicalKey": "https://wired.com/story/dark-matter-might-have-its-own-periodic-table-of-invisible-particles",
-    "SentDate": "2026-11-30 08:45:52"
-  },
-  {
-    "CanonicalKey": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
-    "SentDate": "2026-11-30 08:45:55"
-  },
-  {
-    "CanonicalKey": "https://seekingalpha.com/news/4677020-rubrik-q3-2027-earnings-preview",
-    "SentDate": "2026-11-30 08:46:12"
-  },
-  {
-    "CanonicalKey": "https://cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
-    "SentDate": "2026-11-30 08:46:17"
-  },
-  {
-    "CanonicalKey": "https://business-standard.com/article/beyond-business/amazon-secures-8-bn-in-term-loan-to-safeguard-against-economic-headwinds-123010400503_1.html",
-    "SentDate": "2026-11-30 08:46:23"
-  },
-  {
-    "CanonicalKey": "https://thailand-business-news.com/news/342862-thai-exports-show-robust-growth-amidst-tourism-slowdown-what-lies-ahead-for-businesses",
-    "SentDate": "2026-11-30 08:46:27"
-  },
-  {
-    "CanonicalKey": "https://thailand-business-news.com/finance/342370-rising-living-costs-and-sluggish-wage-growth-deepen-thailands-household-debt-strain",
-    "SentDate": "2026-11-30 08:46:31"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html",
-    "SentDate": "2026-11-30 08:46:40"
-  },
-  {
-    "CanonicalKey": "https://scientificamerican.com/article/quantum-physics-can-now-prove-where-you-really-are",
-    "SentDate": "2026-11-30 08:46:44"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html",
-    "SentDate": "2026-11-30 08:46:47"
-  },
-  {
-    "CanonicalKey": "https://scientificamerican.com/article/this-is-the-best-time-to-eat-thanksgiving-dinner-for-your-health",
-    "SentDate": "2026-11-30 08:46:51"
-  },
-  {
-    "CanonicalKey": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
-    "SentDate": "2026-11-30 08:46:55"
-  },
-  {
-    "CanonicalKey": "https://magazine.sebastianraschka.com/p/using-local-coding-agents",
-    "SentDate": "2026-11-30 08:47:03"
-  },
-  {
-    "CanonicalKey": "https://magazine.sebastianraschka.com/p/visual-attention-variants",
-    "SentDate": "2026-11-30 08:47:07"
-  },
-  {
-    "CanonicalKey": "https://wired.com/story/jensen-huang-nvidia-us-national-security-risks",
-    "SentDate": "2026-11-30 08:47:10"
-  },
-  {
-    "CanonicalKey": "https://wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-    "SentDate": "2026-11-30 08:47:13"
-  },
-  {
-    "CanonicalKey": "https://magazine.sebastianraschka.com/p/categories-of-inference-time-scaling",
-    "SentDate": "2026-11-30 08:47:16"
-  },
-  {
-    "CanonicalKey": "https://japantimes.co.jp/news/2023/07/21/world/science-health-world/extreme-weather-stagnant-jet-stream",
-    "SentDate": "2026-11-30 08:47:27"
-  },
-  {
-    "CanonicalKey": "https://theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
-    "SentDate": "2026-11-30 08:47:29"
-  },
-  {
-    "CanonicalKey": "https://japantimes.co.jp/news/2023/07/22/business/corporate-business/toyota-moon-rover",
-    "SentDate": "2026-11-30 08:47:33"
-  },
-  {
-    "CanonicalKey": "https://theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
-    "SentDate": "2026-11-30 08:47:36"
-  },
-  {
-    "CanonicalKey": "https://theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
-    "SentDate": "2026-11-30 08:47:39"
-  },
-  {
-    "CanonicalKey": "https://nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement",
-    "SentDate": "2026-11-30 08:47:48"
-  },
-  {
-    "CanonicalKey": "https://nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab",
-    "SentDate": "2026-11-30 08:47:50"
-  },
-  {
-    "CanonicalKey": "https://newscientist.com/article/2598291-uk-military-taps-up-astronomers-to-spot-snooping-foreign-satellites",
-    "SentDate": "2026-11-30 08:47:54"
-  },
-  {
-    "CanonicalKey": "https://newscientist.com/article/2598378-nuclear-bomb-in-space-would-disable-98-per-cent-of-satellites-within-a-week",
-    "SentDate": "2026-11-30 08:47:59"
-  },
-  {
-    "CanonicalKey": "https://newscientist.com/article/2599799-the-bepicolombo-spacecraft-is-finally-entering-orbit-around-mercury",
-    "SentDate": "2026-11-30 08:48:03"
-  },
-  {
-    "CanonicalKey": "https://comingsoon.net/movies/news/2232189-kung-fu-panda-3-jackie-chan-kate-hudson-netflix",
-    "SentDate": "2026-11-30 08:48:11"
-  },
-  {
-    "CanonicalKey": "https://screenrant.com/darkseid-joins-justice-league-absolute-universe",
-    "SentDate": "2026-11-30 08:48:14"
-  },
-  {
-    "CanonicalKey": "https://bleedingcool.com/movies/blu-ray-on-my-mind-knocked-up-2026-films-arrow-video-wicker",
-    "SentDate": "2026-11-30 08:48:19"
-  },
-  {
-    "CanonicalKey": "https://comingsoon.net/tv/news/2231221-new-disney-plus-releases-this-week-november-30-december-6",
-    "SentDate": "2026-11-30 08:48:22"
-  },
-  {
-    "CanonicalKey": "https://comingsoon.net/comics/news/2232981-jean-grey-return-to-earth-avengers-doomsday",
-    "SentDate": "2026-11-30 08:48:24"
-  },
-  {
-    "CanonicalKey": "https://coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-    "SentDate": "2026-11-30 08:48:34"
-  },
-  {
-    "CanonicalKey": "https://coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-    "SentDate": "2026-11-30 08:48:37"
-  },
-  {
-    "CanonicalKey": "https://cryptobreaking.com/asean3-backs-initiative-to-coordinate",
-    "SentDate": "2026-11-30 08:48:40"
-  },
-  {
-    "CanonicalKey": "https://cryptobreaking.com/pots-money-ibs-exploit-drains",
-    "SentDate": "2026-11-30 08:48:44"
-  },
-  {
-    "CanonicalKey": "https://cryptobreaking.com/solarious-announces-black-friday-solar",
-    "SentDate": "2026-11-30 08:48:47"
-  },
-  {
     "CanonicalKey": "https://nulltx.com/akashs-solana-migration-clears-november-2-vote-at-97-with-four-more-on-chain-decisions-ahead",
     "SentDate": "2026-12-01 16:11:53"
   },
@@ -4682,5 +4522,161 @@
   {
     "CanonicalKey": "https://leaprate.com/retail-fx-cfd/broker-exness-puts-trading-partner-and-payment-tools-on-one-platform",
     "SentDate": "2026-12-30 08:11:04"
+  },
+  {
+    "CanonicalKey": "https://sciencenews.org/article/planet-x2-odd-orbit-outer-solar-system",
+    "SentDate": "2026-12-31 07:49:25"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+    "SentDate": "2026-12-31 07:49:28"
+  },
+  {
+    "CanonicalKey": "https://sciencenews.org/article/europe-hera-mission-double-asteroid",
+    "SentDate": "2026-12-31 07:49:31"
+  },
+  {
+    "CanonicalKey": "https://sciencenews.org/article/artemis-ii-human-moon-science",
+    "SentDate": "2026-12-31 07:49:34"
+  },
+  {
+    "CanonicalKey": "https://nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards",
+    "SentDate": "2026-12-31 07:49:37"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data",
+    "SentDate": "2026-12-31 07:49:55"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers",
+    "SentDate": "2026-12-31 07:49:58"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+    "SentDate": "2026-12-31 07:50:01"
+  },
+  {
+    "CanonicalKey": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four",
+    "SentDate": "2026-12-31 07:50:04"
+  },
+  {
+    "CanonicalKey": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "SentDate": "2026-12-31 07:50:17"
+  },
+  {
+    "CanonicalKey": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+    "SentDate": "2026-12-31 07:50:20"
+  },
+  {
+    "CanonicalKey": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "SentDate": "2026-12-31 07:50:23"
+  },
+  {
+    "CanonicalKey": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "SentDate": "2026-12-31 07:50:26"
+  },
+  {
+    "CanonicalKey": "https://ladybird.org/posts/windows-alpha",
+    "SentDate": "2026-12-31 07:50:28"
+  },
+  {
+    "CanonicalKey": "https://crypto.news/can-bitcoin-remain-secure-as-its-biggest-miners-shift-toward-ai-in-2027",
+    "SentDate": "2026-12-31 07:50:36"
+  },
+  {
+    "CanonicalKey": "https://crypto.news/binance-stablecoin-inflows-nine-month-high-dec-2026",
+    "SentDate": "2026-12-31 07:50:39"
+  },
+  {
+    "CanonicalKey": "https://crypto.news/bitcoin-falls-below-49k-ue-mining-program",
+    "SentDate": "2026-12-31 07:50:41"
+  },
+  {
+    "CanonicalKey": "https://crypto.news/bitcoin-mining-fees-96500-sweeper-bots",
+    "SentDate": "2026-12-31 07:50:44"
+  },
+  {
+    "CanonicalKey": "https://crypto.news/tokens-beat-bitcoin-2026-grayscale",
+    "SentDate": "2026-12-31 07:50:48"
+  },
+  {
+    "CanonicalKey": "https://bbc.co.uk/news/articles/c6lyy4qlpq10o",
+    "SentDate": "2026-12-31 07:50:55"
+  },
+  {
+    "CanonicalKey": "https://scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out",
+    "SentDate": "2026-12-31 07:50:58"
+  },
+  {
+    "CanonicalKey": "https://cnn.com/videos/politics/2023/04/02/john-fetterman-depression-downward-spiral-acostanr-sot-vpx.cnn",
+    "SentDate": "2026-12-31 07:51:00"
+  },
+  {
+    "CanonicalKey": "https://bbc.co.uk/news/articles/c9gkkg7pr32no",
+    "SentDate": "2026-12-31 07:51:03"
+  },
+  {
+    "CanonicalKey": "https://bbc.co.uk/news/articles/c920x27re746o",
+    "SentDate": "2026-12-31 07:51:06"
+  },
+  {
+    "CanonicalKey": "https://huggingface.co/blog/video-trainium3",
+    "SentDate": "2026-12-31 07:51:14"
+  },
+  {
+    "CanonicalKey": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+    "SentDate": "2026-12-31 07:51:16"
+  },
+  {
+    "CanonicalKey": "https://huggingface.co/blog/funes",
+    "SentDate": "2026-12-31 07:51:19"
+  },
+  {
+    "CanonicalKey": "https://magazine.sebastianraschka.com/p/recent-developments-in-llm-architectures",
+    "SentDate": "2026-12-31 07:51:21"
+  },
+  {
+    "CanonicalKey": "https://huggingface.co/blog/gradio-workflow-guide",
+    "SentDate": "2026-12-31 07:51:24"
+  },
+  {
+    "CanonicalKey": "https://foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory",
+    "SentDate": "2026-12-31 07:51:32"
+  },
+  {
+    "CanonicalKey": "https://foxbusiness.com/markets/what-jensen-huangs-return-means-nvidia-wall-street",
+    "SentDate": "2026-12-31 07:51:35"
+  },
+  {
+    "CanonicalKey": "https://foxbusiness.com/markets/stocks-12-10-2026",
+    "SentDate": "2026-12-31 07:51:38"
+  },
+  {
+    "CanonicalKey": "https://investmentwatchblog.com/the-median-household-income-has-almost-tripled-since-1990-stocks-are-now-35-of-us-household-wealth-the-highest-on-record",
+    "SentDate": "2026-12-31 07:51:41"
+  },
+  {
+    "CanonicalKey": "https://foxbusiness.com/markets/elon-musk-spacex-pledge-major-stock-donations-active-trump-accounts",
+    "SentDate": "2026-12-31 07:51:45"
+  },
+  {
+    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/best-football-movies",
+    "SentDate": "2026-12-31 07:51:53"
+  },
+  {
+    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/popular-tv-shows",
+    "SentDate": "2026-12-31 07:51:56"
+  },
+  {
+    "CanonicalKey": "https://editorial.rottentomatoes.com/article/hbo-harry-potter-set-tour",
+    "SentDate": "2026-12-31 07:51:59"
+  },
+  {
+    "CanonicalKey": "https://editorial.rottentomatoes.com/guide/robert-eggers-movies-ranked-by-tomatometer",
+    "SentDate": "2026-12-31 07:52:01"
+  },
+  {
+    "CanonicalKey": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329",
+    "SentDate": "2026-12-31 07:52:04"
   }
 ]
